@@ -40,6 +40,8 @@ Box: Pre-Vent Shared Folder/LDCC Communications/Data Collection/Summary Programs
 
 Collab: Waveform Data Resources/PreVent/Summary Programs/Merge Tags/Merge Tags v1.7
 
+[Links to Old Releases of Merge Tags](https://github.com/amedwards/MergeTags/releases)
+
 ### Summary Scripts
 
 These are a work in progress. I am starting to place some here:
