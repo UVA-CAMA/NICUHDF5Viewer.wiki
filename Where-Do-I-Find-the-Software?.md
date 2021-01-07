@@ -34,7 +34,7 @@ Collab: Waveform Data Resources/PreVent/Run_All_Tagging_Algorithms_cmd/v1.1
 
 [What does Merge Tags Do and How do I Use It?]
 
- [Merge Tags v1.7](https://collab.its.virginia.edu/access/content/group/0db53696-9237-44ef-90a9-a7aaf7ee3ad7/PreVent/Summary%20Programs/Merge%20Tags/Merge%20Tags%20v1.7/MyAppInstaller_web.exe)
+ [Merge Tags v1.7 Installer](https://github.com/amedwards/MergeTags/releases/download/v1.7/MergeTags_v1.7Installer.exe)
 
 Box: Pre-Vent Shared Folder/LDCC Communications/Data Collection/Summary Programs/Merge Tags/Merge Tags v1.7
 
