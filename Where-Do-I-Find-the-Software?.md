@@ -8,7 +8,7 @@ Collab: Waveform Data Resources/PreVent/Universal File Converter/UFC_v1.1.7.zip
 
 ### HDF5 Viewer v3.3
 
- [HDF5 Viewer v3.3](https://collab.its.virginia.edu/access/content/group/0db53696-9237-44ef-90a9-a7aaf7ee3ad7/PreVent/HDF5Viewer/HDF5Viewer%203.3/MyAppInstaller_web.exe)
+ [HDF5 Viewer v3.3 Installer](https://github.com/amedwards/NICUHDF5Viewer/releases/download/v3.3/HDF5Viewer_v3.3Installer.exe)
 
 Box: Pre-Vent Shared Folder/LDCC Communications/Data Collection/HDF5Viewer/HDF5Viewer_v3.3
 
