@@ -32,7 +32,7 @@ Collab: Waveform Data Resources/PreVent/Run_All_Tagging_Algorithms_cmd/v1.1
 
 ### Merge Tags v1.7
 
-[What does Merge Tags Do and How do I Use It?]
+[What does Merge Tags Do and How do I Use It?](https://github.com/amedwards/NICUHDF5Viewer/wiki/What-does-Merge-Tags-do-and-how-do-I-use-it%3F)
 
  [Merge Tags v1.7 Installer](https://github.com/amedwards/MergeTags/releases/download/v1.7/MergeTags_v1.7Installer.exe)
 
