@@ -7,4 +7,3 @@ This wiki gives an overview of the following tools:
 
 The purpose of this wiki is to provide information about the current state of the software processing pipeline for PreVent.
 
-![Data Pipeline](https://collab.its.virginia.edu/access/content/group/090e3d4d-9fb1-4a1f-8e48-46f0b26e75dc/19_04_30%20Data%20Pipeline.png)
