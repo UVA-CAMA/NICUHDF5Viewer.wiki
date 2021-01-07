@@ -14,6 +14,8 @@ Box: Pre-Vent Shared Folder/LDCC Communications/Data Collection/HDF5Viewer/HDF5V
 
 Collab: Waveform Data Resources/PreVent/HDF5Viewer/HDF5Viewer 3.3
 
+ [Links to Old Releases of the HDF5 Viewer](https://github.com/amedwards/NICUHDF5Viewer/releases)
+
 ### Batch Algorithm Processor v1.5
 
  [Batch Algorithm Processor v1.5](https://collab.its.virginia.edu/access/content/group/0db53696-9237-44ef-90a9-a7aaf7ee3ad7/PreVent/Batch%20Algorithm%20Processor/BAP_v1.5/MyAppInstaller_web.exe)
