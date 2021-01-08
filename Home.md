@@ -1,6 +1,6 @@
 # Welcome to the LDCC PreVent Software Tools Wiki
 
-[DOWNLOAD THE NEWEST SOFTWARE HERE](https://github.com/amedwards/NICUHDF5Viewer/wiki/Download-the-Newest-Software)
+[**DOWNLOAD THE NEWEST SOFTWARE HERE**](https://github.com/amedwards/NICUHDF5Viewer/wiki/Download-the-Newest-Software)
 
 The purpose of this wiki is to provide information about the current state of the software processing pipeline for PreVent.
 
