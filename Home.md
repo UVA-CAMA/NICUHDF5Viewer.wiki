@@ -15,6 +15,6 @@
 * Merge Tags 
   * Code available in separate [Merge Tags GitHub Repository](https://github.com/amedwards/MergeTags)
 
-### This is the data processing pipeline:
+### Data Pipeline:
 
 [[/images/DataPipeline/19_04_30DataPipeline.png|19_04_30DataPipeline.png]]
