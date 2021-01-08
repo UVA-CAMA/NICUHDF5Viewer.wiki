@@ -5,8 +5,8 @@
 | 1.0.7             | Aug 7, 2018    |                  |
 | 1.0.8             | Sept 5, 2018   |                  |
 | 1.0.9             | Sept 13, 2018  |                  |
-| 1.1.0             | Sept 26, 2018  |                  |
-| 1.1.1             | Oct 29, 2018   | [UFC_v1.1.1 Release Notes]|
+| 1.1.0             | Sept 26, 2018  | [UFC_v1.1.0 Release Notes](https://github.com/amedwards/UniversalFileConverter/releases/tag/v1.1.0)|
+| 1.1.1             | Oct 29, 2018   | [UFC_v1.1.1 Release Notes](https://github.com/amedwards/UniversalFileConverter/releases/tag/v1.1.1)|
 | 1.1.2             | Feb 26, 2019   | [UFC_v1.1.2 Release Notes]|
 | 1.1.3             | April 24, 2019 | [UFC_v1.1.3 Release Notes]|
 | 1.1.4             | May 22, 2019   | [UFC_v1.1.4 Release Notes]|
