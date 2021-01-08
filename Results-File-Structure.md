@@ -81,7 +81,7 @@ This structure gives you
 
 result_qrs is used in the HDF5Viewer to display the pink asterisks on top of the EKG signal when the EKG signal is plotted. It is also required for the versions of the apnea and periodic breathing algorithms which have an EKG lead number next to them
 
-Information about the original file:
+**Information about the original file:**
 
 _info_ contains a variety of information about the original file. This is handy to have around so that you don’t need to re-read the original file to find this information. 
 
