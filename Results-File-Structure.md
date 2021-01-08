@@ -16,16 +16,16 @@ The results file structure has a few different variables in it:
 
 The results file contains four different types of data, and each of these variables fits into one of these categories:
 
-1. [Tag information](###tag-information)
+1. [Tag information](#tag-information)
     * _result_tagcolumns_
     * _result_tags_
     * _result_tagtitle_
-2. [Continuous result data](###continuous-result-data)
+2. [Continuous result data](#continuous-result-data)
     * _result_data_
     * _result_name_
-3. [QRS detection information](###qrs-detection-information)
+3. [QRS detection information](#qrs-detection-information)
     * _result_qrs_
-4. [Information about the original file](###information-about-the-original-file)
+4. [Information about the original file](#information-about-the-original-file)
     * _info_
 
 This may seem obvious when I list it out like this, but it is helpful to understand which variables always go together.
