@@ -16,4 +16,4 @@ This wiki gives an overview of the following tools:
 * Merge Tags 
   * Code available in separate [Merge Tags GitHub Repository](https://github.com/amedwards/MergeTags)
 
-
+[[\images\DataPipeline\19_04_30 Data Pipeline.png]]
