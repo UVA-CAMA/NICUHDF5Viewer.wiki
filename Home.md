@@ -15,5 +15,3 @@ This wiki gives an overview of the following tools:
   * My Java shell for his code is here: [UFC GitHub Repository](https://github.com/amedwards/UniversalFileConverter)
 * Merge Tags 
   * Code available in separate [Merge Tags GitHub Repository](https://github.com/amedwards/MergeTags)
-
-
