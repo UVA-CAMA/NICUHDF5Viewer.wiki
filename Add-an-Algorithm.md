@@ -1,4 +1,4 @@
-So you want to add an algorithm - great! Let's see if I can help make that process as easy as possible.
+So you want to add an algorithm - great! Let's see if I can help make that process as easy as possible. This tutorial will walk you through getting your own copy of the code, adding an algorithm, testing the algorithm, and getting it distributed to all the sites.
 
 ## Getting your own copy of the code
 You'll want to start by forking the github repositories for NICUHDF5Viewer and for BatchAlgorithmProcessor to your own github repository and then cloning them to your local machine to work on them. To get an idea of how this works, check out this page about [Git Fork and Git Clone](https://www.toolsqa.com/git/difference-between-git-clone-and-git-fork/#:~:text=When%20you%20fork%20a%20repository,with%20the%20help%20of%20Git.). Make sure you clone each of the repositories into their own folders within the same directory (since the BatchAlgorithm Processor code uses scripts within the NICUHDF5Viewer repository). The directory structure should look like this:
