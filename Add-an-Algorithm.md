@@ -33,7 +33,7 @@ Finally, add the _algorithm number_ (the row in the masteralgmask/resultname lis
 ## Add your new algorithm to run_all_tagging_algs.m
 run_all_tagging_algs.m is also called by both the Viewer and the BAP.
 
-Update nalgs on line 2 to be the new length of the algorithm list (this should be the same as the _algorithm number_ we added to the bottom of algmask.m).
+Update nalgs on line 2 of run_all_tagging_algs.m to be the new length of the algorithm list (this should be the same as the _algorithm number_ we added to the bottom of algmask.m).
 
 Within the runalg subfunction of run_all_tagging_algs.m, add a new case with the algorithm number. This is where we call your algorithm. Provide a short one line comment explaining what your algorithm does. Then call your algorithm below
 
