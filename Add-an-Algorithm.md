@@ -100,6 +100,15 @@ The viewer will display the result of a tag-only result as a binary continuous v
 
 Tag data is returned from the algorithm in the tag and tagcol variables, which correspond to the result_tags and result_tagcolumns variables in the results files. The result_tagtitle is taken from the resultname list in the algmask.m file.
 
+#### Special tagcolumns
+Certain tagcolumns have "special" powers. Keep this in mind when choosing your tag column names
+* Start - all tags need this - it should be a time stamp in UTC ms
+* Stop - all tags need this - it should be a time stamp in UTC ms
+* Duration - This should be in ms. This will be converted to seconds and displayed in the tag listbox in the Tagged Events Tab below Dur(s).
+* Extrema - This will be displayed in the tag listbox in the tagged events tab below Ext
+* Minimum - This will be displayed in the tag listbox in the tagged events tab below Ext
+* Value - If there is a Value field, the tags will not be plotted simply as a binary output, but rather as the value in this field (unless there is also a continuous results field). Note that the viewer defaults to a y axis limit of 0 to 1 for results tags, so if you have a value that is outside that window, create a case for that in the viewer in HDF5Viewer_v1_0_1.m under the function customplotcolors.
+
 ### Continuous Results
 [Continuous results](https://github.com/amedwards/NICUHDF5Viewer/wiki/Results-File-Structure#continuous-result-data) are another way to store data in the results file. This is used for things like the running apnea probability. The apnea algorithm contains both a continuous result (continuous apnea probability at any given time) as well as tagged events when the apnea probability is above 0.6 for a certain amount of time (and a few other circumstances are also met). 
 
