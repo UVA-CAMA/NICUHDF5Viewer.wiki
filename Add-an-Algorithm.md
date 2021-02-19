@@ -13,7 +13,7 @@ You'll want to start by forking the github repositories for NICUHDF5Viewer and f
         * BAP_Logo.png
         * ...
 
-## Before getting started - test to make sure everything works
+## Before diving in - test to make sure everything works
 Try running the viewer from MATLAB (note: I use release 2019a currently for my development) by running the script HDF5Viewer_v1_0_1.m. This should work exactly the same as the compiled version of the viewer. Also, try running the Batch Algorithm Processor by running BatchAlgorithmProcessor.m. Note that if you want to have code that matches a particular release of the Viewer or BAP, you can ask git to get the code at the spot of a particular release (see [Viewer release descriptions](https://github.com/amedwards/NICUHDF5Viewer/releases) and [BAP release descriptions](https://github.com/amedwards/BatchAlgorithmProcessor/releases))
 
 ## Make sure you understand which version of the algorithms you have
