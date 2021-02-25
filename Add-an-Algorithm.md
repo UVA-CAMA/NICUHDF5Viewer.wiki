@@ -24,18 +24,16 @@ To see the current version of the algorithms you have downloaded, look at the sc
 ## Add your new algorithm's name in algmask
 algmask.m is called by both the Viewer and the BAP to identify which algorithms to run. 
 
-First, add your new algorithm name to the BOTTOM of the masteralgmask list, along with a version number. This algorithm name can contain spaces. This name is visible to the user in the BAP algorithm selection menu.
+First, add a new row to the BOTTOM of the fullalgorithm list. In the first column, enter your algorithm display name (this is what is visible to the user in the Batch Algoirthm Processor algorithm selection menu). This algorithm name can contain spaces. Then, add your algorithm result name to the second column (this is what is stored in the results file). Next, add a version number to the third column (hint: start with 1! - these should be integers). Finally, put a comment with the algorithm number (just add one to the previous algorithm number in the list). Here is an example algorithm listing. 
 
-Second, add your algorithm result name to the BOTTOM of the resultname list, along with the same version number you used above. Use the /Results/Name format. Do not use spaces. This is how the results of your algorithm will be reference in the results file. 
+    'Hourly HR Mean',                        '/Results/HourlyHRMean',               1;...% 52
 
-Finally, add the _algorithm number_ (the row in the masteralgmask/resultname list) to the matrix at the bottom of algmask.m. This tells the Viewer/BAP to actually call the algorithm.
+Then, you will need to add the _algorithm number_ (the commented number above) to the matrix at the bottom of algmask.m. This tells the Viewer/BAP to actually call the algorithm. Any algorithms whose numbers are not in the list will not be displayed in the Batch Algorithm Processor or run by the Viewer's Run All Tagging Algorithms button.
 
 ## Add your new algorithm to run_all_tagging_algs.m
 run_all_tagging_algs.m is also called by both the Viewer and the BAP.
 
-Update nalgs on line 2 of run_all_tagging_algs.m to be the new length of the algorithm list (this should be the same as the _algorithm number_ we added to the bottom of algmask.m).
-
-Within the runalg subfunction of run_all_tagging_algs.m, add a new case with the algorithm number. This is where we call your algorithm. Provide a short one line comment explaining what your algorithm does. Then call your algorithm below
+Within the runalg subfunction of run_all_tagging_algs.m, add a new case with the algorithm number (this is the commented number we mentioned above). This is where we call your algorithm. Provide a short one line comment explaining what your algorithm does. Then call your algorithm below
 
 Inputs: The algorithm should take as an input "info" at minimum.
 Outputs: The outputs of your algorithm should be [result,t_temp,tag,tagcol]. 
