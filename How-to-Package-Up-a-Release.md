@@ -2,10 +2,28 @@ This is for advanced users only! If you are just using our software, don't worry
 
 ## Getting Ready
 * You should have repositories on your computer with code for both the NICUHDF5Viewer and BatchAlgorithmProcessor. (Remembering of course that both repositories must be in their own folders under a single umbrella directory because BAP calls code from the Viewer.)
-* You should have all your changes committed on github. If you want to release from a different branch, make sure you are on the branch you want to release and that your copy of everything that you are looking at on your computer is good for release.
 * Make sure you are using MATLAB 2019a. The runtime compiler changes between releases. The 2017b version had a graphing glitch that caused problems. Future versions may have deprecated functionality that we expect to use. Use newer versions at your own risk.
 
+## Update the displayed version number
+* HDF5Viewer: 
+    * Right click on HDF5Viewer_v1_0_1.fig
+    * Select "Open in GUIDE"
+    * Right click somewhere in the gridded background of the GUI
+    * Select "Property Inspector"
+    * Change Name to HDF5Viewer_vX_X to have your new version number
+    * Click elsewhere in the Property Inspector window so that the new version number is saved
+    * Close the Property Inspector window
+    * Hit the save icon in the GUIDE GUI
+    * Close the GUIDE GUI
+    * Change the version number in the help menu
+        * in HDF5Viewer_v1_0_1.m, find the help_menu_about_Callback
+        * Change the version number in the msgbox
+
+## Sync with GitHub
+* You should have all your changes committed on github. If you want to release from a different branch, make sure you are on the branch you want to release and that your copy of everything that you are looking at on your computer is good for release.
+
 ## Making a Project File for NICUHDF5Viewer
+_Note: project files are currently on the gitignore list. You can change this if you wish, but I was trying to avoid bloating the repository with binary files_
 * Go to the APPS tab at the top of MATLAB.
 * Hit the dropdown menu and find "Application Compiler" under the "Application Development" subsection
 * If you are at UVA, you can find my most recent project file on my computer located under CAMA/Amanda/NICUHDF5Viewer/HDF5Viewer_vX_X.prj
@@ -41,3 +59,6 @@ This is for advanced users only! If you are just using our software, don't worry
         * Uncheck the box: Do not display the Windows Command Shell (console) for execution
         * Check the box: Create log file
         * Log File: HDF5ViewerX.XLog (put the version number where the X.X is)
+
+# Do the packaging
+* Open up the project file (.prj) and 
