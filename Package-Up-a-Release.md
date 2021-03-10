@@ -60,10 +60,20 @@ _Note: project files are currently on the gitignore list. You can change this if
         * Check the box: Create log file
         * Log File: HDF5ViewerX.XLog (put the version number where the X.X is)
 
-# Do the packaging
+## Do the packaging
 * Open up the project file (.prj) and hit the green package checkmark
 * Open the for_redistribution folder - the executable file you want to send out is MyAppInstaller_web.exe
 
-# Tag the git repository at this spot
+## Tag the git repository at this spot
+    git tag -a vX.X -m "Give a detailed commit message that has all the updates since the last release"
+    git push origin vX.X
 
-# Create a release on github
+## Create a release on github
+* Pull up the tag you just created (go to the repository and click the list of tags)
+* Create a release from the tag by clicking on the 3 dots to the right of the tag and hit "create a release"
+* Provide the same detailed information that was provided in the commit message above. This should be a summary of all major changes since the last release (not just since the last commit)
+* Provide a list of all algorithms and all algorithm versions included
+* Click the button "Attach binaries by dropping them here or selecting them" 
+* Upload the MyAppInstaller_web.exe file we created earlier
+* Change the name of MyAppInstaller_web.exe to HDF5ViewervX.XInstaller.exe
+* Hit "Publish Release"
