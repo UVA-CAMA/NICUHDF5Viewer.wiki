@@ -61,4 +61,9 @@ _Note: project files are currently on the gitignore list. You can change this if
         * Log File: HDF5ViewerX.XLog (put the version number where the X.X is)
 
 # Do the packaging
-* Open up the project file (.prj) and 
+* Open up the project file (.prj) and hit the green package checkmark
+* Open the for_redistribution folder - the executable file you want to send out is MyAppInstaller_web.exe
+
+# Tag the git repository at this spot
+
+# Create a release on github
