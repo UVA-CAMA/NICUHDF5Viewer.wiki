@@ -6,7 +6,7 @@
 
 * Universal File Converter 
   * Ryan Bobko's Code that does the heavy lifting is here: [fmtcnv](https://github.com/Ostrich-Emulators/PreVent)
-  * My Java shell for his code is here: [UFC GitHub Repository](https://github.com/amedwards/UniversalFileConverter)
+  * Amanda's Java shell for his code is here: [UFC GitHub Repository](https://github.com/amedwards/UniversalFileConverter)
 * Batch Algorithm Processor 
   * Code available in separate [BAP GitHub Repository](https://github.com/amedwards/BatchAlgorithmProcessor)
   * Note that BAP calls most of its code from the HDF5 Viewer Library - this is just the shell that runs BAP
