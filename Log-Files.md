@@ -37,5 +37,9 @@ Here is an example of what you may see as an output from the apnea algorithm whe
 
 [[/images/LogFileStructure/LogFileApnea.PNG|LogFileApnea.PNG]]
 
+Here is an example of when the apnea algorithm has already been run (you don't see the duplicate lines for tags and QRS because it doesn't run the algorithm at all).
+
+[[/images/LogFileStructure/LogFileApneaPreviouslyRun.PNG|LogFileApneaPreviouslyRun.PNG]]
+
 ### Merged Log Files
 When results files are merged, the log files will also be merged. When log files are merged, they are simply vertically concatenated. The merged log file will contain the name of the first log file but with merged.mat at the end.
