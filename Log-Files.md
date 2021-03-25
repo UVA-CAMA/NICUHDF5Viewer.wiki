@@ -3,8 +3,8 @@ Using NICUHDF5Viewer v4.0 or later or BAP vX.X or later will generate a log.mat 
 ### The Log File Contains:
 * algorithm - A list of all the algorithms that were called to run on a particular file
 * version - The version number of those algorithms
-* [success](###The-Success-Messages) - Whether that algorithm was successful
-* [error](###The-Error-Stack-Trace) - An error stacktrace (if the algorithm was unsuccessful)
+* [success](###the-success-messages) - Whether that algorithm was successful
+* [error](###the-error-stack-trace) - An error stacktrace (if the algorithm was unsuccessful)
 * filename - The name of the source (hdf5) file
 
 A screenshot of a log file:
