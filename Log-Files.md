@@ -1,4 +1,4 @@
-Using NICUHDF5Viewer v4.0 or later or BAP vX.X or later will generate a log.mat file alongside each result file. The log file will have the name of the source file but with log.mat at the end. 
+Using NICUHDF5Viewer v4.0 or later or BAP v2.0 or later will generate a log.mat file alongside each result file. The log file will have the name of the source file but with log.mat at the end. 
 
 ### The Log File Contains:
 * algorithm - A list of all the algorithms that were called to run on a particular file
