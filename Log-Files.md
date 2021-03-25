@@ -33,7 +33,7 @@ The messages you can get are the following:
 * QRS Cleanly exited - this occurs in two scenarios: 1. when the source qrs signal is not available to run qrs detection on 2. the apnea algorithm has the option to run qrs detection if it has not already happened, but if it hasn't run qrs detection, it will simply return a "QRS Cleanly exited" message.
 * Previously run - the algorithm (of this specific version number) has already been run and results are already stored in the results file. The algorithm was not re-run.
 
-Here is an example of what you may see as an output from the apnea algorithm when QRS detection had already been run before the apnea algorithm was called:
+Here is an example of what you may see as an output from the apnea algorithm when QRS detection had already been run before the apnea algorithm was called (note, the large number of rows in this file is because this screenshot is from a merged log file):
 
 [[/images/LogFileStructure/LogFileApnea.PNG|LogFileApnea.PNG]]
 
