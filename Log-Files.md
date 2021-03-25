@@ -1,4 +1,4 @@
-Using NICUHDF5Viewer v4.0 or later or BAP vX.X or later will generate a log.mat file alongside each result file. 
+Using NICUHDF5Viewer v4.0 or later or BAP vX.X or later will generate a log.mat file alongside each result file. The log file will have the name of the source file but with log.mat at the end. 
 
 ### The log file contains 
 * A list of all the algorithms that were called to run on a particular file
@@ -32,6 +32,9 @@ The messages you can get are the following:
 * QRS Cleanly exited - this occurs in two scenarios: 1. when the source qrs signal is not available to run qrs detection on 2. the apnea algorithm has the option to run qrs detection if it has not already happened, but if it hasn't run qrs detection, it will simply return a "QRS Cleanly exited" message.
 * Previously run - the algorithm (of this specific version number) has already been run and results are already stored in the results file. The algorithm was not re-run.
 
-Here is an example of what you may see as an output from the apnea algorithm:
+Here is an example of what you may see as an output from the apnea algorithm when QRS detection had already been run before the apnea algorithm was called:
 
 [[/images/LogFileStructure/LogFileApnea.PNG|LogFileApnea.PNG]]
+
+### Merged Log Files
+When results files are merged, the log files will also be merged. When log files are merged, they are simply vertically concatenated. The merged log file will contain the name of the first log file but with merged.mat at the end.
