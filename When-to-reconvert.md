@@ -1,0 +1,19 @@
+So, you have an HDF5 file and you want to know if it has been converted with a new-enough version of the UFC. Here is how you figure that out!
+
+Start by figuring out what version of UFC it was converted with. To do that, check out [What UFC Version Is This HDF5 File From]. Then, depending on your source file type, use the following list to determine whether or not to re-convert.
+
+STP XML: 
+* No change in UFC v1.4.0
+* Best if using 1.2.0 or later
+* Must reconvert if converted using 1.1.0 or earlier
+
+Data Warehouse Connect: 
+* No change in UFC v1.4.0
+* Must use UFC 1.2.0 or later
+
+TDMS: 
+* Must use UFC v1.4.0
+
+WFDB: 
+* No change in UFC v1.4.0
+* Must use UFC 1.2.0 or later
