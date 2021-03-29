@@ -2,6 +2,10 @@ So you have an hdf5 file and you want to know where it came from. Here is how yo
 
 Go to matlab and type in the following:
 
+    h5readatt('PathToYourFile','/','Build Number')
+
+If you'd like some more information about your file in general, type
+
     h5disp('PathToYourFile')
 
 Here is an example (numbers and dates have been scrambled for deidentification):
@@ -28,7 +32,7 @@ You will get a long long output which starts with this segment:
             'Layout Version':  '4.1.0'
             'HDF5 Version':  '1.8.20'
 
-Do not be confused by the HDF5 Version. This is NOT related to our software version numbers. What you want to look at is the 'Build Number'. In the above example the build number is **dde933d1**. 
+Do not be confused by the HDF5 Version or the Layout Version. These are NOT related to our software version numbers. What you want to look at is the 'Build Number'. In the above example the build number is **dde933d1**. 
 
 This can be matched with the UFC release using the table below: 
 
