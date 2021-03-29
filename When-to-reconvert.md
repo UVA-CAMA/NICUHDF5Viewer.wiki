@@ -4,16 +4,16 @@ Start by figuring out what version of UFC it was converted with. To do that, che
 
 STP XML: 
 * No change in UFC v1.4.0
-* Best if using 1.2.0 or later
-* Must reconvert if converted using 1.1.0 or earlier
+* Best if using 1.2.0 (build 0119e4b3) or later (max and mins have been added to the hdf5 file)
+* Must reconvert if converted using 1.1.0 (build ee05b9a6) or earlier
 
 Data Warehouse Connect: 
 * No change in UFC v1.4.0
-* Must use UFC 1.2.0 or later
+* Must use UFC 1.2.0 (build 0119e4b3) or later
 
 TDMS: 
 * Must use UFC v1.4.0
 
 WFDB: 
 * No change in UFC v1.4.0
-* Must use UFC 1.2.0 or later
+* Must use UFC 1.2.0 (build 0119e4b3) or later
