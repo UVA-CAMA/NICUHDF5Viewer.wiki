@@ -32,3 +32,4 @@ This is for advanced users only! If you are just using our software, don't worry
     * Rename the file to contain the new UFC version number
     * The reason this .bat file exists is that some computer security systems don't let the users directly run the .jar file, so we created this batch file for them to run instead. Plus, when you use the .bat file, you can see the output scrolling by as you go, which is nice!
 * Zip up your UFC_vX.X.X folder and keep the zipped folder within CAMA/Amanda as well. This zipped folder is what you will send out.
+* Make sure to commit the newest changes to the GitHub repository.
