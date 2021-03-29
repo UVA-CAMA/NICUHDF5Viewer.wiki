@@ -26,4 +26,4 @@ You will get a long long output which starts with this segment:
             'Layout Version':  '4.1.0'
             'HDF5 Version':  '1.8.20'
 
-Do not be confused by the HDF5 Version or the Layout Version. These are NOT related to our software version numbers.
+Do not be confused by the HDF5 Version or the Layout Version. These are NOT related to our software version numbers. The build number will help you map to the version of the UFC that was used for this conversion. In the above example the build number is **dde933d1**. This can be matched with the UFC release version in [[What UFC Version Is This HDF5 File From]] to determine that the file in the example above was converted with UFC v1.1.3.
