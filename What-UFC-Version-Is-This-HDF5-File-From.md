@@ -32,17 +32,17 @@ Do not be confused by the HDF5 Version. This is NOT related to our software vers
 
 This can be matched with the UFC release using the table below: 
 
-|UFC    |fmtcnv |build   |
-|-------|-------|--------|
-|1.2.0	|4.3.0	|0119e4b3|
-|1.1.7	|4.1.3	|74f27f7f|
-|1.1.6	|4.1.1	|7ba06b96|
-|1.1.5	|4.1.0	|61e5b5ac|
-|1.1.4	|4.1.0	|666ff97f|
-|1.1.3	|4.0.9	|dde933d1|
-|1.1.2	|4.0.8	|f0cfce4e|
-|1.1.1	|4.0.6	|a54a8465|
-|1.1.0	|4.0.5	|ee05b9a6|
+|UFC    |fmtcnv |build   | Layout Version |
+|-------|-------|--------|----------------|
+|1.2.0	|4.3.0	|0119e4b3|4.1.1           |
+|1.1.7	|4.1.3	|74f27f7f|4.1.0           |
+|1.1.6	|4.1.1	|7ba06b96|4.1.0           |
+|1.1.5	|4.1.0	|61e5b5ac|           |
+|1.1.4	|4.1.0	|666ff97f|4.1.0           |
+|1.1.3	|4.0.9	|dde933d1|4.1.0           |
+|1.1.2	|4.0.8	|f0cfce4e|4.0.1           |
+|1.1.1	|4.0.6	|a54a8465|4.0.1           |
+|1.1.0	|4.0.5	|ee05b9a6|           |
 
 Thus, the file in the example below was converted with UFC v1.1.3.
 
