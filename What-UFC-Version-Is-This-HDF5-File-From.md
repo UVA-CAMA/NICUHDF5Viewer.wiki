@@ -1,10 +1,8 @@
 So you have an hdf5 file and you want to know where it came from. Here is how you can find out!
 
-Go to matlab and type in the following:
+Go to matlab and type in the following to find the build number:
 
     h5readatt('PathToYourFile','/','Build Number')
-
-This will return a build number, such as **dde933d1**.
 
 The build number can be matched with the UFC release using the table below: 
 
@@ -20,8 +18,6 @@ The build number can be matched with the UFC release using the table below:
 |1.1.2	|4.0.8	|f0cfce4e|4.0.1           |Feb 26, 2019    |Feb 23, 2019       |
 |1.1.1	|4.0.6	|a54a8465|4.0.1           |Oct 29, 2018    |Oct 26, 2018       |
 |1.1.0	|4.0.5	|ee05b9a6|                |Sept 26, 2018   |                   |
-
-Thus, the file in the example below was converted with UFC v1.1.3.
 
 
 ***
