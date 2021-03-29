@@ -1,3 +1,5 @@
+This is for advanced users only! If you are just using our software, don't worry about this page. If you are in charge of releasing new versions of this software, this is for you!
+
 * Ryan Bobko makes new versions of the fmtcnv software and puts them in CAMA\PreVent\UVA\fmtcnv. 
 * Copy the newest fmtcnv version to CAMA\Amanda\fmtcnv_allversions for safekeeping and rename the folder to fmtcnv_vX.X.X.
 * Paste this new folder here as well: CAMA\Amanda\JavaProjects\UniversalFileConverterGUIv05
