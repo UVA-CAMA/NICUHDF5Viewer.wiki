@@ -32,8 +32,10 @@ This is for advanced users only! If you are just using our software, don't worry
 ## Sync with GitHub
 * You should have all your changes committed on github. If you want to release from a different branch, make sure you are on the branch you want to release and that your copy of everything that you are looking at on your computer is good for release.
 
-## Making a Project File for NICUHDF5Viewer
+## Making a Project File
 _Note: project files are currently on the gitignore list. You can change this if you wish, but I was trying to avoid bloating the repository with binary files_
+
+### For HDF5 Viewer
 * Go to the APPS tab at the top of MATLAB.
 * Hit the dropdown menu and find "Application Compiler" under the "Application Development" subsection
 * If you are at UVA, you can find my most recent project file on my computer located under CAMA/Amanda/NICUHDF5Viewer/HDF5Viewer_vX_X.prj
@@ -70,7 +72,7 @@ _Note: project files are currently on the gitignore list. You can change this if
         * Check the box: Create log file
         * Log File: HDF5ViewerX.XLog (put the version number where the X.X is)
 
-## Making a Project File for Batch Algorithm Processor
+### For Batch Algorithm Processor
 * Go to the APPS tab at the top of MATLAB.
 * Hit the dropdown menu and find "Application Compiler" under the "Application Development" subsection
 * If you are at UVA, you can find my most recent project file on my computer located under CAMA/Amanda/BatchAlgorithmGUI/BatchAlgorithmProcessor_vX_X.prj
