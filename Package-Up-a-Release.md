@@ -18,6 +18,16 @@ This is for advanced users only! If you are just using our software, don't worry
     * Change the version number in the help menu
         * in HDF5Viewer_v1_0_1.m, find the help_menu_about_Callback
         * Change the version number in the msgbox
+* Batch Algorithm Processor
+    * Right click on BatchAlgorithmProcessor.fig
+    * Select "Open in GUIDE"
+    * Right click somewhere in the gridded background of the GUI
+    * Select "Property Inspector"
+    * Change Name to BatchAlgorithmProcessor vX_X to have your new version number
+    * Click elsewhere in the Property Inspector window so that the new version number is saved
+    * Close the Property Inspector window
+    * Hit the save icon in the GUIDE GUI
+    * Close the GUIDE GUI
 
 ## Sync with GitHub
 * You should have all your changes committed on github. If you want to release from a different branch, make sure you are on the branch you want to release and that your copy of everything that you are looking at on your computer is good for release.
@@ -59,6 +69,52 @@ _Note: project files are currently on the gitignore list. You can change this if
         * Uncheck the box: Do not display the Windows Command Shell (console) for execution
         * Check the box: Create log file
         * Log File: HDF5ViewerX.XLog (put the version number where the X.X is)
+
+## Making a Project File for Batch Algorithm Processor
+* Go to the APPS tab at the top of MATLAB.
+* Hit the dropdown menu and find "Application Compiler" under the "Application Development" subsection
+* If you are at UVA, you can find my most recent project file on my computer located under CAMA/Amanda/BatchAlgorithmGUI/BatchAlgorithmProcessor_vX_X.prj
+* If you are not at UVA and want to replicate what we have done in prior releases, this is what you will have to do:
+    * **Type:** Standalone Application
+    * **Main File:** BatchAlgorithmProcessor.m
+    * **Radio button should select:** Runtime downloaded from the web
+    * **Application Name:** BatchAlgorithmProcessor
+    * **Version Number:** Pick your own
+    * **Splash Screen:** Use the BAP logo file in the git repository
+    * **Author Name, Email, Company:** Yours! (you can give Amanda Zimmet some credit too and include her name alongside yours if you'd like)
+    * **Description:** What we have: 
+        >Instructions for Running the Batch Algorithm Processor
+        >
+        >Begin in the STEP 1 box. 
+        >Select either “Choose Files” or “Choose Directory.” If you select “Choose Files,” you can select a group of individual files (as long as they are all in the same directory). If you choose “Choose Directory,” you can select a folder containing hdf5 files. It will find all of the hdf5 files present with a directory. The selected files will be displayed in the listbox. There is no need to manually select any of the files within that list. All files within the list will be used.
+        >
+        >Next, continue on to the STEP 2 box.
+        >Here, you can select (by highlighting using your mouse and the shift/ctrl keys) which algorithms you would like to run. 
+        >
+        >Finally, continue on to the STEP 3 box. 
+        >Hit the “Run” button. The line below the run button will tell you what file number you are on and a popup window will display the algorithm currently being processed. A error message will be displayed briefly if the BatchAlgorithmProcessor runs into any problems. You do not need to click "OK" on any of the pop-up windows. Simply wait until it says "Tagging Algorithms Complete" for the last file.
+    * **Command line input type options:** Treat inputs to the app as a MATLAB character vector
+    * **Additional installer options:** Default installation folder is %ProgramFiles% \HDF5Viewer\
+    * **Logo:** Use the PreVent logo file in the git repository
+    * **Files required for your appliction to run:** Most of these should auto-populate on their own, but a few will not auto-populate and you will need to manually add the following: (need to check that the ones in italics are still indeed needed)
+        * _calwavedata.m_
+        * mypb6a.m
+        * mypb6b.m
+        * _nicudrop.m_
+        * _qrs_detect2.m_
+        * _qrs_detect.m_
+        * _runQRSDetection.m_
+        * _tombqrs.m_
+        * VariableNames.mat
+        * wavelets.asc
+        * wavelets.inf
+        * wavelets.inf.mat
+        * wavelets.prv
+        * Wavelets_Info.mat
+    * **Additional runtime settings:**
+        * Uncheck the box: Do not display the Windows Command Shell (console) for execution
+        * Check the box: Create log file
+        * Log File: BAP_vX_X_Log (put the version number where the X_X is)
 
 ## Do the packaging
 * Open up the project file (.prj) and hit the green package checkmark
