@@ -37,8 +37,11 @@ This is for advanced users only! If you are just using our software, don't worry
 ## Releasing the New UFC
 * Make sure to commit the newest changes to the GitHub repository.
 * Tag the github repository at this point with the UFC version number and write a detailed commit message explaining what changed.
-    git tag -a vX.X -m "Give a detailed commit message that has all the updates since the last release"
-    git push origin vX.X
+
+    `git tag -a vX.X -m "Give a detailed commit message that has all the updates since the last release"`
+
+    `git push origin vX.X`
+
 * Create a release on github
     * Pull up the tag you just created (go to the repository and click the list of tags)
     * Create a release from the tag by clicking on the 3 dots to the right of the tag and hit "create a release"
