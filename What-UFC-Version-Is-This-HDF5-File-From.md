@@ -8,7 +8,7 @@ The build number can be matched with the UFC release using the table below:
 
 |UFC    |fmtcnv |build   | Layout Version |UFC Release Date|fmtcnv Release Date|
 |-------|-------|--------|----------------|----------------|-------------------|
-|1.4.0  |4.3.2  |b5333998|4.1.1           |                |                   |
+|1.4.0  |4.3.2  |7eecb17b|4.1.1           |                |                   |
 |1.2.0	|4.3.0	|0119e4b3|4.1.1           |July 15, 2020   |July 9, 2020       |
 |1.1.7	|4.1.3	|74f27f7f|4.1.0           |Oct 28, 2019    |Oct 18, 2019       |
 |1.1.6	|4.1.1	|7ba06b96|4.1.0           |July 25, 2019   |July 24, 2019       |
