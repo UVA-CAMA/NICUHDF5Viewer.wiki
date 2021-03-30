@@ -14,15 +14,13 @@ Box: Pre-Vent Shared Folder/LDCC Communications/Data Collection/Universal File C
 
 Collab: Waveform Data Resources/PreVent/Universal File Converter/UFC_v1.1.7.zip
 
-### Batch Algorithm Processor v1.5
+### Batch Algorithm Processor v2.0
 
- [Batch Algorithm Processor v1.5 Installer](https://github.com/amedwards/BatchAlgorithmProcessor/releases/download/v1.5/BAP_v1.5Installer.exe)
+ [Batch Algorithm Processor v2.0 Installer](https://github.com/amedwards/BatchAlgorithmProcessor/releases/download/v2.0/BAP_v2.0Installer.exe)
 
-Box: Pre-Vent Shared Folder/LDCC Communications/Data Collection/Batch Algorithm Processor/BAP_v1.5
+ [Information about this release](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v2.0)
 
-Collab: Waveform Data Resources/PreVent/Batch Algorithm Processor/BAP_v1.5
-
-[Links to Old Releases of the Batch Algorithm Processor](https://github.com/amedwards/BatchAlgorithmProcessor/releases)
+ [Links to Old Releases of the Batch Algorithm Processor](https://github.com/amedwards/BatchAlgorithmProcessor/releases)
 
 ### Run All Tagging Algorithms cmd v1.1
 
