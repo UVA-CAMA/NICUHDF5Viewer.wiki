@@ -6,13 +6,10 @@
 
  [Links to Old Releases of the HDF5 Viewer](https://github.com/amedwards/NICUHDF5Viewer/releases)
 
-### Universal File Converter v1.1.7
+### Universal File Converter v1.4.0
 
- [UFC v1.1.7](https://collab.its.virginia.edu/access/content/group/0db53696-9237-44ef-90a9-a7aaf7ee3ad7/PreVent/Universal%20File%20Converter/UFC_v1.1.7.zip)
-
-Box: Pre-Vent Shared Folder/LDCC Communications/Data Collection/Universal File Converter/UFC_v1.1.7.zip
-
-Collab: Waveform Data Resources/PreVent/Universal File Converter/UFC_v1.1.7.zip
+ [UFC v1.4.0](https://github.com/amedwards/UniversalFileConverter/releases/download/v1.4.0/UFC_v1.4.0.zip)
+ [Information about this release](https://github.com/amedwards/UniversalFileConverter/releases/tag/v1.4.0)
 
 ### Batch Algorithm Processor v2.0
 
