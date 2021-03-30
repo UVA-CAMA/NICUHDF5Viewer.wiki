@@ -139,3 +139,4 @@ _Note: project files are currently on the gitignore list. You can change this if
 ## Update the documentation
 * Link to the release on the page [[Version Release Notes]]
 * Update the [[Algorithms]] page
+* Update the [[Download the Newest Software]] page
