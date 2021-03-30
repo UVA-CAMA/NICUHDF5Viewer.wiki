@@ -17,7 +17,7 @@ The build number can be matched with the UFC release using the table below:
 |1.1.3	|4.0.9	|dde933d1|4.1.0           |April 24, 2019  |March 27, 2019     |
 |1.1.2	|4.0.8	|f0cfce4e|4.0.1           |Feb 26, 2019    |Feb 23, 2019       |
 |1.1.1	|4.0.6	|a54a8465|4.0.1           |Oct 29, 2018    |Oct 26, 2018       |
-|1.1.0	|4.0.5	|ee05b9a6|                |Sept 26, 2018   |                   |
+|1.1.0	|4.0.5	|ee05b9a6|4.0.0           |Sept 26, 2018   |                   |
 
 
 ***
