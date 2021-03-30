@@ -14,5 +14,5 @@
 ## Advanced Users
 * [[Version Release Notes]]
 * [[Add an Algorithm]]
-* [[Package Up a Release]]
+* [[Package Up a Release of HDF5 Viewer and BAP]]
 * [[Updating and Releasing the UFC]]
