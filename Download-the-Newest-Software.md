@@ -1,10 +1,7 @@
 ### HDF5 Viewer v3.3
 
- [HDF5 Viewer v3.3 Installer](https://github.com/amedwards/NICUHDF5Viewer/releases/download/v3.3/HDF5Viewer_v3.3Installer.exe)
-
-Box: Pre-Vent Shared Folder/LDCC Communications/Data Collection/HDF5Viewer/HDF5Viewer_v3.3
-
-Collab: Waveform Data Resources/PreVent/HDF5Viewer/HDF5Viewer 3.3
+ [HDF5 Viewer v4.0 Installer](https://github.com/amedwards/NICUHDF5Viewer/releases/download/v4.0/HDF5Viewer_v4.0Installer.exe)
+ [Information about this release](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v4.0)
 
  [Links to Old Releases of the HDF5 Viewer](https://github.com/amedwards/NICUHDF5Viewer/releases)
 
