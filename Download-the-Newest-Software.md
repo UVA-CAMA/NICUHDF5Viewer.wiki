@@ -20,17 +20,15 @@
 
  [Links to Old Releases of the Batch Algorithm Processor](https://github.com/amedwards/BatchAlgorithmProcessor/releases)
 
-### Merge Tags v1.7
+### Merge Tags v2.0
 
-[What does Merge Tags Do and How do I Use It?](https://github.com/amedwards/NICUHDF5Viewer/wiki/What-does-Merge-Tags-do-and-how-do-I-use-it%3F)
+ [What does Merge Tags Do and How do I Use It?](https://github.com/amedwards/NICUHDF5Viewer/wiki/What-does-Merge-Tags-do-and-how-do-I-use-it%3F)
 
- [Merge Tags v1.7 Installer](https://github.com/amedwards/MergeTags/releases/download/v1.7/MergeTags_v1.7Installer.exe)
+ [Merge Tags v2.0 Installer](https://github.com/amedwards/MergeTags/releases/download/v2.0/MergeTags_v2.0Installer.exe)
 
-Box: Pre-Vent Shared Folder/LDCC Communications/Data Collection/Summary Programs/Merge Tags/Merge Tags v1.7
+ [Information about this release](https://github.com/amedwards/MergeTags/releases/tag/v2.0)
 
-Collab: Waveform Data Resources/PreVent/Summary Programs/Merge Tags/Merge Tags v1.7
-
-[Links to Old Releases of Merge Tags](https://github.com/amedwards/MergeTags/releases)
+ [Links to Old Releases of Merge Tags](https://github.com/amedwards/MergeTags/releases)
 
 ### Run All Tagging Algorithms cmd v1.1
 
