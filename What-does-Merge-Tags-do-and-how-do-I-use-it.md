@@ -18,8 +18,4 @@ This script can be used to merge a bunch of separate results files from a single
 
 ### The compiled version of the code is available here:
 
- [Merge Tags v1.7 Installer](https://github.com/amedwards/MergeTags/releases/download/v1.7/MergeTags_v1.7Installer.exe)
-
-Box: Pre-Vent Shared Folder/LDCC Communications/Data Collection/Summary Programs/Merge Tags/Merge Tags v1.6
-
-Collab: Waveform Data Resources/PreVent/Summary Programs/Merge Tags/Merge Tags v1.6
+ [Merge Tags v2.0 Installer](https://github.com/amedwards/MergeTags/releases/download/v2.0/MergeTags_v2.0Installer.exe)
