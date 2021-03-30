@@ -20,12 +20,6 @@
 
  [Links to Old Releases of the Batch Algorithm Processor](https://github.com/amedwards/BatchAlgorithmProcessor/releases)
 
-### Run All Tagging Algorithms cmd v1.1
-
- [Run All Tagging Algorithms cmd v1.1](https://collab.its.virginia.edu/access/content/group/0db53696-9237-44ef-90a9-a7aaf7ee3ad7/PreVent/BAP_CommandLine/v1.1/MyAppInstaller_web.exe)
-
-Collab: Waveform Data Resources/PreVent/Run_All_Tagging_Algorithms_cmd/v1.1
-
 ### Merge Tags v1.7
 
 [What does Merge Tags Do and How do I Use It?](https://github.com/amedwards/NICUHDF5Viewer/wiki/What-does-Merge-Tags-do-and-how-do-I-use-it%3F)
@@ -37,6 +31,12 @@ Box: Pre-Vent Shared Folder/LDCC Communications/Data Collection/Summary Programs
 Collab: Waveform Data Resources/PreVent/Summary Programs/Merge Tags/Merge Tags v1.7
 
 [Links to Old Releases of Merge Tags](https://github.com/amedwards/MergeTags/releases)
+
+### Run All Tagging Algorithms cmd v1.1
+
+ [Run All Tagging Algorithms cmd v1.1](https://collab.its.virginia.edu/access/content/group/0db53696-9237-44ef-90a9-a7aaf7ee3ad7/PreVent/BAP_CommandLine/v1.1/MyAppInstaller_web.exe)
+
+Collab: Waveform Data Resources/PreVent/Run_All_Tagging_Algorithms_cmd/v1.1
 
 ### Summary Scripts
 
