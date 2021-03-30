@@ -1,5 +1,6 @@
 This is for advanced users only! If you are just using our software, don't worry about this page. If you are in charge of releasing new versions of this software, this is for you!
 
+## Updating the UFC to Use a New fmtcnv
 * Ryan Bobko makes new versions of the fmtcnv software and puts them in CAMA\PreVent\UVA\fmtcnv. 
 * Copy the newest fmtcnv version to CAMA\Amanda\fmtcnv_allversions for safekeeping and rename the folder to fmtcnv_vX.X.X.
 * Paste this new folder here as well: CAMA\Amanda\JavaProjects\UniversalFileConverterGUIv05
@@ -32,4 +33,19 @@ This is for advanced users only! If you are just using our software, don't worry
     * Rename the file to contain the new UFC version number
     * The reason this .bat file exists is that some computer security systems don't let the users directly run the .jar file, so we created this batch file for them to run instead. Plus, when you use the .bat file, you can see the output scrolling by as you go, which is nice!
 * Zip up your UFC_vX.X.X folder and keep the zipped folder within CAMA/Amanda as well. This zipped folder is what you will send out.
+
+## Releasing the New UFC
 * Make sure to commit the newest changes to the GitHub repository.
+* Tag the github repository at this point with the UFC version number and write a detailed commit message explaining what changed.
+    git tag -a vX.X -m "Give a detailed commit message that has all the updates since the last release"
+    git push origin vX.X
+* Create a release on github
+    * Pull up the tag you just created (go to the repository and click the list of tags)
+    * Create a release from the tag by clicking on the 3 dots to the right of the tag and hit "create a release"
+    * Provide the same detailed information that was provided in the commit message above. This should be a summary of all major changes since the last release (not just since the last commit)
+    * Click the button "Attach binaries by dropping them here or selecting them" 
+    * Upload the zipped UFC_vX.X.X folder
+    * Hit "Publish Release"
+* Put the build number and fmtcnv information in the table here [[What UFC Version is this HDF5 File From]]
+* Update the page [[When to Reconvert]] for each of the file formats
+* Link to the release on the page [[Version Release Notes]]
