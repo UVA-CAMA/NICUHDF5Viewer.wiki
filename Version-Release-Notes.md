@@ -23,8 +23,8 @@
 | 1.2               | May 1, 2019    | [BAP_v1.2 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v1.2)|
 | 1.3 beta          | May 9, 2019    | [BAP_v1.3 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v1.4)|
 | 1.4               | Sept 4, 2019   | [BAP_v1.4 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v1.4)|
-| 2.0 beta          | Nov 13, 2019   | [BAP_v2.0 Release Notes]|
 | 1.5               | May 15, 2020   | [BAP_v1.5 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v1.5)|
+| 2.0               | March 30, 2021 | [BAP_v2.0 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v2.0)|
 
 ## HDF5 Viewer
 
@@ -34,7 +34,7 @@
 | 3.1               | May 1, 2019    | [HDF5Viewer_v3.1 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v3.1)|
 | 3.2               | Sept 4, 2019   | [HDF5Viewer_v3.2 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v3.2)|
 | 3.3               | May 19, 2020   | [HDF5Viewer_v3.3 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v3.3)|
-| 4.0               | March 30, 2020 | [HDF5Viewer_v4.0 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v4.0)|
+| 4.0               | March 30, 2021 | [HDF5Viewer_v4.0 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v4.0)|
 
 ## Merge Tags
 
