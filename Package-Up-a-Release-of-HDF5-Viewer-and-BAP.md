@@ -135,3 +135,7 @@ _Note: project files are currently on the gitignore list. You can change this if
 * Upload the MyAppInstaller_web.exe file we created earlier
 * Change the name of MyAppInstaller_web.exe to HDF5ViewervX.XInstaller.exe
 * Hit "Publish Release"
+
+## Update the documentation
+* Link to the release on the page [[Version Release Notes]]
+* Update the [[Algorithms]] page
