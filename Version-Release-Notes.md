@@ -13,7 +13,7 @@
 | 1.1.5             | July 8, 2019   | [UFC_v1.1.5 Release Notes]|
 | 1.1.6             | July 25, 2019  | [UFC_v1.1.6 Release Notes]|
 | 1.1.7             | Oct 18, 2019   | [UFC_v1.1.7 Release Notes]|
-| 1.2.0             |
+| 1.4.0             | March 30, 2021 | [UFC_v1.4.0 Release Notes](https://github.com/amedwards/UniversalFileConverter/releases/tag/v1.4.0)|
 
 ## Batch Algorithm Processor
 
