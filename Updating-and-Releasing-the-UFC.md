@@ -50,3 +50,4 @@ This is for advanced users only! If you are just using our software, don't worry
 * Put the build number and fmtcnv information in the table here [[What UFC Version is this HDF5 File From]]
 * Update the page [[When to Reconvert]] for each of the file formats
 * Link to the release on the page [[Version Release Notes]]
+* Update the page [[Download the Newest Software]]
