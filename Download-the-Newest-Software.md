@@ -9,6 +9,7 @@
 ### Universal File Converter v1.4.0
 
  [UFC v1.4.0](https://github.com/amedwards/UniversalFileConverter/releases/download/v1.4.0/UFC_v1.4.0.zip)
+
  [Information about this release](https://github.com/amedwards/UniversalFileConverter/releases/tag/v1.4.0)
 
 ### Batch Algorithm Processor v2.0
