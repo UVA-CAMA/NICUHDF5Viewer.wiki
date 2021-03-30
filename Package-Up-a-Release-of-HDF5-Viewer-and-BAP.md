@@ -129,6 +129,7 @@ _Note: project files are currently on the gitignore list. You can change this if
 ## Create a release on github
 * Pull up the tag you just created (go to the repository and click the list of tags)
 * Create a release from the tag by clicking on the 3 dots to the right of the tag and hit "create a release"
+* In your release note, be SURE to list which version of BAP/Viewer is compatible with this version of the Viewer/BAP! (ex. release v4.0 of the viewer has the same algorithms as BAP v2.0. In the release notes for Viewer v4.0, the first line says "Compatible with BAP v2.0."
 * Provide the same detailed information that was provided in the commit message above. This should be a summary of all major changes since the last release (not just since the last commit)
 * Provide a list of all algorithms and all algorithm versions included
 * Click the button "Attach binaries by dropping them here or selecting them" 
