@@ -1,4 +1,4 @@
-### HDF5 Viewer v3.3
+### HDF5 Viewer v4.0
 
  [HDF5 Viewer v4.0 Installer](https://github.com/amedwards/NICUHDF5Viewer/releases/download/v4.0/HDF5Viewer_v4.0Installer.exe)
  [Information about this release](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v4.0)
