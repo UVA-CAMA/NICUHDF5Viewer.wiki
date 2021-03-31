@@ -14,4 +14,5 @@ As shown on the [[Home]] page, this data processing pipeline is made up of a few
 In short, this puts data from all the sites into a single format. This is shared between the sites as a java wrapper around the command-line-executable code written by Ryan Bobko. This was written in java to enable sites who did not have admin privileges on the servers containing the big raw data files to still do the file conversion (since Java isn't too contentious of a thing to download on most computers). The UFC provides a simple graphical user interface (GUI) to allow non-technical users to hit run on these conversion jobs without having to deal with command line. Large batches of files can be run at once. Multiple instances of the UFC can be run to take advantage of multiple cores (purposely not built-in so as not to overwhelm the converting computer if someone needs to do other tasks on it while this long process runs in the background). 
 
 ### Step 2: Run Algorithms on the Data with the Batch Algorithm Processor (BAP)
-The BAP is 
+
+_Paused here to edit another page. Will return shortly to write out the rest of this story!_
