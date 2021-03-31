@@ -18,3 +18,6 @@ TDMS:
 WFDB: 
 * Must use UFC 1.2.0 (build 0119e4b3) or later
 * No change in UFC v1.4.0 (build 7eecb17b)
+
+Case Western .dat Files:
+* You don't have to convert, of course!
