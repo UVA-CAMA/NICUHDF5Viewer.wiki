@@ -4,7 +4,7 @@ Here is the status as known to the LDCC:
 
 | Site          |CWRU        | NU         |WUSTL       |UAB         |UM          |
 |---------------|------------|------------|------------|------------|------------|
-|Received Email | 3/31/21    |            |            |            |            |
+|Received Email | 3/31/21    | 3/31/21    |            |            |            |
 |Files Converted| N/A        |            |            |            |            |
 |BAP Completed  |            |            |            |            |            |
 |Results Merged |            |            |            |            |            |
