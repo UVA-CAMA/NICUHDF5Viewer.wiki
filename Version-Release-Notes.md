@@ -1,3 +1,38 @@
+## HDF5 Viewer
+
+|**Version Number** |**Release Date**| **Release Notes**|
+|-------------------|----------------|------------------|
+| 3.0               | April 24, 2019 | [HDF5Viewer_v3.0 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v3.0)|
+| 3.1               | May 1, 2019    | [HDF5Viewer_v3.1 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v3.1)|
+| 3.2               | Sept 4, 2019   | [HDF5Viewer_v3.2 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v3.2)|
+| 3.3               | May 19, 2020   | [HDF5Viewer_v3.3 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v3.3)|
+| 4.0               | March 30, 2021 | [HDF5Viewer_v4.0 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v4.0)|
+
+## Batch Algorithm Processor
+
+|**Version Number** |**Release Date**| **Release Notes**|
+|-------------------|----------------|------------------|
+| 1.1               | April 24, 2019 | [BAP_v1.1 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v1.1)|
+| 1.2               | May 1, 2019    | [BAP_v1.2 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v1.2)|
+| 1.3 beta          | May 9, 2019    | [BAP_v1.3 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v1.4)|
+| 1.4               | Sept 4, 2019   | [BAP_v1.4 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v1.4)|
+| 1.5               | May 15, 2020   | [BAP_v1.5 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v1.5)|
+| 2.0               | March 30, 2021 | [BAP_v2.0 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v2.0)|
+
+## Merge Tags
+
+|**Version Number** |**Release Date**| **Release Notes**|
+|-------------------|----------------|------------------|
+| 1.0               | May 2, 2019    | [MergeTags_v1.0 Release Notes]|
+| 1.1               | May 3, 2019    | [MergeTags_v1.1 Release Notes]|
+| 1.2               | May 3, 2019    | [MergeTags_v1.2 Release Notes]|
+| 1.3               | May 9, 2019    | [MergeTags_v1.3 Release Notes](https://github.com/amedwards/MergeTags/releases/tag/v1.3)|
+| 1.4               | May 11, 2020   | [MergeTags_v1.4 Release Notes](https://github.com/amedwards/MergeTags/releases/tag/v1.4)|
+| 1.5               | May 15, 2020   | [MergeTags_v1.5 Release Notes](https://github.com/amedwards/MergeTags/releases/tag/v1.5)|
+| 1.6               | May 22, 2020   | [MergeTags_v1.6 Release Notes](https://github.com/amedwards/MergeTags/releases/tag/v1.6)|
+| 1.7               | July 2, 2020   | [MergeTags_v1.7 Release Notes](https://github.com/amedwards/MergeTags/releases/tag/v1.7)|
+| 2.0               | March 31, 2021 | [MergeTags_v2.0 Release Notes](https://github.com/amedwards/MergeTags/releases/tag/v2.0)|
+
 ## UFC
 
 |**Version Number** |**Release Date**| **Release Notes**|
@@ -14,41 +49,6 @@
 | 1.1.6             | July 25, 2019  | [UFC_v1.1.6 Release Notes]|
 | 1.1.7             | Oct 18, 2019   | [UFC_v1.1.7 Release Notes]|
 | 1.4.0             | March 30, 2021 | [UFC_v1.4.0 Release Notes](https://github.com/amedwards/UniversalFileConverter/releases/tag/v1.4.0)|
-
-## Batch Algorithm Processor
-
-|**Version Number** |**Release Date**| **Release Notes**|
-|-------------------|----------------|------------------|
-| 1.1               | April 24, 2019 | [BAP_v1.1 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v1.1)|
-| 1.2               | May 1, 2019    | [BAP_v1.2 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v1.2)|
-| 1.3 beta          | May 9, 2019    | [BAP_v1.3 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v1.4)|
-| 1.4               | Sept 4, 2019   | [BAP_v1.4 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v1.4)|
-| 1.5               | May 15, 2020   | [BAP_v1.5 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v1.5)|
-| 2.0               | March 30, 2021 | [BAP_v2.0 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v2.0)|
-
-## HDF5 Viewer
-
-|**Version Number** |**Release Date**| **Release Notes**|
-|-------------------|----------------|------------------|
-| 3.0               | April 24, 2019 | [HDF5Viewer_v3.0 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v3.0)|
-| 3.1               | May 1, 2019    | [HDF5Viewer_v3.1 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v3.1)|
-| 3.2               | Sept 4, 2019   | [HDF5Viewer_v3.2 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v3.2)|
-| 3.3               | May 19, 2020   | [HDF5Viewer_v3.3 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v3.3)|
-| 4.0               | March 30, 2021 | [HDF5Viewer_v4.0 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v4.0)|
-
-## Merge Tags
-
-|**Version Number** |**Release Date**| **Release Notes**|
-|-------------------|----------------|------------------|
-| 1.0               | May 2, 2019    | [MergeTags_v1.0 Release Notes]|
-| 1.1               | May 3, 2019    | [MergeTags_v1.1 Release Notes]|
-| 1.2               | May 3, 2019    | [MergeTags_v1.2 Release Notes]|
-| 1.3               | May 9, 2019    | [MergeTags_v1.3 Release Notes](https://github.com/amedwards/MergeTags/releases/tag/v1.3)|
-| 1.4               | May 11, 2020   | [MergeTags_v1.4 Release Notes](https://github.com/amedwards/MergeTags/releases/tag/v1.4)|
-| 1.5               | May 15, 2020   | [MergeTags_v1.5 Release Notes](https://github.com/amedwards/MergeTags/releases/tag/v1.5)|
-| 1.6               | May 22, 2020   | [MergeTags_v1.6 Release Notes](https://github.com/amedwards/MergeTags/releases/tag/v1.6)|
-| 1.7               | July 2, 2020   | [MergeTags_v1.7 Release Notes](https://github.com/amedwards/MergeTags/releases/tag/v1.7)|
-| 2.0               | March 31, 2021 | [MergeTags_v2.0 Release Notes](https://github.com/amedwards/MergeTags/releases/tag/v2.0)|
 
 ## Run All Tagging Algs cmd
 
