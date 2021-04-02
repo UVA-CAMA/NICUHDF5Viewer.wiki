@@ -15,3 +15,7 @@ Here is the status as known to the LDCC:
 ## File Conversion at Northwestern
 * About 40% of the cohort uses medi files, which will need to be reconverted
 * The rest of the files are stp files, which will not need to be reconverted
+
+## BAP at UAB
+* Each hdf5 file seems to take about 1 minute. 
+* Running 3 instances of BAP at once.
