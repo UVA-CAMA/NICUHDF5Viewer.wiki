@@ -12,15 +12,15 @@ Here is the status as known to the LDCC:
 |Logs Checked   |            |            |            |            |            |
 |Complete       |            |            |            |            |            |
 
-## File Conversion at Northwestern
+## Northwestern
 * About 40% of the cohort uses medi files, which will need to be reconverted
 * The rest of the files are stp files, which will not need to be reconverted
 
-## BAP at UAB
-* Each hdf5 file seems to take about 1 minute. 
-* Running 3 instances of BAP at once.
+## UAB
+* Each hdf5 file seems to take about 1 minute to run BAP
+* Running 3 instances of BAP at once
 
-## WUSTL Assessing the Situation
+## WUSTL
 * Generally converts STP files and runs the BAP once data are final for a baby (i.e. they are out of NICU)
 * Ryan will review to see how much reconversion is needed
 * Ryan will investigate this weekend and provide an estimate of what needs to be done
@@ -30,3 +30,6 @@ Here is the status as known to the LDCC:
 * Need to export from Philips data warehouse a good number of the recently enrolled patients and some are still<40 w
 * Will start processing asap
 * Will do both processes in parallel
+
+## CWRU
+* Running BAP
