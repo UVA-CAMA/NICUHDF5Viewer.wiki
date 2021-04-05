@@ -25,10 +25,7 @@ Here is the status as known to the LDCC:
 * The rest of the files are stp files, which will not need to be reconverted
 
 ## WUSTL
-* Generally converts STP files and runs the BAP once data are final for a baby (i.e. they are out of NICU)
-* Ryan will review to see how much reconversion is needed
-* Ryan will investigate this weekend and provide an estimate of what needs to be done
-* No potential problems identified at this point
+* Running BAP
 
 ## UAB
 * Each hdf5 file seems to take about 1 minute to run BAP
