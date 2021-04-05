@@ -19,43 +19,41 @@ Data Available: Resp                  |/Results/DataAvailable:Resp         |3| |
 Data Available: ECG I                 |/Results/DataAvailable:ECGI         |3| | Determine when ECG lead I signal exists. Tag periods of continuous data.
 Data Available: ECG II                |/Results/DataAvailable:ECGII        |3| | Determine when ECG lead II signal exists. Tag periods of continuous data. 
 Data Available: ECG III               |/Results/DataAvailable:ECGIII       |3| | Determine when ECG lead III signal exists. Tag periods of continuous data.
-Desat Detection <75                   |/Results/Desat<75                   |1| | 
-Desat Detection <76                   |/Results/Desat<76                   |1| | 
-Desat Detection <77                   |/Results/Desat<77                   |1| | 
-Desat Detection <78                   |/Results/Desat<78                   |1| | 
-Desat Detection <79                   |/Results/Desat<79                   |1| | 
-Desat Detection <80                   |/Results/Desat<80                   |2| | 
-Desat Detection <81                   |/Results/Desat<81                   |1| | 
-Desat Detection <82                   |/Results/Desat<82                   |1| | 
-Desat Detection <83                   |/Results/Desat<83                   |1| | 
-Desat Detection <84                   |/Results/Desat<84                   |1| | 
-Desat Detection <85                   |/Results/Desat<85                   |1| | 
-Desat Detection <86                   |/Results/Desat<86                   |1| | 
-Desat Detection <87                   |/Results/Desat<87                   |1| | 
-Desat Detection <88                   |/Results/Desat<88                   |1| | 
-Desat Detection <89                   |/Results/Desat<89                   |1| | 
-Desat Detection <90                   |/Results/Desat<90                   |1| | 
-Desat Detection <91                   |/Results/Desat<91                   |1| | 
-Desat Detection <92                   |/Results/Desat<92                   |1| | 
-Desat Detection <93                   |/Results/Desat<93                   |1| | 
-Desat Detection <94                   |/Results/Desat<94                   |1| | 
-Desat Detection <95                   |/Results/Desat<95                   |1| | 
-Hourly HR Mean                        |/Results/HourlyHRMean               |1| | 
-Hourly Pulse Mean                     |/Results/HourlyPulseMean            |1| | 
-Hourly SPO2_pct Mean                  |/Results/HourlySPO2_pctMean         |1| | 
-Hourly HR Std                         |/Results/HourlyHRStd                |1| | 
-Hourly Pulse Std                      |/Results/HourlyPulseStd             |1| | 
-Hourly SPO2_pct Std                   |/Results/HourlySPO2_pctStd          |1| | 
-Hourly HR Skewness                    |/Results/HourlyHRSkewness           |1| | 
-Hourly Pulse Skewness                 |/Results/HourlyPulseSkewness        |1| | 
-Hourly SPO2_pct Skewness              |/Results/HourlySPO2_pctSkewness     |1| | 
-Hourly HR Kurtosis                    |/Results/HourlyHRKurtosis           |1| | 
-Hourly Pulse Kurtosis                 |/Results/HourlyPulseKurtosis        |1| | 
-Hourly SPO2_pct Kurtosis              |/Results/HourlySPO2_pctKurtosis     |1| | 
-Max Cross Correlation HR SPO2_pct     |/Results/MaxCrossCorrHR_SPO2_pct    |1| | 
-Max Cross Correlation Pulse SPO2_pct  |/Results/MaxCrossCorrPulse_SPO2_pct |1| | 
-
-
+Desat Detection <75                   |/Results/Desat<75                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <76                   |/Results/Desat<76                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <77                   |/Results/Desat<77                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <78                   |/Results/Desat<78                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <79                   |/Results/Desat<79                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <80                   |/Results/Desat<80                   |2| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <81                   |/Results/Desat<81                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <82                   |/Results/Desat<82                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <83                   |/Results/Desat<83                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <84                   |/Results/Desat<84                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <85                   |/Results/Desat<85                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <86                   |/Results/Desat<86                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <87                   |/Results/Desat<87                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <88                   |/Results/Desat<88                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <89                   |/Results/Desat<89                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <90                   |/Results/Desat<90                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <91                   |/Results/Desat<91                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <92                   |/Results/Desat<92                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <93                   |/Results/Desat<93                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <94                   |/Results/Desat<94                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Desat Detection <95                   |/Results/Desat<95                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold. (no duration threshold, no joining rules)
+Hourly HR Mean                        |/Results/HourlyHRMean               |1| | Compute the hourly HR (from the ecg signal) mean
+Hourly Pulse Mean                     |/Results/HourlyPulseMean            |1| | Compute the hourly pulse rate (from the pulse oximeter) mean
+Hourly SPO2_pct Mean                  |/Results/HourlySPO2_pctMean         |1| | Compute the hourly SpO2% mean
+Hourly HR Std                         |/Results/HourlyHRStd                |1| | Compute the hourly HR (from the ecg signal) std
+Hourly Pulse Std                      |/Results/HourlyPulseStd             |1| | Compute the hourly pulse rate (from the pulse oximeter) std
+Hourly SPO2_pct Std                   |/Results/HourlySPO2_pctStd          |1| | Compute the hourly SpO2% std
+Hourly HR Skewness                    |/Results/HourlyHRSkewness           |1| | Compute the hourly HR (from the ecg signal) skewness
+Hourly Pulse Skewness                 |/Results/HourlyPulseSkewness        |1| | Compute the hourly pulse rate (from the pulse oximeter) skewness
+Hourly SPO2_pct Skewness              |/Results/HourlySPO2_pctSkewness     |1| | Compute the hourly SpO2% skewness
+Hourly HR Kurtosis                    |/Results/HourlyHRKurtosis           |1| | Compute the hourly HR (from the ecg signal) kurtosis
+Hourly Pulse Kurtosis                 |/Results/HourlyPulseKurtosis        |1| | Compute the hourly pulse rate (from the pulse oximeter) kurtosis
+Hourly SPO2_pct Kurtosis              |/Results/HourlySPO2_pctKurtosis     |1| | Compute the hourly SpO2% kurtosis
+Max Cross Correlation HR SPO2_pct     |/Results/MaxCrossCorrHR_SPO2_pct    |1| | Compute max cross correlation between HR (from the ecg signal) and SpO2% every 10 minutes, using the last 10 min of data (min xcorr & lags are also computed. All values are stored in tags.)
+Max Cross Correlation Pulse SPO2_pct  |/Results/MaxCrossCorrPulse_SPO2_pct |1| | Compute max cross correlation between pulse rate (from the pulse oximeter) and SpO2% every 10 minutes, using the last 10 min of data (min xcorr & lags are also computed. All values are stored in tags.)
 
 ------------------------------------
 # Old Algorithm Table
