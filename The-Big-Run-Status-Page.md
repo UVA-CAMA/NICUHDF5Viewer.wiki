@@ -1,4 +1,4 @@
-"The Big Run" is ongoing! The sites have been tasked with using BAP v1.4 and MergeTags v2.0 on all of their data. 
+"The Big Run" is ongoing! The sites have been tasked with using BAP v2.0 and MergeTags v2.0 on all of their data. 
 
 Here is the status as known to the LDCC:
 
