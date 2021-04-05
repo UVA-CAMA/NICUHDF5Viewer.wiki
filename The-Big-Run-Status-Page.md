@@ -34,6 +34,7 @@ Here is the status as known to the LDCC:
 
 ## UM
 * Need to export from Philips data warehouse a good number of the recently enrolled patients and some are still<40 w
+* medi files will need to be reconverted
 * Will start processing asap
 * Will do both processes in parallel
 
