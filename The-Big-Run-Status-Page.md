@@ -8,7 +8,7 @@ Here is the status as known to the LDCC:
 |Files Converted| N/A        | ~60% done  | Complete   | Complete?  |            |
 |BAP            | Running    |            |            | Running    |            |
 |Results Merged | 10 sent    |            |            | 20 sent    |            |
-|10 HDF5 Files  | 4/2/21     |            | not at 30 days of age | 4/3/21     |            |
+|10 HDF5 Files  | 4/2/21     |            | Received, but not @30 DOA | 4/3/21     |            |
 |Logs Checked   | 10 checked |            |            | 20 checked |            |
 |Complete       |            |            |            |            |            |
 
