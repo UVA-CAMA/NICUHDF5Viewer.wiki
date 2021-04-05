@@ -9,7 +9,7 @@ Here is the status as known to the LDCC:
 |BAP            | Running    |            |            | Running    |            |
 |Results Merged | 10 sent    |            |            | 20 sent    |            |
 |10 HDF5 Files  | 4/2/21     |            |            | 4/3/21     |            |
-|Logs Checked   |            |            |            |            |            |
+|Logs Checked   | 10 checked |            |            | 20 checked |            |
 |Complete       |            |            |            |            |            |
 
 ## CWRU
