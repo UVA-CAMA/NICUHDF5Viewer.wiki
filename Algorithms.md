@@ -1,4 +1,5 @@
-All the Algorithms in BAP v2.0 and HDF5 Viewer v4.0
+## All the Algorithms in BAP v2.0 and HDF5 Viewer v4.0
+
 Algorithm Display Name                |Result Name                         |Version|Prerequisites|Description
 --------------------------------------|------------------------------------|-------|-------------|-----------
 QRS Detection: ECG I                  |result_qrs(1).qrs                   |2| | Physionet QRS detection algorithm: https://physionet.org/physiotools/physionet-cardiovascular-signal-toolbox/ using ECG Lead I
@@ -56,8 +57,8 @@ Max Cross Correlation HR SPO2_pct     |/Results/MaxCrossCorrHR_SPO2_pct    |1| |
 Max Cross Correlation Pulse SPO2_pct  |/Results/MaxCrossCorrPulse_SPO2_pct |1| | Compute max cross correlation between pulse rate (from the pulse oximeter) and SpO2% every 10 minutes, using the last 10 min of data (min xcorr & lags are also computed. All values are stored in tags.)
 
 ------------------------------------
-# Old Algorithm Table
-## Here is a description of all the algorithms in BAP v1.1 and HDF5 Viewer v3.0
+
+## Old Algorithm Table: A description of all the algorithms in BAP v1.1 and HDF5 Viewer v3.0
 
 Algorithm Display Name                |Result Name                       |Version|Prerequisites|Description
 --------------------------------------|----------------------------------|-------|-------------|-----------
