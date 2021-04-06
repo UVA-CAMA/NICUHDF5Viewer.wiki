@@ -18,7 +18,7 @@ Here is the status as known to the LDCC:
     * Took ~25sec per file and total of 37min to run
     * CPU time ranged from 15-33%
     * memory increased from 27% before program to ~31% during with 640-1400MB
-* Checked first 10 log files - no errors
+* Checked first 29 log files - no errors
 * Merge tags glitch on file #30
 
 ## NU
