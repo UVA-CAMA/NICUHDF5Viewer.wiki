@@ -9,7 +9,7 @@ Here is the status as known to the LDCC:
 |BAP            | Running    |            |            | Running    |            |
 |Results Merged | 10 sent    |            |            | 40 sent    |            |
 |10 HDF5 Files  | 4/2/21     |            | 3/5/21 (not @30 DOA) | 4/3/21     |            |
-|Logs Checked   | 10 checked |            |            | 20 checked |            |
+|Logs Checked   | 10 checked |            |            | 40 checked |            |
 |Complete       |            |            |            |            |            |
 
 ## CWRU
@@ -30,7 +30,7 @@ Here is the status as known to the LDCC:
 ## UAB
 * Each hdf5 file seems to take about 1 minute to run BAP
 * Running 3 instances of BAP at once
-* Checked first 20 log files - no errors!
+* Checked first 40 log files - no errors!
 
 ## UM
 * Need to export from Philips data warehouse a good number of the recently enrolled patients and some are still<40 w
