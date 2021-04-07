@@ -27,6 +27,7 @@ Here is the status as known to the LDCC:
 
 ## WUSTL
 * Running BAP
+* One file ran into an error in QRS detection. Ryan is sending me the offending hdf5 file so I can patch the problem. This error caused the QRS detection algorithm as well as the dependent Apnea, and ABD algorithms to also fail.
 
 ## UAB
 * Each hdf5 file seems to take about 1 minute to run BAP
