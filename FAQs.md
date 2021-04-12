@@ -42,9 +42,9 @@ Note: The calculation is slightly weird for this version (often ending up with a
 
 **Minimum** – this is mislabeled. It should labeled as “extrema.” This is the max periodic breathing probability above 0.6 within the tag. Thank you for pointing this out. I should fix this. UPDATE: this has been corrected in Apnea algorithm v3.
 
-### When I click the .bat file to run the UFC, a black command prompt flashes for a second, then disappears, and nothing else happens
+## When I click the .bat file to run the UFC, a black command prompt flashes for a second, then disappears, and nothing else happens
 
-First, make sure you have Java installed on your computer. (Just regular old Java will work - you don't need Java SDK or anything).
+First, make sure you have Java installed on your computer. (Just regular old Java will work - you don't need Java SDK or anything)
 
 Then, make sure you have unzipped the file and extracted the contents before trying to run it.
 
