@@ -13,6 +13,7 @@
 * [[Variable Names]]
 * [[What UFC Version is this HDF5 File From]]
 * [[The Big Run Status Page]]
+* [[FAQs]]
 ## Advanced Users
 * [[Version Release Notes]]
 * [[Add an Algorithm]]
