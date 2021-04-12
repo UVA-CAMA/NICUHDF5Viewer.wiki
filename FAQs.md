@@ -41,3 +41,11 @@ First off, recall that the periodic breathing tags pull out events where the PB 
 Note: The calculation is slightly weird for this version (often ending up with a decimal instead of a round number because of the weird way I initially did this), but the new version of the algorithm (coming very very soon) should calculate areas that are closer to whole numbers for things like bradys which are calculated with whole number HR’s. The net “error” on this area calculation is extremely small – and isn’t exactly an error, but it makes more sense in the new way I am doing it. Stay tuned. 
 
 **Minimum** – this is mislabeled. It should labeled as “extrema.” This is the max periodic breathing probability above 0.6 within the tag. Thank you for pointing this out. I should fix this. UPDATE: this has been corrected in Apnea algorithm v3.
+
+### When I click the .bat file to run the UFC, a black command prompt flashes for a second, then disappears, and nothing else happens
+
+First, make sure you have Java installed on your computer. (Just regular old Java will work - you don't need Java SDK or anything).
+
+Then, make sure you have unzipped the file and extracted the contents before trying to run it.
+
+Finally, if the .bat file still won't work, try the .jar file. Some security protocols prefer the .jar file to be run over the .bat file.
