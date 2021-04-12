@@ -6,7 +6,7 @@ Here is the status as known to the LDCC:
 |---------------|------------|------------|------------|------------|------------|
 |Received Email | 3/31/21    | 3/31/21    | 4/2/21     | 4/1/21     | 4/2/21     |
 |Files Converted| N/A        | ~60% done  | Complete   | Complete   |            |
-|BAP            | Running    |            | Running    | Running    |            |
+|BAP            | Running    |            | Complete   | Running    |            |
 |Results Merged | 30 sent    |            | 21 sent    | 80 sent    |            |
 |10 HDF5 Files  | 4/2/21     | 4/7/21     | 3/5/21 (not @30 DOA) | 4/3/21     |            |
 |Logs Checked   | 29 checked |            | 20 checked | 80 checked |            |
@@ -25,8 +25,9 @@ Here is the status as known to the LDCC:
 * The rest of the files are stp files, which will not need to be reconverted
 
 ## WUSTL
-* Running BAP
-* One file ran into an error in QRS detection. Ryan is sending me the offending hdf5 file so I can patch the problem. This error caused the QRS detection algorithm as well as the dependent Apnea, and ABD algorithms to also fail.
+* Running BAP on last participant on 4/9
+* Merging files and uploading is next
+* One file ran into an error in QRS detection. Ryan sent me the offending hdf5 file so I can patch the problem. This error caused the QRS detection algorithm as well as the dependent Apnea, and ABD algorithms to also fail. Dug into error - asking Doug for help.
 
 ## UAB
 * Each hdf5 file seems to take about 1 minute to run BAP
