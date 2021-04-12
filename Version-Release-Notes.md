@@ -7,6 +7,7 @@
 | 3.2               | Sept 4, 2019   | [HDF5Viewer_v3.2 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v3.2)|
 | 3.3               | May 19, 2020   | [HDF5Viewer_v3.3 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v3.3)|
 | 4.0               | March 30, 2021 | [HDF5Viewer_v4.0 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v4.0)|
+| 4.1               | April 12, 2021 | [HDF5Viewer_v4.1 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v4.1)|
 
 ## Batch Algorithm Processor
 
