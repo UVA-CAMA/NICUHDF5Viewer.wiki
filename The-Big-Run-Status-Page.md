@@ -7,7 +7,7 @@ Here is the status as known to the LDCC:
 |Received Email | 3/31/21     | 3/31/21     | 4/2/21      | 4/1/21      | 4/2/21      |
 |Files Converted| N/A         | ~60% done   | Complete    | Complete    |             |
 |BAP            | Running     |             | Complete    | Running     |             |
-|Results Merged | 30 sent     |             | 21 sent     | 100 sent    |             |
+|Results Merged | 81 sent     |             | 21 sent     | 100 sent    |             |
 |10 HDF5 Files  | 4/2/21      | 4/7/21      | 3/5/21 (not @30 DOA) | 4/3/21 |         |
 |Logs Checked   | 29 checked  |             | 20 checked  | 100 checked |             |
 |Complete       |             |             |             |             |             |
@@ -18,7 +18,7 @@ Here is the status as known to the LDCC:
     * Took ~25sec per file and total of 37min to run
     * CPU time ranged from 15-33%
     * memory increased from 27% before program to ~31% during with 640-1400MB
-* Merge tags glitch on file #30
+* Merge tags glitch on files #30, #52
 
 ## NU
 * About 40% of the cohort uses medi files, which will need to be reconverted
