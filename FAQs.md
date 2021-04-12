@@ -1,3 +1,11 @@
+## When I click the .bat file to run the UFC, a black command prompt flashes for a second, then disappears, and nothing else happens
+
+First, make sure you have Java installed on your computer. (Just regular old Java will work - you don't need Java SDK or anything)
+
+Then, make sure you have unzipped the file and extracted the contents before trying to run it.
+
+Finally, if the .bat file still won't work, try the .jar file. Some security protocols prefer the .jar file to be run over the .bat file.
+
 ## Are the apnea tags in the BAP 2 seconds? And then for “ABD” the algorithm requires A to be 10 seconds?
 
 The apnea tags use the following rules from Hoshik’s paper, which don’t necessarily limit the shortest possible apnea to 10 seconds. These rules are used for both the apnea algorithm as well as the ABD algorithm in the BAP.
@@ -42,10 +50,3 @@ Note: The calculation is slightly weird for this version (often ending up with a
 
 **Minimum** – this is mislabeled. It should labeled as “extrema.” This is the max periodic breathing probability above 0.6 within the tag. Thank you for pointing this out. I should fix this. UPDATE: this has been corrected in Apnea algorithm v3.
 
-## When I click the .bat file to run the UFC, a black command prompt flashes for a second, then disappears, and nothing else happens
-
-First, make sure you have Java installed on your computer. (Just regular old Java will work - you don't need Java SDK or anything)
-
-Then, make sure you have unzipped the file and extracted the contents before trying to run it.
-
-Finally, if the .bat file still won't work, try the .jar file. Some security protocols prefer the .jar file to be run over the .bat file.
