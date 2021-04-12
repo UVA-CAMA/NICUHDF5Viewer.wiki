@@ -3,7 +3,7 @@
 Here is the status as known to the LDCC:
 
 | Site          |CWRU         | NU          |WUSTL        |UAB          |UM           |
-|---------------|------------_|-------------|-------------|-------------|-------------|
+|---------------|-------------|-------------|-------------|-------------|-------------|
 |Received Email | 3/31/21     | 3/31/21     | 4/2/21      | 4/1/21      | 4/2/21      |
 |Files Converted| N/A         | ~60% done   | Complete    | Complete    |             |
 |BAP            | Running     |             | Complete    | Running     |             |
