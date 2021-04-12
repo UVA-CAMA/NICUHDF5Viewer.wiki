@@ -12,7 +12,7 @@ Great question about the xml files! I am assuming you are talking about the .xml
 
 Note: Bedmaster does occasionally update their xml unpacker tool, and we hope it is unlikely that you would ever need to reconvert unless Bedmaster’s tool itself was discovered to be broken in some way that we currently have no idea about (in which case the old xml wouldn’t help you!). Again, this is unlikely.
 
-## The Batch Algorithm Processor won't generate anything for the periodic breathing algorithms
+## The BAP won't generate anything for the periodic breathing algorithms
 
 The periodic breathing algorithms only run if the QRS detection has already been run (this was actually a design choice and not a bug - as rare as it is to say that and genuinely mean it - it's true! haha).
 
