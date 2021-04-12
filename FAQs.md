@@ -15,3 +15,29 @@ Note: Bedmaster does occasionally update their xml unpacker tool, and we hope it
 ### I'm having trouble getting the Batch Algorithm Processor to generate anything for the periodic breathing algorithms
 
 The periodic breathing algorithms only run if the QRS detection has already been run (this was actually a design choice and not a bug - as rare as it is to say that and genuinely mean it - it's true! haha).
+
+### What do the different tag columns mean in the periodic breathing result file?
+
+First off, recall that the periodic breathing tags pull out events where the PB algorithm returns a probability of periodic breathing value above 0.6.
+
+**Duration (in milliseconds)** = (stop-start)+sample period. (In most cases the sample period is 2000 ms.)
+- The short explanation of why we do this is because we assume the value is held constant for the whole 2000 ms.
+- In practice: here is an example of why we do it this way: Let’s assume we want to find all 4 second long bradycardias. Let’s assume bradycardias are any HR<100. If we have data collected every 2 seconds, we’d want to count the following as a bradycardia:
+    - Time: [1 3 5 7 9]
+    - HR: [105 98 98 105 111]
+- However, if we just calculated duration as stop-start, the duration of the brady would only be 2 seconds instead of 4, and it wouldn’t meet our 4 second criteria. 
+- We’ve discussed this a lot with other clinicians at UVA and they decided this is the way they want it, so we oblige :)
+
+**Number of Points** – this is the number of data points that meet the threshold for a given event. In the above example, the number of data points would be 2. This becomes more complicated if you have an algorithm that joins nearby events together into a single event. For example, the Pete Brady algorithm joins bradycardia events that occur within 4 seconds of one another. I believe (but need to double check – I just wanted to get this answer to you quickly), that in an event where there is a merger, the number of points only counts the actual number of data points below the threshold even if the tag is longer.
+- Example:
+    - HR: [105 98 98 105 98 98 111]
+    - Brady Tag: [0 1 1 0 1 1 0] (identifies two separate events)
+        - Number Points for Brady Tag: 2 for first event, 2 for second event
+    - Pete Brady Tag: [0 1 1 1 1 1 0] (which merges closeby events)
+        - Number Points for Pete Brady Tag: 4 for the one event
+
+**Area** – this makes more intuitive sense for something like a desat where we might want to look at the area of the spo2 value below a given threshold (i.e. compare a deep desat to a shallow desat). For periodic breathing, this is the area of the probability curve above the threshold of 0.6. The vague idea is that something that we are really sure is periodic breathing would have a larger area than something that we are less sure is periodic breathing. This probably won’t be used much for PB, but was in the pipeline for other algorithms, so I kept it in in case someone wanted it.
+
+Note: The calculation is slightly weird for this version (often ending up with a decimal instead of a round number because of the weird way I initially did this), but the new version of the algorithm (coming very very soon) should calculate areas that are closer to whole numbers for things like bradys which are calculated with whole number HR’s. The net “error” on this area calculation is extremely small – and isn’t exactly an error, but it makes more sense in the new way I am doing it. Stay tuned. 
+
+**Minimum** – this is mislabeled. It should labeled as “extrema.” This is the max periodic breathing probability above 0.6 within the tag. Thank you for pointing this out. I should fix this. UPDATE: this has been corrected in Apnea algorithm v3.
