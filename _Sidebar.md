@@ -14,6 +14,7 @@
 * [[What UFC Version is this HDF5 File From]]
 * [[The Big Run Status Page]]
 * [[FAQs]]
+* [[Understanding Tag Timestamps]]
 ## Advanced Users
 * [[Version Release Notes]]
 * [[Add an Algorithm]]
