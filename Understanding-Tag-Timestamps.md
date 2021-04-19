@@ -9,10 +9,9 @@ The tags have the same timestamp format as the source hdf5 file which was used t
 
 ### UTC milliseconds to Matlab datestring
 
-datestr(utc2local(timestamp/1000))
+`datestr(utc2local(timestamp/1000))`
 
-Example:
-`datestr(utc2local(result_tags(1).tagtable(1,1)/1000))`
+Example: `datestr(utc2local(result_tags(1).tagtable(1,1)/1000))`
 
 This will convert to the local time zone of the computer that is running the code. 
 
