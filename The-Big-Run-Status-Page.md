@@ -27,11 +27,12 @@ Here is the status as known to the LDCC:
 ## WUSTL
 * Running BAP on last participant on 4/9
 * Merging files and uploading is next
-* Four files ran into an error in QRS detection. Ryan sent me the offending hdf5 file so I can patch the problem. This error caused the QRS detection algorithm as well as the dependent Apnea, and ABD algorithms to also fail. Dug into error - asking Doug for help.
+* Four files ran into an error in QRS detection. Ryan sent me the offending hdf5 file so I can patch the problem. This error caused the QRS detection algorithm as well as the dependent Apnea, and ABD algorithms to also fail. Doug looked into it. Problem may have occurred in the raw file. Getting xml file from Ryan Colvin to send to Ryan Bobko for review.
 
 ## UAB
 * Each hdf5 file seems to take about 1 minute to run BAP
 * Running 3 instances of BAP at once
+* Ran into a problem with last 45 infants - BAP is not overwriting old results files. Instructed Ambal to delete and rerun. Also requested a sample problem hdf5/results/log file.
 
 ## UM
 * Need to export from Philips data warehouse a good number of the recently enrolled patients and some are still<40 w
