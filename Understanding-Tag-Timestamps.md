@@ -4,7 +4,7 @@ The tags have the same timestamp format as the source hdf5 file which was used t
 
 ### How do I know what format my timestamp is in?
 
-* If your timestamp starts with a 1 and is raised to 10 to the 12th power, then your timestamp is in UTC ms
+* If your timestamp starts with a 1 and is raised by 10 to the 12th power, then your timestamp is in UTC ms
 * If your timestamp starts with a 7 and is raised by 10 to the 5th power, you already have a matlab datenum
 
 ### UTC milliseconds to Matlab datestring
