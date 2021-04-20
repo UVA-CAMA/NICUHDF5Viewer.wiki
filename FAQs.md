@@ -49,3 +49,11 @@ The apnea tags use the following rules from Hoshik’s paper, which don’t nece
 "(1) Define the ‘weighted apnea duration’ (WAD) as the area under the probability of apnea curve P(t), beginning when that probability increases through 0.1, and ending when it decreases through 0.1. (2) Ignore all events with WAD less than 2 s. (3) Ignore all events having WAD less than 5 s unless the event is within 5 s of another event. (4) Combine events if they are separated by less than 3 s."
 
 While the introduction to Hoshik’s paper mentions the 10 second threshold, I don’t believe (I could be wrong) that his computation sets a specific threshold at 10 seconds. He computes all possible apneas and then bins them by the duration of the apnea (ex. ABD-10, ABD-30). Since we don’t have a specific ABD-duration threshold for PreVent, I did the computation exactly the same way. We can group the apneas after the fact if necessary into duration bins (In other words, we can select for only 10 second apneas after the fact). I store the weighted apnea duration in the tags so we can easily filter by the same metric as Hoshik.
+
+## I am looking at .dat files and the vital signs signals are empty. When I ran the algorithms on the data, there are no bradys and no desats. The raw signals look weird and aren't scaled properly. What is going on?
+
+There is a special file that needs to be in the same folder as your dat files when viewing them or doing data analysis on them. This special file is called ScalingFactors.txt. It is a super boring text file that needs to be in the same folder as your dat files for things to run properly. If your ScalingFactors.txt file is missing and you need to make a new one, just create a text file named ScalingFactors.txt with the following content:
+
+`-0.005150689743	0.001286372542`
+
+The raw signals look weird because those are NOT what is used for running the algorithms.
