@@ -6,23 +6,24 @@ Here is the status as known to the LDCC:
 |---------------|-------------|-------------|-------------|-------------|-------------|
 |Received Email | 3/31/21     | 3/31/21     | 4/2/21      | 4/1/21      | 4/2/21      |
 |Files Converted| N/A         | ~60% done   | Complete    | Complete    |             |
-|BAP            | Running     |             | Complete    | Running     | Running     |
-|Results Merged | 81 sent     |             | 59 sent     | 220 sent    |             |
+|BAP            | Complete    |             | Complete    | Running     | Running     |
+|Results Merged | 99 sent     |             | 59 sent     | 220 sent    |             |
 |10 HDF5 Files  | 4/2/21      | 4/7/21      | 3/5/21 (not @30 DOA) | 4/3/21 |         |
-|Logs Checked   | 79 checked  |             | 55 checked  | 220 checked |             |
+|Logs Checked   | 95 checked  |             | 55 checked  | 220 checked |             |
 |Complete       |             |             |             |             |             |
 
 ## CWRU
-* Running BAP
+* Finished running BAP
 * Julie ran one infant with 89 twelve hr files (~44 days of data).
     * Took ~25sec per file and total of 37min to run
     * CPU time ranged from 15-33%
     * memory increased from 27% before program to ~31% during with 640-1400MB
-* Merge tags glitch on files #30, #52
+* Merge logs glitch on files 30, 52, 87, 88
 
 ## NU
 * About 40% of the cohort uses medi files, which will need to be reconverted
 * The rest of the files are stp files, which will not need to be reconverted
+* Will do processing serially?
 
 ## WUSTL
 * Running BAP on last participant on 4/9
