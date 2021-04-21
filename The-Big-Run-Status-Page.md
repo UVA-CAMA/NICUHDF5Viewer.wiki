@@ -7,9 +7,9 @@ Here is the status as known to the LDCC:
 |Received Email | 3/31/21     | 3/31/21     | 4/2/21      | 4/1/21      | 4/2/21      |
 |Files Converted| N/A         | ~60% done   | Complete    | Complete    | Running     |
 |BAP            | Complete    |             | Complete    | Running     | Running     |
-|Results Merged | Complete (100 sent) |     | Complete (59 sent) | 240 sent    | 25 sent   |
+|Results Merged | Complete (100 sent) |     | Complete (59 sent) | 260 sent    | 25 sent   |
 |10 HDF5 Files  | 4/2/21      | 4/7/21      | 3/5/21 (not @30 DOA) | 4/3/21 |         |
-|Logs Checked   | 100 checked |             | 55 checked  | 237 checked | 15 checked  |
+|Logs Checked   | 100 checked |             | 55 checked  | 260 checked | 15 checked  |
 |Final Status   | Complete!   |             |             |             |             |
 
 ## CWRU
@@ -33,7 +33,6 @@ Here is the status as known to the LDCC:
 ## UAB
 * Each hdf5 file seems to take about 1 minute to run BAP
 * Running 3 instances of BAP at once
-* 3 infants have 'skip' files - asked Ambal to re-run those 3
 
 ## UM
 * Need to export from Philips data warehouse a good number of the recently enrolled patients and some are still<40 w
