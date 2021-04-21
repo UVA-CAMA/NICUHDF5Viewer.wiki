@@ -33,7 +33,8 @@ Here is the status as known to the LDCC:
 ## UAB
 * Each hdf5 file seems to take about 1 minute to run BAP
 * Running 3 instances of BAP at once
-* Ran into a problem with last 45 infants - BAP is not overwriting old results files. Instructed Ambal to delete and rerun.
+* Ran into a problem with last 45 infants - BAP is not overwriting old results files. Asked Ambal to delete and rerun.
+* 3 other infants have problem files - asked Ambal to re-run those 3
 
 ## UM
 * Need to export from Philips data warehouse a good number of the recently enrolled patients and some are still<40 w
