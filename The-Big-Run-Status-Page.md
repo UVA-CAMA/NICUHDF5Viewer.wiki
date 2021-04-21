@@ -7,9 +7,9 @@ Here is the status as known to the LDCC:
 |Received Email | 3/31/21     | 3/31/21     | 4/2/21      | 4/1/21      | 4/2/21      |
 |Files Converted| N/A         | ~60% done   | Complete    | Complete    |             |
 |BAP            | Complete    |             | Complete    | Running     | Running     |
-|Results Merged | Complete (100 sent) |     | Complete (59 sent) | 240 sent    |             |
+|Results Merged | Complete (100 sent) |     | Complete (59 sent) | 240 sent    | 25 sent   |
 |10 HDF5 Files  | 4/2/21      | 4/7/21      | 3/5/21 (not @30 DOA) | 4/3/21 |         |
-|Logs Checked   | 100 checked |             | 55 checked  | 237 checked |             |
+|Logs Checked   | 100 checked |             | 55 checked  | 237 checked | 15 checked  |
 |Complete       | Complete!   |             |             |             |             |
 
 ## CWRU
