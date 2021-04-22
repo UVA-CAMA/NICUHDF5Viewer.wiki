@@ -6,79 +6,85 @@ This is equivalent to BAP 2.0
 
 Command Line Input:
 
-C:\Program Files\University of Virginia\run_all_tagging_algs\application>run_all_tagging_algs path_to_file_to_convert "[]" "[binary array of algorithms to run for the 53 algorithms listed below]"
+    C:\Program Files\University of Virginia\run_all_tagging_algs\application>run_all_tagging_algs path_to_file_to_convert "[]" "[binary array of algorithms to run for the 53 algorithms listed below]"
 
 Example Command Line Input:
 
-C:\Program Files\University of Virginia\run_all_tagging_algs\application>run_all_tagging_algs V:\Amanda\TestInputFiles\ConvertedUsing1_1_6\NU\20190413000000_PreVent_Prentice_2053_MC3_20190413.hdf5 "[]" "[1	1 1 1 1	1 1 1 1	1 1 1 1	1 1 1 1 1 1 1 1	1	1 1 1 1	1 1 1 1	1 1 1 1	1 1 1 1	1 1 1 1	1 1 1 1	1 1 1 1	1 1 1]"
+    C:\Program Files\University of Virginia\run_all_tagging_algs\application>run_all_tagging_algs V:\Amanda\TestInputFiles\ConvertedUsing1_1_6\NU\20190413000000_PreVent_Prentice_2053_MC3_20190413.hdf5 "[]" "[1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1]"
 
 The results files will be saved in the same directory as the input file.
 
 These are the algorithms (and their version numbers) which are available:
 
-QRS Detection: ECG I v2
-QRS Detection: ECG II v2
-QRS Detection: ECG III v2
-Brady Detection <100 v2
-Apnea Detection v3
-Periodic Breathing v2
-Brady Detection Pete v2
-Desat Detection Pete v2
-Brady Desat v2
-Brady Desat Pete v2
-ABD v1
-Data Available: Pulse v3
-Data Available: HR v3
-Data Available: SPO2_pct v3
-Data Available: Resp v3
-Data Available: ECG I v3
-Data Available: ECG II v3
-Data Available: ECG III v3
-Desat Detection <75 v1
-Desat Detection <76 v1
-Desat Detection <77 v1
-Desat Detection <78 v1
-Desat Detection <79 v1
-Desat Detection <80 v2
-Desat Detection <81 v1
-Desat Detection <82 v1
-Desat Detection <83 v1
-Desat Detection <84 v1
-Desat Detection <85 v1
-Desat Detection <86 v1
-Desat Detection <87 v1
-Desat Detection <88 v1
-Desat Detection <89 v1
-Desat Detection <90 v1
-Desat Detection <91 v1
-Desat Detection <92 v1
-Desat Detection <93 v1
-Desat Detection <94 v1
-Desat Detection <95 v1
-Hourly HR Mean v1
-Hourly Pulse Mean v1
-Hourly SPO2_pct Mean v1
-Hourly HR Std v1
-Hourly Pulse Std v1
-Hourly SPO2_pct Std v1
-Hourly HR Skewness v1
-Hourly Pulse Skewness v1
-Hourly SPO2_pct Skewness v1
-Hourly HR Kurtosis v1
-Hourly Pulse Kurtosis v1
-Hourly SPO2_pct Kurtosis v1
-Max Cross Correlation HR SPO2_pct v1
-Max Cross Correlation Pulse SPO2_pct v1
+    QRS Detection: ECG I v2
+    QRS Detection: ECG II v2
+    QRS Detection: ECG III v2
+    Brady Detection <100 v2
+    Apnea Detection v3
+    Periodic Breathing v2
+    Brady Detection Pete v2
+    Desat Detection Pete v2
+    Brady Desat v2
+    Brady Desat Pete v2
+    ABD v1
+    Data Available: Pulse v3
+    Data Available: HR v3
+    Data Available: SPO2_pct v3
+    Data Available: Resp v3
+    Data Available: ECG I v3
+    Data Available: ECG II v3
+    Data Available: ECG III v3
+    Desat Detection <75 v1
+    Desat Detection <76 v1
+    Desat Detection <77 v1
+    Desat Detection <78 v1
+    Desat Detection <79 v1
+    Desat Detection <80 v2
+    Desat Detection <81 v1
+    Desat Detection <82 v1
+    Desat Detection <83 v1
+    Desat Detection <84 v1
+    Desat Detection <85 v1
+    Desat Detection <86 v1
+    Desat Detection <87 v1
+    Desat Detection <88 v1
+    Desat Detection <89 v1
+    Desat Detection <90 v1
+    Desat Detection <91 v1
+    Desat Detection <92 v1
+    Desat Detection <93 v1
+    Desat Detection <94 v1
+    Desat Detection <95 v1
+    Hourly HR Mean v1
+    Hourly Pulse Mean v1
+    Hourly SPO2_pct Mean v1
+    Hourly HR Std v1
+    Hourly Pulse Std v1
+    Hourly SPO2_pct Std v1
+    Hourly HR Skewness v1
+    Hourly Pulse Skewness v1
+    Hourly SPO2_pct Skewness v1
+    Hourly HR Kurtosis v1
+    Hourly Pulse Kurtosis v1
+    Hourly SPO2_pct Kurtosis v1
+    Max Cross Correlation HR SPO2_pct v1
+    Max Cross Correlation Pulse SPO2_pct v1
 
 ### v1.1 Release Notes
 
-I have uploaded a command line version of run_all_tagging_algs that uses matlab runtime. It is uploaded to collab under PreVent/Run_All_Tagging_Algorithms_cmd/v1.0
+This is equivalent to BAP 1.4
+
+I have uploaded a command line version of run_all_tagging_algs that uses matlab runtime. It is uploaded to collab under PreVent/Run_All_Tagging_Algorithms_cmd/v1.1
  
 You will need to run the executable to install the code and matlab runtime. Then, you will be able to go to the command line and type in the following: 
  
-Command Line Input:   `C:\Program Files\University of Virginia\run_all_tagging_algs\application>run_all_tagging_algs path_to_file_to_convert "[]" "[binary array of algorithms to run]"`
+Command Line Input:   
+
+    C:\Program Files\University of Virginia\run_all_tagging_algs\application>run_all_tagging_algs path_to_file_to_convert "[]" "[binary array of algorithms to run]"
  
-Example Command Line Input:  `C:\Program Files\University of Virginia\run_all_tagging_algs\application>run_all_tagging_algs V:\Amanda\TestInputFiles\ConvertedUsing1_1_6\NU\20190413000000_PreVent_Prentice_2053_MC3_20190413.hdf5 "[]" "[1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1]"`
+Example Command Line Input:  
+
+    C:\Program Files\University of Virginia\run_all_tagging_algs\application>run_all_tagging_algs V:\Amanda\TestInputFiles\ConvertedUsing1_1_6\NU\20190413000000_PreVent_Prentice_2053_MC3_20190413.hdf5 "[]" "[1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1]"
  
 The results files will be saved in the same directory as the input file.
  
