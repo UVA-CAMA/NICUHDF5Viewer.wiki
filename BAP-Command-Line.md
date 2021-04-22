@@ -2,7 +2,7 @@ I created a command line version of the Batch Algorithm Processor. It, admittedl
 
 ### v2.0 Release Notes
 
-[Download RATA Cmd v2.0 Executable](/BAP_Command_Line/RATAcmd_v2_0.exe "RATAcmd_v2_0")
+[Download RATA Cmd v2.0 Executable](NICUHDF5Viewer/wiki/BAP_Command_Line/RATAcmd_v2_0.exe "RATAcmd_v2_0")
 
 This is equivalent to BAP 2.0 
 
