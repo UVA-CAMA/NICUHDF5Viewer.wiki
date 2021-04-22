@@ -39,6 +39,7 @@ Here is the status as known to the LDCC:
 * medi files will need to be reconverted
 * Will start processing asap
 * Will do both processes in parallel
+* Apnea algorithm glitch in 3 hdf5 files - asked Alaleh for a sample file to dig in further
 
 ## LDCC
 * Transferred file location:
