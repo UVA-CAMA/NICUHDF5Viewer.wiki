@@ -1,4 +1,4 @@
-I created a command line version of the Batch Algorithm Processor. It, admittedly, doesn't have great name. It is called Run_All_Tagging_Algorithms_cmd. This is only for advanced users. I don't anticipate many people will use this, so documentation is minimal.
+I created a command line version of the Batch Algorithm Processor. It, admittedly, doesn't have great name. It is called Run All Tagging Algorithms cmd. This is only for advanced users. I don't anticipate many people will use this, so documentation is minimal.
 
 ### v2.0 Release Notes
 
@@ -124,3 +124,12 @@ These are the algorithms (and their version numbers) which are available:
         'Data Available: ECG I',1
         'Data Available: ECG II',1
         'Data Available: ECG III',1
+
+### To build this:
+
+At UVA: Check out the project file in CAMA\Amanda\NICUHDF5Viewer called run_all_tagging_algs_v2_0.prj and package that up for release.
+
+Not at UVA: Use the matlab application compiler app and make the following selections:
+
+[[/images/BAPCommandLine/ProjectFileScreenshot1.png]]
+[[/images/BAPCommandLine/ProjectFileScreenshot2.png]]
