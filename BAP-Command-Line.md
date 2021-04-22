@@ -1,4 +1,4 @@
-I created a command line version of the Batch Algorithm Processor. It, admittedly, doesn't have great name. It is called Run All Tagging Algorithms cmd. This is only for advanced users. It is a command line version of run_all_tagging_algs that requires you to install the core script running the BAP with Matlab runtime. I don't anticipate many people will use this, so documentation is minimal.
+I created a command line version of the Batch Algorithm Processor. It, admittedly, doesn't have great name. It is called Run All Tagging Algorithms cmd. This is only for advanced users. It is a command line version of run_all_tagging_algs.m that requires you to install the core script running the BAP with Matlab runtime. I don't anticipate many people will use this, so documentation is minimal.
 
 * [v2.0 Release Notes](#v20-release-notes)
 
