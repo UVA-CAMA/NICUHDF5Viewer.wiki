@@ -1,5 +1,10 @@
 I created a command line version of the Batch Algorithm Processor. It, admittedly, doesn't have great name. It is called Run All Tagging Algorithms cmd. This is only for advanced users. I don't anticipate many people will use this, so documentation is minimal.
 
+[v2.0 Release Notes](#v2.0-release-notes)
+[v1.1 Release Notes](#v1.1-release-notes)
+[To make new versions of this](#to-make-new-versions-of-this)
+
+
 ### v2.0 Release Notes
 
 [Download RATA Cmd v2.0 Executable](/amedwards/NICUHDF5Viewer/wiki/BAP_Command_Line/RATAcmd_v2_0.exe "RATAcmd_v2_0")
@@ -125,7 +130,7 @@ These are the algorithms (and their version numbers) which are available:
         'Data Available: ECG II',1
         'Data Available: ECG III',1
 
-### To build this:
+### To make new versions of this
 
 At UVA: Check out the project file in CAMA\Amanda\NICUHDF5Viewer called run_all_tagging_algs_v2_0.prj and package that up for release.
 
