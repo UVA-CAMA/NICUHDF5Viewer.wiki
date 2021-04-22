@@ -23,6 +23,7 @@ Here is the status as known to the LDCC:
 * About 40% of the cohort uses medi files, which will need to be reconverted
 * The rest of the files are stp files, which will not need to be reconverted
 * Will do processing serially?
+* Needed command line version of BAP - created it and posted it here: https://github.com/amedwards/NICUHDF5Viewer/wiki/BAP-Command-Line
 
 ## WUSTL
 * Four files ran into an error in QRS detection. Ryan sent me the offending hdf5 file so I can patch the problem. This error caused the QRS detection algorithm as well as the dependent Apnea, and ABD algorithms to also fail. Doug looked into it. Problem may have occurred in the raw file. Getting xml file from Ryan Colvin to send to Ryan Bobko for review.
