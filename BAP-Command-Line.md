@@ -4,6 +4,8 @@ I created a command line version of the Batch Algorithm Processor. It, admittedl
 
 This is equivalent to BAP 2.0 
 
+You will need to run the executable to install the code and matlab runtime. Then, you will be able to go to the command line and type in the following: 
+
 Command Line Input:
 
     C:\Program Files\University of Virginia\run_all_tagging_algs\application>run_all_tagging_algs path_to_file_to_convert "[]" "[binary array of algorithms to run for the 53 algorithms listed below]"
