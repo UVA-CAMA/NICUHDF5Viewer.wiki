@@ -21,18 +21,7 @@
 
  [Links to Old Releases of Merge Tags](https://github.com/amedwards/MergeTags/releases)
 
---------------
+### Run All Tagging Algorithms cmd v2.0 (only for advanced users)
 
-### Links to Older Software:
+[Download RATA Cmd v2.0 Executable](/amedwards/NICUHDF5Viewer/wiki/BAP_Command_Line/RATAcmd_v2_0.exe "RATAcmd_v2_0")
 
-### Run All Tagging Algorithms cmd v1.1
-
- [Run All Tagging Algorithms cmd v1.1](https://collab.its.virginia.edu/access/content/group/0db53696-9237-44ef-90a9-a7aaf7ee3ad7/PreVent/BAP_CommandLine/v1.1/MyAppInstaller_web.exe)
-
-Collab: Waveform Data Resources/PreVent/Run_All_Tagging_Algorithms_cmd/v1.1
-
-### Summary Scripts
-
-These are a work in progress. I am starting to place some here:
-
-[Summary Scripts]
