@@ -1,4 +1,4 @@
-I created a command line version of the Batch Algorithm Processor. It, admittedly, doesn't have great name. It is called Run_All_Tagging_Algorithms_cmd. This is only for advanced users. 
+I created a command line version of the Batch Algorithm Processor. It, admittedly, doesn't have great name. It is called Run_All_Tagging_Algorithms_cmd. This is only for advanced users. I don't anticipate many people will use this, so documentation is minimal.
 
 ### v1 Release Notes
 
