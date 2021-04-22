@@ -2,6 +2,8 @@ I created a command line version of the Batch Algorithm Processor. It, admittedl
 
 ### v2.0 Release Notes
 
+[Download RATA Cmd v2.0 Executable](/BAP_Command_Line/RATAcmd_v2_0.exe "RATAcmd_v2_0")
+
 This is equivalent to BAP 2.0 
 
 You will need to run the executable to install the code and matlab runtime. Then, you will be able to go to the command line and type in the following: 
