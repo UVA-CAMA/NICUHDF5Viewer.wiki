@@ -1,4 +1,4 @@
-I created a command line version of the Batch Algorithm Processor. It, admittedly, doesn't have great name. It is called Run All Tagging Algorithms cmd. This is only for advanced users. I don't anticipate many people will use this, so documentation is minimal.
+I created a command line version of the Batch Algorithm Processor. It, admittedly, doesn't have great name. It is called Run All Tagging Algorithms cmd. This is only for advanced users. It is a command line version of run_all_tagging_algs that requires you to install the core script running the BAP with Matlab runtime. I don't anticipate many people will use this, so documentation is minimal.
 
 * [v2.0 Release Notes](#v20-release-notes)
 
@@ -87,7 +87,7 @@ These are the algorithms (and their version numbers) which are available:
 
 This is equivalent to BAP 1.4
 
-I have uploaded a command line version of run_all_tagging_algs that uses matlab runtime. It is uploaded to collab under PreVent/Run_All_Tagging_Algorithms_cmd/v1.1
+
  
 You will need to run the executable to install the code and matlab runtime. Then, you will be able to go to the command line and type in the following: 
  
