@@ -9,7 +9,7 @@ Here is the status as known to the LDCC:
 |BAP            | Complete    |             | Complete    | Running     | Running     |
 |Results Merged | Complete (100 sent) |     | Complete (59 sent) | Complete (265 sent) | 25 sent   |
 |10 HDF5 Files  | 4/2/21      | 4/7/21      | 3/5/21 (not @30 DOA) | 4/3/21 |         |
-|Logs Checked   | 100 checked |             | 55 checked  | 265 checked | 22 checked  |
+|Logs Checked   | 100 checked |             | 55 checked  | 265 checked | 23 checked  |
 |Final Status   | Complete!   |             |             | Complete!   |             |
 
 ## CWRU
@@ -35,7 +35,7 @@ Here is the status as known to the LDCC:
 * medi files will need to be reconverted
 * Will start processing asap
 * Will do both processes in parallel
-* Apnea algorithm glitch in 3 hdf5 files - asked Alaleh for a sample file to dig in further
+* Apnea algorithm glitch determined to not be a problem, BAP run may continue. See error details here https://github.com/amedwards/NICUHDF5Viewer/issues/20
 
 ## LDCC
 * Transferred file location:
