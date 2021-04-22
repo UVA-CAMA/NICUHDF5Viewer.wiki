@@ -76,6 +76,8 @@ These are the algorithms (and their version numbers) which are available:
 
 ### v1.1 Release Notes
 
+[Download RATA Cmd v1.1 Executable](/amedwards/NICUHDF5Viewer/wiki/BAP_Command_Line/RATAcmd_v1_1.exe "RATAcmd_v1_1")
+
 This is equivalent to BAP 1.4
 
 I have uploaded a command line version of run_all_tagging_algs that uses matlab runtime. It is uploaded to collab under PreVent/Run_All_Tagging_Algorithms_cmd/v1.1
