@@ -1,10 +1,10 @@
 I created a command line version of the Batch Algorithm Processor. It, admittedly, doesn't have great name. It is called Run All Tagging Algorithms cmd. This is only for advanced users. I don't anticipate many people will use this, so documentation is minimal.
 
-[v2.0 Release Notes](#v2.0-release-notes)
+* [v2.0 Release Notes](#v2.0-release-notes)
 
-[v1.1 Release Notes](#v1.1-release-notes)
+* [v1.1 Release Notes](#v1.1-release-notes)
 
-[To make new versions of this](#to-make-new-versions-of-this)
+* [To make new versions of this](#to-make-new-versions-of-this)
 
 
 ### v2.0 Release Notes
