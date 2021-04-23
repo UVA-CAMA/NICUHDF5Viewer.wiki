@@ -1,5 +1,7 @@
 ## All the Algorithms in BAP v2.0 and HDF5 Viewer v4.0
 
+WARNING: an offset has been found in the "area" calculation for all algorithms using threshtags2.m. For an explanation of the error and a workaround, please see this issue here https://github.com/amedwards/NICUHDF5Viewer/issues/21  
+
 Algorithm Display Name                |Result Name                         |Version|Prerequisites|Description
 --------------------------------------|------------------------------------|-------|-------------|-----------
 QRS Detection: ECG I                  |result_qrs(1).qrs                   |2| | Physionet QRS detection algorithm: https://physionet.org/physiotools/physionet-cardiovascular-signal-toolbox/ using ECG Lead I
