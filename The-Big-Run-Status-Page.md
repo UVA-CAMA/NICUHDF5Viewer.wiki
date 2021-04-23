@@ -26,7 +26,7 @@ Here is the status as known to the LDCC:
 * Needed command line version of BAP - created it and posted it here: https://github.com/amedwards/NICUHDF5Viewer/wiki/BAP-Command-Line
 
 ## WUSTL
-* Four files ran into an error in QRS detection. Ryan sent me the offending hdf5 file so I can patch the problem. This error caused the QRS detection algorithm as well as the dependent Apnea, and ABD algorithms to also fail. Doug looked into it. Problem may have occurred in the raw file. Getting xml file from Ryan Colvin to send to Ryan Bobko for review.
+* Four files ran into an error in QRS detection. Ryan sent me the offending hdf5 file so I can patch the problem. This error caused the QRS detection algorithm as well as the dependent Apnea, and ABD algorithms to also fail. Doug looked into it. Problem may have occurred in the raw file. Received xml file from Ryan Colvin to send to Ryan Bobko for review.
 
 ## UAB
 * Done!
