@@ -41,5 +41,5 @@ Here is the status as known to the LDCC:
 ## LDCC
 * Transferred file location:
     * Apnea files for Karen to review are located here: CAMA\PreVent\ApneaValidationKaren
-    * ResultsMerged and LogMerged files are here: CAMA\PreVent\MergedResults_BAP2_0
+    * ResultsMerged and LogMerged files are here: CAMA\PreVent\MergedResults_BAP1_4 (I really need to rename this because I put 1.4 because I was thinking about the UFC version and not the BAP version)
 
