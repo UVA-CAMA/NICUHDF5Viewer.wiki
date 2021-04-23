@@ -17,11 +17,11 @@ You will need to run the executable to install the code and matlab runtime. Then
 
 Command Line Input:
 
-    C:\Program Files\University of Virginia\run_all_tagging_algs\application>run_all_tagging_algs path_to_file_to_convert "[]" "[binary array of algorithms to run for the 53 algorithms listed below]"
+    C:\Program Files\University of Virginia\run_all_tagging_algs\application>run_all_tagging_algs "path_to_file_to_convert" "[]" "[binary array of algorithms to run for the 53 algorithms listed below]"
 
 Example Command Line Input:
 
-    C:\Program Files\University of Virginia\run_all_tagging_algs\application>run_all_tagging_algs V:\Amanda\TestInputFiles\ConvertedUsing1_1_6\NU\20190413000000_PreVent_Prentice_2053_MC3_20190413.hdf5 "[]" "[1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1]"
+    C:\Program Files\University of Virginia\run_all_tagging_algs\application>run_all_tagging_algs "V:\Amanda\TestInputFiles\ConvertedUsing1_1_6\NU\20190413000000_PreVent_Prentice_2053_MC3_20190413.hdf5" "[]" "[1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1]"
 
 The results files will be saved in the same directory as the input file.
 
