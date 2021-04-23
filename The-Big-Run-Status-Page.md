@@ -8,7 +8,7 @@ Here is the status as known to the LDCC:
 |Files Converted| N/A         | ~60% done   | Complete    | Complete    | Running     |
 |BAP            | Complete    |             | Complete    | Running     | Running     |
 |Results Merged | Complete (100 sent) |     | Complete (59 sent) | Complete (265 sent) | 25 sent   |
-|10 HDF5 Files  | 4/2/21      | 4/7/21      | 3/5/21 (not @30 DOA) | 4/3/21 |         |
+|10 HDF5 Files  | 4/2/21      | 4/7/21      | 3/5/21 (not @30 DOA) | 4/3/21 | 4/23/21 |
 |Logs Checked   | 100 checked |             | 55 checked  | 265 checked | 25 checked  |
 |Final Status   | Complete!   |             |             | Complete!   |             |
 
