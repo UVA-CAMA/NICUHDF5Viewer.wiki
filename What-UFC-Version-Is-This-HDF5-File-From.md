@@ -1,6 +1,6 @@
 So you have an hdf5 file and you want to know where it came from. Here is how you can find out!
 
-Go to matlab and type in the following to find the build number:
+Go to matlab and type in the following to find the build number (note: you have to change PathToYourFile below to the actual file path!):
 
     h5readatt('PathToYourFile','/','Build Number')
 
