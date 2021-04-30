@@ -22,7 +22,6 @@ Here is the status as known to the LDCC:
 ## NU
 * About 40% of the cohort uses medi files, which will need to be reconverted
 * The rest of the files are stp files, which will not need to be reconverted
-* Will do processing serially?
 * Needed command line version of BAP - created it and posted it here: https://github.com/amedwards/NICUHDF5Viewer/wiki/BAP-Command-Line
 
 ## WUSTL
@@ -34,8 +33,7 @@ Here is the status as known to the LDCC:
 ## UM
 * Need to export from Philips data warehouse a good number of the recently enrolled patients and some are still<40 w
 * medi files will need to be reconverted
-* Will start processing asap
-* Will do both processes in parallel
+* Converting and running BAP in parallel
 * Apnea algorithm glitch determined to not be a problem, BAP run may continue. See error details here https://github.com/amedwards/NICUHDF5Viewer/issues/20
 
 ## LDCC
