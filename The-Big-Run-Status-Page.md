@@ -5,12 +5,13 @@ Here is the status as known to the LDCC:
 | Site          |CWRU         | NU          |WUSTL        |UAB          |UM           |
 |---------------|-------------|-------------|-------------|-------------|-------------|
 |Received Email | 3/31/21     | 3/31/21     | 4/2/21      | 4/1/21      | 4/2/21      |
-|Files Converted| N/A         | Complete   | Complete    | Complete    | Running     |
+|Files Converted| N/A         | Complete    | Complete    | Complete    | Running     |
 |BAP            | Complete    | Running     | Complete    | Running     | Running     |
 |Results Merged | Complete (100 sent) |     | Complete (59 sent) | Complete (265 sent) | 48 sent   |
 |10 HDF5 Files  | 4/2/21      | 4/7/21      | 3/5/21 (not @30 DOA) | 4/3/21 | 4/23/21 |
 |Logs Checked   | 100 checked |             | 55 checked  | 265 checked | 48 checked  |
 |Final Status   | Complete but needs filter |             |             | Complete!   |             |
+|Total Expected | 100         | 139         | 59          | 265         | 176         |
 
 ## CWRU
 * SPEED TEST: Julie ran one infant with 89 twelve hr files (~44 days of data).
