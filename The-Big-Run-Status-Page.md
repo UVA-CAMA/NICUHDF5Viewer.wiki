@@ -10,14 +10,14 @@ Here is the status as known to the LDCC:
 |Results Merged | Complete (100 sent) |     | Complete (59 sent) | Complete (265 sent) | 48 sent   |
 |10 HDF5 Files  | 4/2/21      | 4/7/21      | 3/5/21 (not @30 DOA) | 4/3/21 | 4/23/21 |
 |Logs Checked   | 100 checked |             | 55 checked  | 265 checked | 48 checked  |
-|Final Status   | Complete!   |             |             | Complete!   |             |
+|Final Status   | Complete! but will re-run with filtering   |             |             | Complete!   |             |
 
 ## CWRU
-* Done!
 * SPEED TEST: Julie ran one infant with 89 twelve hr files (~44 days of data).
     * Took ~25sec per file and total of 37min to run
     * CPU time ranged from 15-33%
     * memory increased from 27% before program to ~31% during with 640-1400MB
+* Need to re-run with filtering
 
 ## NU
 * About 40% of the cohort uses medi files, which will need to be reconverted
