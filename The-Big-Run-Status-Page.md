@@ -36,6 +36,7 @@ Here is the status as known to the LDCC:
 * medi files will need to be reconverted
 * Converting and running BAP in parallel
 * Apnea algorithm glitch determined to not be a problem, BAP run may continue. See error details here https://github.com/amedwards/NICUHDF5Viewer/issues/20
+* SpO2 signal occasionally missing: patch in next release: https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/27
 
 ## LDCC
 * Transferred file location:
