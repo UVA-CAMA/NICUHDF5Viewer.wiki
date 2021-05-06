@@ -21,3 +21,4 @@
 * [[Package Up a Release of HDF5 Viewer and BAP]]
 * [[Updating and Releasing the UFC]]
 * [[BAP Command Line]]
+* [[Script to Run BAP Command Line on Multiple Folders]]
