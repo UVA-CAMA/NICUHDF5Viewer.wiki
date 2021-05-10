@@ -24,7 +24,7 @@ Here is the status as known to the LDCC:
 * About 40% of the cohort uses medi files, which will need to be reconverted
 * The rest of the files are stp files, which will not need to be reconverted
 * Needed command line version of BAP - created it and posted it here: https://github.com/amedwards/NICUHDF5Viewer/wiki/BAP-Command-Line
-* Issue in medi files: https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/28
+* Issue in medi files: https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/28 - medi files were not converted with newest version of file converter (they were converted with 1.1.7). NU must have grabbed the wrong files - they are looking into it.
 * Issue in stp files: https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/25 - same as issue in WUSTL files with redundant timestamps. Issue is rare, so will not fix right now.
 
 ## WUSTL
