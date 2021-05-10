@@ -7,10 +7,10 @@ Here is the status as known to the LDCC:
 |Received Email | 3/31/21     | 3/31/21     | 4/2/21      | 4/1/21      | 4/2/21      |
 |Files Converted| N/A         | Complete    | Complete    | Complete    | Running     |
 |BAP            | Complete    | Running     | Complete    | Running     | Running     |
-|Results Merged | Complete (100 sent) | 13 sent    | Complete (59 sent) | Complete (265 sent) | 76 sent   |
+|Results Merged | Complete (100 sent) | 13 sent    | Complete (59 sent) | Complete (265 sent) | 79 sent   |
 |10 HDF5 Files  | 4/2/21      | 4/7/21      | 3/5/21 (not @30 DOA) | 4/3/21 | 4/23/21 |
-|Logs Checked   | 100 checked |             | 55 checked  | 265 checked | 74 checked  |
-|Final Status   | Complete but needs filter |             |             | Complete!   |             |
+|Logs Checked   | 100 checked |             | 59 checked  | 265 checked | 79 checked  |
+|Final Status   | Complete but needs filter |             | Complete!   | Complete!   |             |
 |Total Expected | 100         | 139         | 59          | 265         | 176         |
 
 ## CWRU
@@ -25,11 +25,11 @@ Here is the status as known to the LDCC:
 * The rest of the files are stp files, which will not need to be reconverted
 * Needed command line version of BAP - created it and posted it here: https://github.com/amedwards/NICUHDF5Viewer/wiki/BAP-Command-Line
 * Issue in medi files: https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/28 - medi files were not converted with newest version of file converter (they were converted with 1.1.7). NU must have grabbed the wrong files - they are looking into it.
-* Issue in stp files: https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/25 - same as issue in WUSTL files with redundant timestamps. Issue is rare, so will not fix right now.
+* Issue in stp files: https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/25 - same as issue in WUSTL files with redundant timestamps. Issue is rare, so will not fix.
 
 ## WUSTL
-* Four files ran into an error in QRS detection. Ryan sent me the offending hdf5 file so I can patch the problem. This error caused the QRS detection algorithm as well as the dependent Apnea, and ABD algorithms to also fail. Doug looked into it. Problem may have occurred in the raw file. Received xml file from Ryan Colvin to send to Ryan Bobko for review.
 * Explanation of the (non)issue with hdf5 files from stp: https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/25
+* Done!
 
 ## UAB
 * Done!
