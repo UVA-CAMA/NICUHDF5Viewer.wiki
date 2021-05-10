@@ -25,7 +25,7 @@ Here is the status as known to the LDCC:
 * The rest of the files are stp files, which will not need to be reconverted
 * Needed command line version of BAP - created it and posted it here: https://github.com/amedwards/NICUHDF5Viewer/wiki/BAP-Command-Line
 * Issue in medi files: https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/28
-* Issue in stp files: https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/25
+* Issue in stp files: https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/25 - same as issue in WUSTL files with redundant timestamps. Issue is rare, so will not fix right now.
 
 ## WUSTL
 * Four files ran into an error in QRS detection. Ryan sent me the offending hdf5 file so I can patch the problem. This error caused the QRS detection algorithm as well as the dependent Apnea, and ABD algorithms to also fail. Doug looked into it. Problem may have occurred in the raw file. Received xml file from Ryan Colvin to send to Ryan Bobko for review.
