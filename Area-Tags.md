@@ -4,7 +4,7 @@ I have received a few questions about how the area tags work. Of course, the are
 The area tags are computed primarily using the [threshtags2.m](https://github.com/UVA-CAMA/NICUHDF5Viewer/blob/master/threshtags2.m) function. 
 
 ### A change in the area calculation
-With BAP 2.0, I made a mistake in the threshtags2.m algorithm, and the area calculation is slightly off, as described here: . In BAP 2.1 going forward, the area will be computed as described below.
+With BAP 2.0, I made a mistake in the threshtags2.m algorithm, and the area calculation is slightly off, as described [here](https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/21). In BAP 2.1 going forward, the area will be computed as described below.
 
 ### Let's explain via example:
 Let's assume we have some sample SpO2% data that looks like this:
