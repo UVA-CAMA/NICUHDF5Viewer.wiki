@@ -1,3 +1,8 @@
+## BAP v2.1
+Area calculation update affected the bradycardia, desaturation, data available, and periodic breathing algorithms directly.
+
+These algorithms' version numbers will be updated in release 2.1. Since other algorithms are dependent on the results from these algorithms (though they may be unaffected by the area calculation), those other algorithms' version numbers will also be updated because the source algorithm has changed (i.e. the new algorithm looks for a root algorithm with a different version number). These secondarily affected algorithms in this circumstance are ABD and brady desat. The ABD algorithm had to be updated in another way for this release, so the algorithm version number is being incremented anyway. Therefore Brady Desat is the only algorithm whose version number is being incremented for the sake of transparency of code versioning, though the results of the algorithm are unchanged (because the Brady Desat algorithm does not use the area calculation). 
+
 ## All the Algorithms in BAP v2.0 and HDF5 Viewer v4.0
 
 WARNING: an offset has been found in the "area" calculation for all algorithms using threshtags2.m. For an explanation of the error and a workaround, please see this issue here https://github.com/amedwards/NICUHDF5Viewer/issues/21  
