@@ -13,6 +13,8 @@ This page is in the advanced users section because I HIGHLY HIGHLY recommend for
 
 Nothing is simple.
 
+Prepare yourself :)
+
 Some of you will say, yeah, but I don't want to figure all that out and it would just be easier for me to look at the raw data so I don't have to learn all that stuff - and you'd be right! I GET IT. IT IS A LOT. 
 
 However, I would highly encourage you to try it out and get to know a bit about what has been built here before you start rebuilding it on your own. My suspicion is that a lot of what you want to do might already have been done here. I don't want you to waste your time reinventing this whole process. I don't think what I have done here is perfect by any stretch of the imagination. I understand it has its limitations and weaknesses. However, 97% of the requests I receive regarding: "I want to do this thing so I need the raw data" have already been handled here, which I why I write this paragraph of encouragement. I hope it doesn't come across as aggressive or demeaning in any way. I know this has weaknesses.
