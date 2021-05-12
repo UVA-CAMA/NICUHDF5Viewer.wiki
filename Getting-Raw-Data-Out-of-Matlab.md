@@ -15,7 +15,7 @@ Nothing is simple.
 
 Some of you will say, yeah, but I don't want to figure all that out and it would just be easier for me to look at the raw data so I don't have to learn all that stuff. I GET IT. IT IS A LOT. However, I would highly encourage you to try it out and get to know a bit about what has been built here before you start rebuilding it on your own. My suspicion is that a lot of what you want to do may already have been done here. I don't want you to waste your time reinventing this whole process. I don't think what I have done here is perfect by any stretch of the imagination. I understand it has its limitations and weaknesses. However, 97% of the requests I receive regarding: "I want to do this thing so I need the raw data" have already been handled here, which I why I write this paragraph of encouragement. I hope it doesn't come across as aggressive or demeaning in any way. I know this has weaknesses.
 
-### Some Reasons You Might Need to Get the Raw Data Out of Matlab
+### Some reasons you might need to get the raw data out of Matlab
 
 Still, some of you have a genuine reason why you might actually need to get the data out. If you really do, I will tell you how, but I recommend you do this with caution. You will lose out on all the functionality I listed above. This could be you if: 
 1. You have a super cool function that is implemented in another language that MATLAB is incompatible with (Note: matlab can call functions from a lot of other lanugages: https://www.mathworks.com/help/matlab/matlab_external/integrate-matlab-with-external-programming-languages-and-systems.html)
