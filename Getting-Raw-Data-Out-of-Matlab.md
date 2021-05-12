@@ -13,16 +13,18 @@ This page is in the advanced users section because I HIGHLY HIGHLY recommend for
 
 Nothing is simple.
 
-Some of you will say, yeah, but I don't want to figure all that out and it would just be easier for me to look at the raw data so I don't have to learn all that stuff. I GET IT. IT IS A LOT. However, I would highly encourage you to try it out and get to know a bit about what has been built here before you start rebuilding it on your own. My suspicion is that a lot of what you want to do may already have been done here. I don't want you to waste your time reinventing this whole process. I don't think what I have done here is perfect by any stretch of the imagination. I understand it has its limitations and weaknesses. However, 97% of the requests I receive regarding: "I want to do this thing so I need the raw data" have already been handled here, which I why I write this paragraph of encouragement. I hope it doesn't come across as aggressive or demeaning in any way. I know this has weaknesses.
+Some of you will say, yeah, but I don't want to figure all that out and it would just be easier for me to look at the raw data so I don't have to learn all that stuff - and you'd be right! I GET IT. IT IS A LOT. 
+
+However, I would highly encourage you to try it out and get to know a bit about what has been built here before you start rebuilding it on your own. My suspicion is that a lot of what you want to do might already have been done here. I don't want you to waste your time reinventing this whole process. I don't think what I have done here is perfect by any stretch of the imagination. I understand it has its limitations and weaknesses. However, 97% of the requests I receive regarding: "I want to do this thing so I need the raw data" have already been handled here, which I why I write this paragraph of encouragement. I hope it doesn't come across as aggressive or demeaning in any way. I know this has weaknesses.
 
 ### Some reasons you might need to get the raw data out of Matlab
 
-Still, some of you have a genuine reason why you might actually need to get the data out. If you really do, I will tell you how, but I recommend you do this with caution. You will lose out on all the functionality I listed above. This could be you if: 
+Some of you have a genuine reason why you might actually need to get the data out. I recommend you do this with caution. You will lose out on all the functionality I listed above. This could be for you if: 
 1. You have a super cool function that is implemented in another language that MATLAB is incompatible with (Note: matlab can call functions from a lot of other lanugages: https://www.mathworks.com/help/matlab/matlab_external/integrate-matlab-with-external-programming-languages-and-systems.html)
 2. You want to rewrite the BAP to work in some containerized fashion to be more efficient
 3. You want to build a better gui beyond Matlab's limitations
-4. You are a computer scientist who wants to re-write stuff to be faster/better/stronger (or you are just smarter than me and know how to do this - please go ahead and make this prettier!)
-5. You want to develop an algorithm and don't want to run that through the BAP. This is totally reasonable.
+4. You are a computer scientist who wants to re-write stuff to be faster/better/stronger (or you are just smarter than me and know how to do this - please go ahead and make this better!)
+5. You want to iterate on the development of an algorithm and don't want to do every iteration through the BAP GUI interface. You can use this to get some raw data into the workspace, test and develop your algorithm, then add that algorithm into the BAP pipeline later.
 
 ### An example to get the data and time stamps for heart rate
 
