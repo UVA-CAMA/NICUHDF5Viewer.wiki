@@ -3,7 +3,7 @@ This is for advanced users only! If you are just using our software, don't worry
 ## Updating the UFC to Use a New fmtcnv
 * Ryan Bobko makes new versions of the fmtcnv software and puts them in CAMA\PreVent\UVA\fmtcnv. 
 * Copy the newest fmtcnv version to CAMA\Amanda\fmtcnv_allversions for safekeeping and rename the folder to fmtcnv_vX.X.X.
-* Paste this new folder here as well: CAMA\Amanda\JavaProjects\UniversalFileConverterGUIv05
+* Paste this new folder (fmtcnv_vX.X.X) here as well: CAMA\Amanda\JavaProjects\UniversalFileConverterGUIv05
 * I package up all my releases in Java Eclipse
 * Open UFCMain.java and change the following:
     * Update the UFC version number on line 101 here: `bwconv.write("Using Universal File Converter v1.4.0"); bwconv.newLine();`
