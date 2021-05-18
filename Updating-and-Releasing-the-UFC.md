@@ -15,12 +15,14 @@ This is for advanced users only! If you are just using our software, don't worry
 * Save the above changes
 * Export the new jar file by doing the following:
     * Go to File>Export
-    * Select Java>Runnable JAR file
+    * Select the Java folder and then Runnable JAR file below that
+    * Hit next
     * The Launch configuration should be "UFCRunner - UniversalFileConverterGUIv05" (mine shows up as UFCRunner (2) - UniversalFileConverterGUIv05)
-    * Set the export destination to be CAMA\Amanda\UFC_vX.X.X\UFC_vX.X.X.jar
+    * Set the export destination to be CAMA\Amanda\UFC_vX.X.X\UFC_vX.X.X.jar (make sure to update the UFC version appropriately in both places here!) (Note, you may need to specify your local path to the CAMA drive here. On my computer it is just X:)
     * Choose "Package required libraries into generated JAR
     * Do not select "Save as ANT script"
     * Hit "Finish"
+    * Note, if the folder CAMA\Amanda\UFC_vX.X.X does not yet exist, it will warn you saying "The location: 'CAMA\Amanda\UFC_v1.5.0' for the JAR file does not exist. Would you like to create it?" - hit yes here
 * Now go to your directory CAMA\Amanda\UFC_vX.X.X and paste the fmtcnv_vX.X.X folder in there (yes - keep the folder as fmtcnv_vX.X.X)
 * Copy the following from a previous version of UFC and paste into your UFC_vX.X.X folder
     * StpToolkit_8.4
