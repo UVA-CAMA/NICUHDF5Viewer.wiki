@@ -34,7 +34,16 @@ This is for advanced users only! If you are just using our software, don't worry
     * Change the single line of code in this .bat file to use your new UFC version number
     * Rename the file to contain the new UFC version number
     * The reason this .bat file exists is that some computer security systems don't let the users directly run the .jar file, so we created this batch file for them to run instead. Plus, when you use the .bat file, you can see the output scrolling by as you go, which is nice!
+* Check your UFC_vX.X.X folder. It should contain the following:
+    * Folder: ConversionLogFiles (this should be empty)
+    * Folder: fmtcnv_vX.X.X (should contain 19 files)
+    * Folder: StpToolkit_8.4 (or a new version, if you have updated) (should contain 8 files)
+    * Folder: tmp (this should be empty)
+    * File: How to Use UFC_v1.0.x.png
+    * File: UFC_vX.X.X.bat
+    * File: UFC_vX.X.X.jar
 * Zip up your UFC_vX.X.X folder and keep the zipped folder within CAMA/Amanda as well. This zipped folder is what you will send out.
+
 
 ## Releasing the New UFC
 * Make sure to commit the newest changes to the GitHub repository.
