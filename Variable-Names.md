@@ -12,5 +12,5 @@ Example: If an algorithm needs to use the HR signal, it first checks for a signa
 |/VitalSigns/Pulse      |               |SPO2                  |                |                       |                        |                         |
 |/VitalSigns/PR         |               |/VitalSigns/SpO2      |                |                       |                        |                         |
 |SPO2-R (in v4.0)       |               |SPO2-%                |                |                       |                        |                         |
-|                       |               |vt_spo2               |                |                       |                        |                         |
-|/VitalSigns/Pulse_SpO2_|               |                      |                |                       |                        |                         |
+|/VitalSigns/Pulse_SpO2_|               |vt_spo2               |                |                       |                        |                         |
+|/VitalSigns/Pulse_1    |               |                      |                |                       |                        |                         |
