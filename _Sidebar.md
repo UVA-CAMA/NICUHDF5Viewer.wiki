@@ -5,6 +5,7 @@
 * [[How to Use the UFC]]
 * [[What does Merge Tags do and how do I use it]]
 * [[When to Reconvert]]
+* [[Videos]]
 ## Understanding the Process
 * [[Algorithms]]
 * [[Exploring Your HDF5 File]]
