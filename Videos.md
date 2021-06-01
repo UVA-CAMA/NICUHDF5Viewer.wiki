@@ -9,3 +9,7 @@
 [![HDF5 Viewer Tagged Events Tab](https://img.youtube.com/vi/W3PbnEdWhLM/0.jpg)](https://www.youtube.com/watch?v=W3PbnEdWhLM)
 
 # LDCC Tools Overview - UFC, BAP, Viewer, and Merge Tags
+(click to play!)
+
+[![LDCC Tools Overview](https://img.youtube.com/vi/qC-C9A8HDqk/0.jpg)](https://www.youtube.com/watch?v=qC-C9A8HDqk)
+
