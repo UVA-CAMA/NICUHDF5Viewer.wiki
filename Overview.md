@@ -29,4 +29,4 @@ Merge Tags is the simplest GUI of all time - it contains two buttons. You can le
 
 #### Step 4: Look the Data and Algorithm Results in the HDF5 Viewer
 
-_Paused here to edit another page. Will return shortly to write out the rest of this story!_
+The viewer is a compiled matlab script that allows you to look at the data in your hdf5 file alongside the results of the algorithms run on the hdf5 file. You can zoom, scroll, jump to tagged events, and create custom tags with an interactive interface. For a video tutorial on how all the features of this viewer work, check out the videos page [here](https://github.com/UVA-CAMA/NICUHDF5Viewer/wiki/Videos) for a tour of the software! The viewer contains all of the algorithm code that the BAP does, so you can run algorithms directly from the viewer if you would like to.
