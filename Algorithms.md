@@ -1,4 +1,42 @@
 ## BAP v2.1 and HDF5Viewer v4.2 - NOT RELEASED YET
+
+Algorithm Display Name                |Result Name                         |Version|Prerequisites|Description
+--------------------------------------|------------------------------------|-------|-------------|-----------
+QRS Detection: ECG I                  |result_qrs(1).qrs                   |2| | Physionet QRS detection algorithm: https://physionet.org/physiotools/physionet-cardiovascular-signal-toolbox/ using ECG Lead I
+QRS Detection: ECG II                 |result_qrs(2).qrs                   |2| | Physionet QRS detection algorithm: https://physionet.org/physiotools/physionet-cardiovascular-signal-toolbox/ using ECG Lead II
+QRS Detection: ECG III                |result_qrs(3).qrs                   |2| | Physionet QRS detection algorithm: https://physionet.org/physiotools/physionet-cardiovascular-signal-toolbox/ using ECG Lead III
+Brady Detection <N                  |/Results/Brady<N                  |3| | Identifies all times when HR < N (no duration threshold, no joining rules) (N is one of set [100, 90, 80, 70])
+Apnea Detection                       |/Results/Apnea                      |3| Will use any previously computed QRS Detection results | The resp (chest impedance) waveform is used to calculate the probability of apnea using the William and Mary Algorithm. The algorithm outputs the continuous probability of apnea as well as discrete apnea events. All available ECG signals are used to filter the chest impedance signal to remove artifact from the hearbeat.
+Periodic Breathing                    |/Results/PeriodicBreathing          |3| Apnea Detection v3 | The periodic breathing algorithm grabs the results from the apnea algorithm and runs Mary Mohr's periodic breathing algorithm on it to calculate the probability of being in periodic breathing. Probabilities>0.6 (from Mohr's thesis) are tagged as periodic breathing events.
+Brady Detection Pete                  |/Results/Brady<100-Pete             |3| | Pete Nagraj's bradycardia detection algorithm: Bradys are <100 for ECG HR for at least 4 seconds. Joining rule for bradys is 4 seconds
+Desat Detection Pete                  |/Results/Desat<80-Pete              |3| | Pete Nagraj's desat detection algorithm: <80% for at least 10 seconds. If two of those events happen within 10 seconds of eachother, join them together as one event
+Brady Desat                           |/Results/BradyDesat                 |3| Brady Detection <100 v2, Desat Detection <80 v2 | Brady Desat Algorithm with a 30 second threshold. Any brady within 30 seconds of any desat (in either direction) will count. The tag begins at the start of the earliest event and ends at last endpoint of any of the tags in the merged event.
+Brady Desat Pete                      |/Results/BradyDesatPete             |3| Brady Detection Pete v2, Desat Detection Pete v2 | Identical to the above brady desat algorithm, but the Brady Pete and Desat Pete tags are used as inputs.
+ABD                                   |/Results/ABD                        |2| Apnea Detection v3, Brady Detection <100 v2, Desat Detection <80 v2 | ABD Algorithm using Hoshik Lee's thresholds as described in ["A new algorithm for detecting central apnea in neonates," Hoshik Lee et al 2012 Physiol. Meas.](https://iopscience.iop.org/article/10.1088/0967-3334/33/1/1)
+Data Available: Pulse                 |/Results/DataAvailable:Pulse        |4| | Determine when pulse signal (heart rate from the pulse oximeter) exists. Tag periods of continuous data, excluding impossible flat periods.
+Data Available: HR                    |/Results/DataAvailable:HR           |4| | Determine when HR signal (heart rate from ecg) exists. Tag periods of continuous data, excluding impossible flat periods.
+Data Available: SPO2_pct              |/Results/DataAvailable:SPO2_pct     |4| | Determine when spo2% signal exists. Tag periods of continuous data, excluding impossible flat periods.
+Data Available: Resp                  |/Results/DataAvailable:Resp         |4| | Determine when chest impedance waveform exists. Tag periods of continuous data, excluding impossible flat periods.
+Data Available: ECG I                 |/Results/DataAvailable:ECGI         |4| | Determine when ECG lead I signal exists. Tag periods of continuous data.
+Data Available: ECG II                |/Results/DataAvailable:ECGII        |4| | Determine when ECG lead II signal exists. Tag periods of continuous data. 
+Data Available: ECG III               |/Results/DataAvailable:ECGIII       |4| | Determine when ECG lead III signal exists. Tag periods of continuous data.
+Desat Detection <N                   |/Results/Desat<N                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold N (N is one of set [75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95]). (no duration threshold, no joining rules)
+Hourly HR Mean                        |/Results/HourlyHRMean               |1| | Compute the hourly HR (from the ecg signal) mean
+Hourly Pulse Mean                     |/Results/HourlyPulseMean            |1| | Compute the hourly pulse rate (from the pulse oximeter) mean
+Hourly SPO2_pct Mean                  |/Results/HourlySPO2_pctMean         |1| | Compute the hourly SpO2% mean
+Hourly HR Std                         |/Results/HourlyHRStd                |1| | Compute the hourly HR (from the ecg signal) std
+Hourly Pulse Std                      |/Results/HourlyPulseStd             |1| | Compute the hourly pulse rate (from the pulse oximeter) std
+Hourly SPO2_pct Std                   |/Results/HourlySPO2_pctStd          |1| | Compute the hourly SpO2% std
+Hourly HR Skewness                    |/Results/HourlyHRSkewness           |1| | Compute the hourly HR (from the ecg signal) skewness
+Hourly Pulse Skewness                 |/Results/HourlyPulseSkewness        |1| | Compute the hourly pulse rate (from the pulse oximeter) skewness
+Hourly SPO2_pct Skewness              |/Results/HourlySPO2_pctSkewness     |1| | Compute the hourly SpO2% skewness
+Hourly HR Kurtosis                    |/Results/HourlyHRKurtosis           |1| | Compute the hourly HR (from the ecg signal) kurtosis
+Hourly Pulse Kurtosis                 |/Results/HourlyPulseKurtosis        |1| | Compute the hourly pulse rate (from the pulse oximeter) kurtosis
+Hourly SPO2_pct Kurtosis              |/Results/HourlySPO2_pctKurtosis     |1| | Compute the hourly SpO2% kurtosis
+Max Cross Correlation HR SPO2_pct     |/Results/MaxCrossCorrHR_SPO2_pct    |1| | Compute max cross correlation between HR (from the ecg signal) and SpO2% every 10 minutes, using the last 10 min of data (min xcorr & lags are also computed. All values are stored in tags.)
+Max Cross Correlation Pulse SPO2_pct  |/Results/MaxCrossCorrPulse_SPO2_pct |1| | Compute max cross correlation between pulse rate (from the pulse oximeter) and SpO2% every 10 minutes, using the last 10 min of data (min xcorr & lags are also computed. All values are stored in tags.)
+
+
 * The ABD algorithm has been updated to fix this issue here: https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/26
 * Area calculation error (https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/21) affected the bradycardia, desaturation, data available, and periodic breathing algorithms directly. These algorithms' version numbers will be updated in release 2.1. Since other algorithms are dependent on the results from these algorithms (though they may be unaffected by the area calculation), those other algorithms' version numbers will also be updated because the source algorithm has changed (i.e. the new algorithm looks for a root algorithm with a different version number). These secondarily affected algorithms in this circumstance are ABD and brady desat. The ABD algorithm had to be updated in another way (see above) for this release, so the algorithm version number is being incremented anyway. Brady desat needed its version number incremented because of the dat file filtering anyway.
 * The area calculation method has also been changed in data available to make more sense (before I set a threshold of 0.5 and used >= when given a binary data available array, which results in a weird area calculation). I changed it to a threshold of >0, which makes a lot more sense.
