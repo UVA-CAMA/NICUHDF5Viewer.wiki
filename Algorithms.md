@@ -20,21 +20,21 @@ Data Available: Resp                  |/Results/DataAvailable:Resp         |4| |
 Data Available: ECG I                 |/Results/DataAvailable:ECGI         |4| | Determine when ECG lead I signal exists. Tag periods of continuous data.
 Data Available: ECG II                |/Results/DataAvailable:ECGII        |4| | Determine when ECG lead II signal exists. Tag periods of continuous data. 
 Data Available: ECG III               |/Results/DataAvailable:ECGIII       |4| | Determine when ECG lead III signal exists. Tag periods of continuous data.
-Desat Detection <N                   |/Results/Desat<N                   |1| | Run a desaturation detection algorithm which identifies any and all drops < the threshold N (N is one of set [75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95]). (no duration threshold, no joining rules)
-Hourly HR Mean                        |/Results/HourlyHRMean               |1| | Compute the hourly HR (from the ecg signal) mean
-Hourly Pulse Mean                     |/Results/HourlyPulseMean            |1| | Compute the hourly pulse rate (from the pulse oximeter) mean
-Hourly SPO2_pct Mean                  |/Results/HourlySPO2_pctMean         |1| | Compute the hourly SpO2% mean
-Hourly HR Std                         |/Results/HourlyHRStd                |1| | Compute the hourly HR (from the ecg signal) std
-Hourly Pulse Std                      |/Results/HourlyPulseStd             |1| | Compute the hourly pulse rate (from the pulse oximeter) std
-Hourly SPO2_pct Std                   |/Results/HourlySPO2_pctStd          |1| | Compute the hourly SpO2% std
-Hourly HR Skewness                    |/Results/HourlyHRSkewness           |1| | Compute the hourly HR (from the ecg signal) skewness
-Hourly Pulse Skewness                 |/Results/HourlyPulseSkewness        |1| | Compute the hourly pulse rate (from the pulse oximeter) skewness
-Hourly SPO2_pct Skewness              |/Results/HourlySPO2_pctSkewness     |1| | Compute the hourly SpO2% skewness
-Hourly HR Kurtosis                    |/Results/HourlyHRKurtosis           |1| | Compute the hourly HR (from the ecg signal) kurtosis
-Hourly Pulse Kurtosis                 |/Results/HourlyPulseKurtosis        |1| | Compute the hourly pulse rate (from the pulse oximeter) kurtosis
-Hourly SPO2_pct Kurtosis              |/Results/HourlySPO2_pctKurtosis     |1| | Compute the hourly SpO2% kurtosis
-Max Cross Correlation HR SPO2_pct     |/Results/MaxCrossCorrHR_SPO2_pct    |1| | Compute max cross correlation between HR (from the ecg signal) and SpO2% every 10 minutes, using the last 10 min of data (min xcorr & lags are also computed. All values are stored in tags.)
-Max Cross Correlation Pulse SPO2_pct  |/Results/MaxCrossCorrPulse_SPO2_pct |1| | Compute max cross correlation between pulse rate (from the pulse oximeter) and SpO2% every 10 minutes, using the last 10 min of data (min xcorr & lags are also computed. All values are stored in tags.)
+Desat Detection <N                   |/Results/Desat<N                   |2| | Run a desaturation detection algorithm which identifies any and all drops < the threshold N (N is one of set [75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95]). (no duration threshold, no joining rules)
+Hourly HR Mean                        |/Results/HourlyHRMean               |2| | Compute the hourly HR (from the ecg signal) mean
+Hourly Pulse Mean                     |/Results/HourlyPulseMean            |2| | Compute the hourly pulse rate (from the pulse oximeter) mean
+Hourly SPO2_pct Mean                  |/Results/HourlySPO2_pctMean         |2| | Compute the hourly SpO2% mean
+Hourly HR Std                         |/Results/HourlyHRStd                |2| | Compute the hourly HR (from the ecg signal) std
+Hourly Pulse Std                      |/Results/HourlyPulseStd             |2| | Compute the hourly pulse rate (from the pulse oximeter) std
+Hourly SPO2_pct Std                   |/Results/HourlySPO2_pctStd          |2| | Compute the hourly SpO2% std
+Hourly HR Skewness                    |/Results/HourlyHRSkewness           |2| | Compute the hourly HR (from the ecg signal) skewness
+Hourly Pulse Skewness                 |/Results/HourlyPulseSkewness        |2| | Compute the hourly pulse rate (from the pulse oximeter) skewness
+Hourly SPO2_pct Skewness              |/Results/HourlySPO2_pctSkewness     |2| | Compute the hourly SpO2% skewness
+Hourly HR Kurtosis                    |/Results/HourlyHRKurtosis           |2| | Compute the hourly HR (from the ecg signal) kurtosis
+Hourly Pulse Kurtosis                 |/Results/HourlyPulseKurtosis        |2| | Compute the hourly pulse rate (from the pulse oximeter) kurtosis
+Hourly SPO2_pct Kurtosis              |/Results/HourlySPO2_pctKurtosis     |2| | Compute the hourly SpO2% kurtosis
+Max Cross Correlation HR SPO2_pct     |/Results/MaxCrossCorrHR_SPO2_pct    |2| | Compute max cross correlation between HR (from the ecg signal) and SpO2% every 10 minutes, using the last 10 min of data (min xcorr & lags are also computed. All values are stored in tags.)
+Max Cross Correlation Pulse SPO2_pct  |/Results/MaxCrossCorrPulse_SPO2_pct |2| | Compute max cross correlation between pulse rate (from the pulse oximeter) and SpO2% every 10 minutes, using the last 10 min of data (min xcorr & lags are also computed. All values are stored in tags.)
 
 
 * The ABD algorithm has been updated to fix this issue here: https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/26
