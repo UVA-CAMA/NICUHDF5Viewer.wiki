@@ -35,7 +35,30 @@ Hourly Pulse Kurtosis                 |/Results/HourlyPulseKurtosis        |2| |
 Hourly SPO2_pct Kurtosis              |/Results/HourlySPO2_pctKurtosis     |2| | Compute the hourly SpO2% kurtosis
 Max Cross Correlation HR SPO2_pct     |/Results/MaxCrossCorrHR_SPO2_pct    |2| | Compute max cross correlation between HR (from the ecg signal) and SpO2% every 10 minutes, using the last 10 min of data (min xcorr & lags are also computed. All values are stored in tags.)
 Max Cross Correlation Pulse SPO2_pct  |/Results/MaxCrossCorrPulse_SPO2_pct |2| | Compute max cross correlation between pulse rate (from the pulse oximeter) and SpO2% every 10 minutes, using the last 10 min of data (min xcorr & lags are also computed. All values are stored in tags.)
-
+HCTSA FC_Surprise HR How Surprised    |/Results/HCTSA_FC_Surprise_HR_HowSurprised |1| | Highly comparative time-series analysis algorithm: 
+HCTSA SB_MotifTwo HR Prob Increases   |/Results/HCTSA_SB_MotifTwo_HR_ProbIncreases |1| | Highly comparative time-series analysis algorithm: probability of successive increases
+HCTSA PH_Walker SPO2 Std Rand Walk    |/Results/HCTSA_PH_Walker_SPO2_StdRandWalk   |1| | Highly comparative time-series analysis algorithm: standard deviation of random walk for SpO2%
+HCTSA EX_MovingThreshold HR Avg Thresh|/Results/HCTSA_EX_MovingThreshold_HR_AvgThresh|1| | Highly comparative time-series analysis algorithm: moving average threshold for HR
+HCTSA EX_MovingThreshold SPO2 Avg Thresh|/Results/HCTSA_EX_MovingThreshold_SPO2_AvgThres |1| | Highly comparative time-series analysis algorithm: moving average threshold for SpO2%
+HCTSA DN_cv HR Std Dist    |/Results/HCTSA_DN_cv_HR_StdDist |1| | Highly comparative time-series analysis algorithm: distribution of HR standard deviation 
+HCTSA DN_Cumulants HR Skew Dist    |/Results/HCTSA_DN_Cumulants_HR_SkewDist |1| | Highly comparative time-series analysis algorithm: distribution of HR skewness
+HCTSA DN_Quantile HR Max Dist    |/Results/HCTSA_DN_Quantile_HR_MaxDist |1| | Highly comparative time-series analysis algorithm: distribution of HR max
+HCTSA SB_TransitionMatrix3 HR Sym Autocorr    |/Results/HCTSA_SB_TransitionMatrix3_HR_SymAutocorr |1| | Highly comparative time-series analysis algorithm: symbolic transforms HR autocorrelation
+HCTSA SB_MotifThree HR Sym Entropy    |/Results/HCTSA_SB_MotifThree_HR_SymEntropy |1| | Highly comparative time-series analysis algorithm: symbolic transforms HR first differences of coarsely-grained series
+HCTSA MF_arfit HR Wavelet Autoregress    |/Results/HCTSA_MF_arfit_HR_WaveletAutoregress |1| | Highly comparative time-series analysis algorithm: Wavelet HR wavelet autoregression model
+HCTSA SB_MotifThree HR Sym Diffs    |/Results/HCTSA_SB_MotifThree_HR_SymDiffs |1| | Highly comparative time-series analysis algorithm: Symbolic transforms HR first differences of coarsely-grained series
+HCTSA SY_StdNthDer HR 17thDeriv    |/Results/HCTSA_SY_StdNthDer_HR_17thDeriv |1| | Highly comparative time-series analysis algorithm: STD of 17th derivative of time series
+HCTSA DN_RemovePoints SPO2 Mean Dist    |/Results/HCTSA_DN_RemovePoints_SPO2_MeanDist |1| | Highly comparative time-series analysis algorithm: Distribution SpO2 mean
+HCTSA SB_BinaryStats SPO2 Sym IQR    |/Results/HCTSA_SB_BinaryStats_SPO2_SymIQR |1| | Highly comparative time-series analysis algorithm: Symbolic transforms SpO2 interquartile ranges
+HCTSA MF_arfit SPO2 Wavelet Autoregress    |/Results/HCTSA_MF_arfit_SPO2_WaveletAutoregress |1| | Highly comparative time-series analysis algorithm: Wavelet SpO2 wavelet autoregressive model
+HCTSA SB_TransitionMatrix2 SPO2 Sym Eigen    |/Results/HCTSA_SB_TransitionMatrix2_SPO2_SymEigen |1| | Highly comparative time-series analysis algorithm: Symbolic transforms SpO2 eigenvalues of transition matrix (lag 2)
+HCTSA CO_AutoCorr SPO2    |/Results/HCTSA_CO_AutoCorr_SPO2 |1| | Highly comparative time-series analysis algorithm: 
+HCTSA SB_MotifThree SPO2 Sym Entropy    |/Results/HCTSA_SB_MotifThree_SPO2_SymEntropy |1| | Highly comparative time-series analysis algorithm: Symbolic transforms SpO2 entropy
+HCTSA SB_TransitionMatrix1 SPO2 Sym Bin    |/Results/HCTSA_SB_TransitionMatrix1_SPO2_SymBin |1| | Highly comparative time-series analysis algorithm: Symbolic transforms SpO2 eigenvalues of transition matrix (lag 1)
+HCTSA ST_LocalExtrema SPO2 Stationarity Min    |/Results/HCTSA_ST_LocalExtrema_SPO2_StationMin |1| | Highly comparative time-series analysis algorithm: Stationarity SpO2 ratio of minimum to range
+HCTSA ST_LocalExtrema HR Stationarity Min    |/Results/HCTSA_ST_LocalExtrema_HR_StationMin |1| | Highly comparative time-series analysis algorithm: Stationarity HR of minimum to range
+HCTSA CO_tc3 HR Correlaton Mean    |/Results/HCTSA_CO_tc3_HR_CorrMean |1| | Highly comparative time-series analysis algorithm: Correlation HR mean
+HCTSA CO_tc3 SPO2 Correlaton Mean    |/Results/HCTSA_CO_tc3_SPO2_CorrMean |1| | Highly comparative time-series analysis algorithm: Correlation SpO2% mean
 
 * The ABD algorithm has been updated to fix this issue here: https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/26
 * Area calculation error (https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/21) affected the bradycardia, desaturation, data available, and periodic breathing algorithms directly. These algorithms' version numbers will be updated in release 2.1. Since other algorithms are dependent on the results from these algorithms (though they may be unaffected by the area calculation), those other algorithms' version numbers will also be updated because the source algorithm has changed (i.e. the new algorithm looks for a root algorithm with a different version number). These secondarily affected algorithms in this circumstance are ABD and brady desat. The ABD algorithm had to be updated in another way (see above) for this release, so the algorithm version number is being incremented anyway. Brady desat needed its version number incremented because of the dat file filtering anyway.
