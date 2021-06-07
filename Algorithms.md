@@ -1,64 +1,64 @@
 ## BAP v2.1 and HDF5Viewer v4.2 - NOT RELEASED YET
 
-Algorithm Display Name                |Result Name                         |Version|Prerequisites|Description
---------------------------------------|------------------------------------|-------|-------------|-----------
-QRS Detection: ECG I                  |result_qrs(1).qrs                   |2| | Physionet QRS detection algorithm: https://physionet.org/physiotools/physionet-cardiovascular-signal-toolbox/ using ECG Lead I
-QRS Detection: ECG II                 |result_qrs(2).qrs                   |2| | Physionet QRS detection algorithm: https://physionet.org/physiotools/physionet-cardiovascular-signal-toolbox/ using ECG Lead II
-QRS Detection: ECG III                |result_qrs(3).qrs                   |2| | Physionet QRS detection algorithm: https://physionet.org/physiotools/physionet-cardiovascular-signal-toolbox/ using ECG Lead III
-Brady Detection <N                  |/Results/Brady<N                  |3| | Identifies all times when HR < N (no duration threshold, no joining rules) (N is one of set [100, 90, 80, 70])
-Apnea Detection                       |/Results/Apnea                      |3| Will use any previously computed QRS Detection results | The resp (chest impedance) waveform is used to calculate the probability of apnea using the William and Mary Algorithm. The algorithm outputs the continuous probability of apnea as well as discrete apnea events. All available ECG signals are used to filter the chest impedance signal to remove artifact from the hearbeat.
-Periodic Breathing                    |/Results/PeriodicBreathing          |3| Apnea Detection v3 | The periodic breathing algorithm grabs the results from the apnea algorithm and runs Mary Mohr's periodic breathing algorithm on it to calculate the probability of being in periodic breathing. Probabilities>0.6 (from Mohr's thesis) are tagged as periodic breathing events.
-Brady Detection Pete                  |/Results/Brady<100-Pete             |3| | Pete Nagraj's bradycardia detection algorithm: Bradys are <100 for ECG HR for at least 4 seconds. Joining rule for bradys is 4 seconds
-Desat Detection Pete                  |/Results/Desat<80-Pete              |3| | Pete Nagraj's desat detection algorithm: <80% for at least 10 seconds. If two of those events happen within 10 seconds of eachother, join them together as one event
-Brady Desat                           |/Results/BradyDesat                 |3| Brady Detection <100 v2, Desat Detection <80 v2 | Brady Desat Algorithm with a 30 second threshold. Any brady within 30 seconds of any desat (in either direction) will count. The tag begins at the start of the earliest event and ends at last endpoint of any of the tags in the merged event.
-Brady Desat Pete                      |/Results/BradyDesatPete             |3| Brady Detection Pete v2, Desat Detection Pete v2 | Identical to the above brady desat algorithm, but the Brady Pete and Desat Pete tags are used as inputs.
-ABD                                   |/Results/ABD                        |2| Apnea Detection v3, Brady Detection <100 v2, Desat Detection <80 v2 | ABD Algorithm using Hoshik Lee's thresholds as described in ["A new algorithm for detecting central apnea in neonates," Hoshik Lee et al 2012 Physiol. Meas.](https://iopscience.iop.org/article/10.1088/0967-3334/33/1/1)
-Data Available: Pulse                 |/Results/DataAvailable:Pulse        |4| | Determine when pulse signal (heart rate from the pulse oximeter) exists. Tag periods of continuous data, excluding impossible flat periods.
-Data Available: HR                    |/Results/DataAvailable:HR           |4| | Determine when HR signal (heart rate from ecg) exists. Tag periods of continuous data, excluding impossible flat periods.
-Data Available: SPO2_pct              |/Results/DataAvailable:SPO2_pct     |4| | Determine when spo2% signal exists. Tag periods of continuous data, excluding impossible flat periods.
-Data Available: Resp                  |/Results/DataAvailable:Resp         |4| | Determine when chest impedance waveform exists. Tag periods of continuous data, excluding impossible flat periods.
-Data Available: ECG I                 |/Results/DataAvailable:ECGI         |4| | Determine when ECG lead I signal exists. Tag periods of continuous data.
-Data Available: ECG II                |/Results/DataAvailable:ECGII        |4| | Determine when ECG lead II signal exists. Tag periods of continuous data. 
-Data Available: ECG III               |/Results/DataAvailable:ECGIII       |4| | Determine when ECG lead III signal exists. Tag periods of continuous data.
-Desat Detection <N                   |/Results/Desat<N                   |2| | Run a desaturation detection algorithm which identifies any and all drops < the threshold N (N is one of set [75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95]). (no duration threshold, no joining rules)
-Hourly HR Mean                        |/Results/HourlyHRMean               |2| | Compute the hourly HR (from the ecg signal) mean
-Hourly Pulse Mean                     |/Results/HourlyPulseMean            |2| | Compute the hourly pulse rate (from the pulse oximeter) mean
-Hourly SPO2_pct Mean                  |/Results/HourlySPO2_pctMean         |2| | Compute the hourly SpO2% mean
-Hourly HR Std                         |/Results/HourlyHRStd                |2| | Compute the hourly HR (from the ecg signal) std
-Hourly Pulse Std                      |/Results/HourlyPulseStd             |2| | Compute the hourly pulse rate (from the pulse oximeter) std
-Hourly SPO2_pct Std                   |/Results/HourlySPO2_pctStd          |2| | Compute the hourly SpO2% std
-Hourly HR Skewness                    |/Results/HourlyHRSkewness           |2| | Compute the hourly HR (from the ecg signal) skewness
-Hourly Pulse Skewness                 |/Results/HourlyPulseSkewness        |2| | Compute the hourly pulse rate (from the pulse oximeter) skewness
-Hourly SPO2_pct Skewness              |/Results/HourlySPO2_pctSkewness     |2| | Compute the hourly SpO2% skewness
-Hourly HR Kurtosis                    |/Results/HourlyHRKurtosis           |2| | Compute the hourly HR (from the ecg signal) kurtosis
-Hourly Pulse Kurtosis                 |/Results/HourlyPulseKurtosis        |2| | Compute the hourly pulse rate (from the pulse oximeter) kurtosis
-Hourly SPO2_pct Kurtosis              |/Results/HourlySPO2_pctKurtosis     |2| | Compute the hourly SpO2% kurtosis
-Max Cross Correlation HR SPO2_pct     |/Results/MaxCrossCorrHR_SPO2_pct    |2| | Compute max cross correlation between HR (from the ecg signal) and SpO2% every 10 minutes, using the last 10 min of data (min xcorr & lags are also computed. All values are stored in tags.)
-Max Cross Correlation Pulse SPO2_pct  |/Results/MaxCrossCorrPulse_SPO2_pct |2| | Compute max cross correlation between pulse rate (from the pulse oximeter) and SpO2% every 10 minutes, using the last 10 min of data (min xcorr & lags are also computed. All values are stored in tags.)
-HCTSA FC_Surprise HR How Surprised    |/Results/HCTSA_FC_Surprise_HR_HowSurprised |1| | Highly comparative time-series analysis algorithm: 
-HCTSA SB_MotifTwo HR Prob Increases   |/Results/HCTSA_SB_MotifTwo_HR_ProbIncreases |1| | Highly comparative time-series analysis algorithm: probability of successive increases
-HCTSA PH_Walker SPO2 Std Rand Walk    |/Results/HCTSA_PH_Walker_SPO2_StdRandWalk   |1| | Highly comparative time-series analysis algorithm: standard deviation of random walk for SpO2%
-HCTSA EX_MovingThreshold HR Avg Thresh|/Results/HCTSA_EX_MovingThreshold_HR_AvgThresh|1| | Highly comparative time-series analysis algorithm: moving average threshold for HR
-HCTSA EX_MovingThreshold SPO2 Avg Thresh|/Results/HCTSA_EX_MovingThreshold_SPO2_AvgThres |1| | Highly comparative time-series analysis algorithm: moving average threshold for SpO2%
-HCTSA DN_cv HR Std Dist    |/Results/HCTSA_DN_cv_HR_StdDist |1| | Highly comparative time-series analysis algorithm: distribution of HR standard deviation 
-HCTSA DN_Cumulants HR Skew Dist    |/Results/HCTSA_DN_Cumulants_HR_SkewDist |1| | Highly comparative time-series analysis algorithm: distribution of HR skewness
-HCTSA DN_Quantile HR Max Dist    |/Results/HCTSA_DN_Quantile_HR_MaxDist |1| | Highly comparative time-series analysis algorithm: distribution of HR max
-HCTSA SB_TransitionMatrix3 HR Sym Autocorr    |/Results/HCTSA_SB_TransitionMatrix3_HR_SymAutocorr |1| | Highly comparative time-series analysis algorithm: symbolic transforms HR autocorrelation
-HCTSA SB_MotifThree HR Sym Entropy    |/Results/HCTSA_SB_MotifThree_HR_SymEntropy |1| | Highly comparative time-series analysis algorithm: symbolic transforms HR first differences of coarsely-grained series
-HCTSA MF_arfit HR Wavelet Autoregress    |/Results/HCTSA_MF_arfit_HR_WaveletAutoregress |1| | Highly comparative time-series analysis algorithm: Wavelet HR wavelet autoregression model
-HCTSA SB_MotifThree HR Sym Diffs    |/Results/HCTSA_SB_MotifThree_HR_SymDiffs |1| | Highly comparative time-series analysis algorithm: Symbolic transforms HR first differences of coarsely-grained series
-HCTSA SY_StdNthDer HR 17thDeriv    |/Results/HCTSA_SY_StdNthDer_HR_17thDeriv |1| | Highly comparative time-series analysis algorithm: STD of 17th derivative of time series
-HCTSA DN_RemovePoints SPO2 Mean Dist    |/Results/HCTSA_DN_RemovePoints_SPO2_MeanDist |1| | Highly comparative time-series analysis algorithm: Distribution SpO2 mean
-HCTSA SB_BinaryStats SPO2 Sym IQR    |/Results/HCTSA_SB_BinaryStats_SPO2_SymIQR |1| | Highly comparative time-series analysis algorithm: Symbolic transforms SpO2 interquartile ranges
-HCTSA MF_arfit SPO2 Wavelet Autoregress    |/Results/HCTSA_MF_arfit_SPO2_WaveletAutoregress |1| | Highly comparative time-series analysis algorithm: Wavelet SpO2 wavelet autoregressive model
-HCTSA SB_TransitionMatrix2 SPO2 Sym Eigen    |/Results/HCTSA_SB_TransitionMatrix2_SPO2_SymEigen |1| | Highly comparative time-series analysis algorithm: Symbolic transforms SpO2 eigenvalues of transition matrix (lag 2)
-HCTSA CO_AutoCorr SPO2    |/Results/HCTSA_CO_AutoCorr_SPO2 |1| | Highly comparative time-series analysis algorithm: 
-HCTSA SB_MotifThree SPO2 Sym Entropy    |/Results/HCTSA_SB_MotifThree_SPO2_SymEntropy |1| | Highly comparative time-series analysis algorithm: Symbolic transforms SpO2 entropy
-HCTSA SB_TransitionMatrix1 SPO2 Sym Bin    |/Results/HCTSA_SB_TransitionMatrix1_SPO2_SymBin |1| | Highly comparative time-series analysis algorithm: Symbolic transforms SpO2 eigenvalues of transition matrix (lag 1)
-HCTSA ST_LocalExtrema SPO2 Stationarity Min    |/Results/HCTSA_ST_LocalExtrema_SPO2_StationMin |1| | Highly comparative time-series analysis algorithm: Stationarity SpO2 ratio of minimum to range
-HCTSA ST_LocalExtrema HR Stationarity Min    |/Results/HCTSA_ST_LocalExtrema_HR_StationMin |1| | Highly comparative time-series analysis algorithm: Stationarity HR of minimum to range
-HCTSA CO_tc3 HR Correlaton Mean    |/Results/HCTSA_CO_tc3_HR_CorrMean |1| | Highly comparative time-series analysis algorithm: Correlation HR mean
-HCTSA CO_tc3 SPO2 Correlaton Mean    |/Results/HCTSA_CO_tc3_SPO2_CorrMean |1| | Highly comparative time-series analysis algorithm: Correlation SpO2% mean
+Algorithm Display Name                |Version|Prerequisites|Description|Result Name                         
+--------------------------------------|-------|-------------|-----------|------------------------------------
+QRS Detection: ECG I                  |2| | Physionet QRS detection algorithm: https://physionet.org/physiotools/physionet-cardiovascular-signal-toolbox/ using ECG Lead I|result_qrs(1).qrs                   
+QRS Detection: ECG II                 |2| | Physionet QRS detection algorithm: https://physionet.org/physiotools/physionet-cardiovascular-signal-toolbox/ using ECG Lead II|result_qrs(2).qrs                   
+QRS Detection: ECG III                |2| | Physionet QRS detection algorithm: https://physionet.org/physiotools/physionet-cardiovascular-signal-toolbox/ using ECG Lead III|result_qrs(3).qrs                   
+Brady Detection <N                  |3| | Identifies all times when HR < N (no duration threshold, no joining rules) (N is one of set [100, 90, 80, 70])|/Results/Brady<N                  
+Apnea Detection                      |3| Will use any previously computed QRS Detection results | The resp (chest impedance) waveform is used to calculate the probability of apnea using the William and Mary Algorithm. The algorithm outputs the continuous probability of apnea as well as discrete apnea events. All available ECG signals are used to filter the chest impedance signal to remove artifact from the hearbeat. |/Results/Apnea                      
+Periodic Breathing                   |3| Apnea Detection v3 | The periodic breathing algorithm grabs the results from the apnea algorithm and runs Mary Mohr's periodic breathing algorithm on it to calculate the probability of being in periodic breathing. Probabilities>0.6 (from Mohr's thesis) are tagged as periodic breathing events. |/Results/PeriodicBreathing          
+Brady Detection Pete                  |3| | Pete Nagraj's bradycardia detection algorithm: Bradys are <100 for ECG HR for at least 4 seconds. Joining rule for bradys is 4 seconds |/Results/Brady<100-Pete             
+Desat Detection Pete                  |3| | Pete Nagraj's desat detection algorithm: <80% for at least 10 seconds. If two of those events happen within 10 seconds of eachother, join them together as one event |/Results/Desat<80-Pete              
+Brady Desat                           |3| Brady Detection <100 v2, Desat Detection <80 v2 | Brady Desat Algorithm with a 30 second threshold. Any brady within 30 seconds of any desat (in either direction) will count. The tag begins at the start of the earliest event and ends at last endpoint of any of the tags in the merged event. |/Results/BradyDesat                 
+Brady Desat Pete                      |3| Brady Detection Pete v2, Desat Detection Pete v2 | Identical to the above brady desat algorithm, but the Brady Pete and Desat Pete tags are used as inputs. |/Results/BradyDesatPete             
+ABD                                  |2| Apnea Detection v3, Brady Detection <100 v2, Desat Detection <80 v2 | ABD Algorithm using Hoshik Lee's thresholds as described in ["A new algorithm for detecting central apnea in neonates," Hoshik Lee et al 2012 Physiol. Meas.](https://iopscience.iop.org/article/10.1088/0967-3334/33/1/1)  |/Results/ABD                        
+Data Available: Pulse                 |4| | Determine when pulse signal (heart rate from the pulse oximeter) exists. Tag periods of continuous data, excluding impossible flat periods. |/Results/DataAvailable:Pulse        
+Data Available: HR                   |4| | Determine when HR signal (heart rate from ecg) exists. Tag periods of continuous data, excluding impossible flat periods. |/Results/DataAvailable:HR           
+Data Available: SPO2_pct             |4| | Determine when spo2% signal exists. Tag periods of continuous data, excluding impossible flat periods. |/Results/DataAvailable:SPO2_pct     
+Data Available: Resp                  |4| | Determine when chest impedance waveform exists. Tag periods of continuous data, excluding impossible flat periods.|/Results/DataAvailable:Resp         
+Data Available: ECG I                 |4| | Determine when ECG lead I signal exists. Tag periods of continuous data.|/Results/DataAvailable:ECGI         
+Data Available: ECG II                |4| | Determine when ECG lead II signal exists. Tag periods of continuous data. |/Results/DataAvailable:ECGII        
+Data Available: ECG III              |4| | Determine when ECG lead III signal exists. Tag periods of continuous data. |/Results/DataAvailable:ECGIII       
+Desat Detection <N                   |2| | Run a desaturation detection algorithm which identifies any and all drops < the threshold N (N is one of set [75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95]). (no duration threshold, no joining rules) |/Results/Desat<N                   
+Hourly HR Mean                        |2| | Compute the hourly HR (from the ecg signal) mean |/Results/HourlyHRMean               
+Hourly Pulse Mean                     |2| | Compute the hourly pulse rate (from the pulse oximeter) mean |/Results/HourlyPulseMean            
+Hourly SPO2_pct Mean                  |2| | Compute the hourly SpO2% mean|/Results/HourlySPO2_pctMean         
+Hourly HR Std                         |2| | Compute the hourly HR (from the ecg signal) std |/Results/HourlyHRStd                
+Hourly Pulse Std                      |2| | Compute the hourly pulse rate (from the pulse oximeter) std |/Results/HourlyPulseStd             
+Hourly SPO2_pct Std                   |2| | Compute the hourly SpO2% std |/Results/HourlySPO2_pctStd          
+Hourly HR Skewness                    |2| | Compute the hourly HR (from the ecg signal) skewness |/Results/HourlyHRSkewness           
+Hourly Pulse Skewness                 |2| | Compute the hourly pulse rate (from the pulse oximeter) skewness |/Results/HourlyPulseSkewness        
+Hourly SPO2_pct Skewness              |2| | Compute the hourly SpO2% skewness |/Results/HourlySPO2_pctSkewness     
+Hourly HR Kurtosis                    |2| | Compute the hourly HR (from the ecg signal) kurtosis |/Results/HourlyHRKurtosis           
+Hourly Pulse Kurtosis                 |2| | Compute the hourly pulse rate (from the pulse oximeter) kurtosis |/Results/HourlyPulseKurtosis        
+Hourly SPO2_pct Kurtosis              |2| | Compute the hourly SpO2% kurtosis |/Results/HourlySPO2_pctKurtosis     
+Max Cross Correlation HR SPO2_pct     |2| | Compute max cross correlation between HR (from the ecg signal) and SpO2% every 10 minutes, using the last 10 min of data (min xcorr & lags are also computed. All values are stored in tags.) |/Results/MaxCrossCorrHR_SPO2_pct    
+Max Cross Correlation Pulse SPO2_pct  |2| | Compute max cross correlation between pulse rate (from the pulse oximeter) and SpO2% every 10 minutes, using the last 10 min of data (min xcorr & lags are also computed. All values are stored in tags.) |/Results/MaxCrossCorrPulse_SPO2_pct 
+HCTSA FC_Surprise HR How Surprised    |1| | Highly comparative time-series analysis algorithm: |/Results/HCTSA_FC_Surprise_HR_HowSurprised 
+HCTSA SB_MotifTwo HR Prob Increases   |1| | Highly comparative time-series analysis algorithm: probability of successive increases |/Results/HCTSA_SB_MotifTwo_HR_ProbIncreases 
+HCTSA PH_Walker SPO2 Std Rand Walk    |1| | Highly comparative time-series analysis algorithm: standard deviation of random walk for SpO2%  |/Results/HCTSA_PH_Walker_SPO2_StdRandWalk   
+HCTSA EX_MovingThreshold HR Avg Thresh |1| | Highly comparative time-series analysis algorithm: moving average threshold for HR |/Results/HCTSA_EX_MovingThreshold_HR_AvgThresh
+HCTSA EX_MovingThreshold SPO2 Avg Thresh |1| | Highly comparative time-series analysis algorithm: moving average threshold for SpO2% |/Results/HCTSA_EX_MovingThreshold_SPO2_AvgThres 
+HCTSA DN_cv HR Std Dist    |1| | Highly comparative time-series analysis algorithm: distribution of HR standard deviation |/Results/HCTSA_DN_cv_HR_StdDist 
+HCTSA DN_Cumulants HR Skew Dist    |1| | Highly comparative time-series analysis algorithm: distribution of HR skewness |/Results/HCTSA_DN_Cumulants_HR_SkewDist 
+HCTSA DN_Quantile HR Max Dist    |1| | Highly comparative time-series analysis algorithm: distribution of HR max |/Results/HCTSA_DN_Quantile_HR_MaxDist 
+HCTSA SB_TransitionMatrix3 HR Sym Autocorr    |1| | Highly comparative time-series analysis algorithm: symbolic transforms HR autocorrelation |/Results/HCTSA_SB_TransitionMatrix3_HR_SymAutocorr 
+HCTSA SB_MotifThree HR Sym Entropy   |1| | Highly comparative time-series analysis algorithm: symbolic transforms HR first differences of coarsely-grained series  |/Results/HCTSA_SB_MotifThree_HR_SymEntropy
+HCTSA MF_arfit HR Wavelet Autoregress    |1| | Highly comparative time-series analysis algorithm: Wavelet HR wavelet autoregression model |/Results/HCTSA_MF_arfit_HR_WaveletAutoregress
+HCTSA SB_MotifThree HR Sym Diffs    |1| | Highly comparative time-series analysis algorithm: Symbolic transforms HR first differences of coarsely-grained series  |/Results/HCTSA_SB_MotifThree_HR_SymDiffs
+HCTSA SY_StdNthDer HR 17thDeriv   |1| | Highly comparative time-series analysis algorithm: STD of 17th derivative of time series   |/Results/HCTSA_SY_StdNthDer_HR_17thDeriv
+HCTSA DN_RemovePoints SPO2 Mean Dist   |1| | Highly comparative time-series analysis algorithm: Distribution SpO2 mean   |/Results/HCTSA_DN_RemovePoints_SPO2_MeanDist
+HCTSA SB_BinaryStats SPO2 Sym IQR  |1| | Highly comparative time-series analysis algorithm: Symbolic transforms SpO2 interquartile ranges   |/Results/HCTSA_SB_BinaryStats_SPO2_SymIQR
+HCTSA MF_arfit SPO2 Wavelet Autoregress |1| | Highly comparative time-series analysis algorithm: Wavelet SpO2 wavelet autoregressive model    |/Results/HCTSA_MF_arfit_SPO2_WaveletAutoregress
+HCTSA SB_TransitionMatrix2 SPO2 Sym Eigen  |1| | Highly comparative time-series analysis algorithm: Symbolic transforms SpO2 eigenvalues of transition matrix at lag = 2    |/Results/HCTSA_SB_TransitionMatrix2_SPO2_SymEigen
+HCTSA CO_AutoCorr SPO2 |1| | Highly comparative time-series analysis algorithm: Correlation SpO2 autocorrelation coefficient at lag = 4 |/Results/HCTSA_CO_AutoCorr_SPO2
+HCTSA SB_MotifThree SPO2 Sym Entropy   |1| | Highly comparative time-series analysis algorithm: Symbolic transforms SpO2 entropy   |/Results/HCTSA_SB_MotifThree_SPO2_SymEntropy
+HCTSA SB_TransitionMatrix1 SPO2 Sym Bin |1| | Highly comparative time-series analysis algorithm: Symbolic transforms SpO2 eigenvalues of transition matrix at lag = 1    |/Results/HCTSA_SB_TransitionMatrix1_SPO2_SymBin
+HCTSA ST_LocalExtrema SPO2 Stationarity Min |1| | Highly comparative time-series analysis algorithm: Stationarity SpO2 ratio of minimum to range    |/Results/HCTSA_ST_LocalExtrema_SPO2_StationMin
+HCTSA ST_LocalExtrema HR Stationarity Min |1| | Highly comparative time-series analysis algorithm: Stationarity HR of minimum to range    |/Results/HCTSA_ST_LocalExtrema_HR_StationMin
+HCTSA CO_tc3 HR Correlaton Mean |1| | Highly comparative time-series analysis algorithm: Correlation HR mean    |/Results/HCTSA_CO_tc3_HR_CorrMean
+HCTSA CO_tc3 SPO2 Correlaton Mean |1| | Highly comparative time-series analysis algorithm: Correlation SpO2% mean    |/Results/HCTSA_CO_tc3_SPO2_CorrMean
 
 * The ABD algorithm has been updated to fix this issue here: https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/26
 * Area calculation error (https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/21) affected the bradycardia, desaturation, data available, and periodic breathing algorithms directly. These algorithms' version numbers will be updated in release 2.1. Since other algorithms are dependent on the results from these algorithms (though they may be unaffected by the area calculation), those other algorithms' version numbers will also be updated because the source algorithm has changed (i.e. the new algorithm looks for a root algorithm with a different version number). These secondarily affected algorithms in this circumstance are ABD and brady desat. The ABD algorithm had to be updated in another way (see above) for this release, so the algorithm version number is being incremented anyway. Brady desat needed its version number incremented because of the dat file filtering anyway.
