@@ -10,6 +10,7 @@ All Releases Available [Here](https://github.com/amedwards/NICUHDF5Viewer/releas
 | 3.3               | May 19, 2020   | [HDF5Viewer_v3.3 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v3.3)|
 | 4.0               | March 30, 2021 | [HDF5Viewer_v4.0 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v4.0)|
 | 4.1               | April 12, 2021 | [HDF5Viewer_v4.1 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v4.1)|
+| 4.2               | June 21, 2021 | [HDF5Viewer_v4.2 Release Notes](https://github.com/amedwards/NICUHDF5Viewer/releases/tag/v4.2)|
 
 ## Batch Algorithm Processor
 
@@ -23,6 +24,7 @@ All Releases Available [Here](https://github.com/amedwards/BatchAlgorithmProcess
 | 1.4               | Sept 4, 2019   | [BAP_v1.4 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v1.4)|
 | 1.5               | May 15, 2020   | [BAP_v1.5 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v1.5)|
 | 2.0               | March 30, 2021 | [BAP_v2.0 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v2.0)|
+| 2.1               | June 21, 2021 | [BAP_v2.1 Release Notes](https://github.com/amedwards/BatchAlgorithmProcessor/releases/tag/v2.1)|
 
 ## Merge Tags
 
