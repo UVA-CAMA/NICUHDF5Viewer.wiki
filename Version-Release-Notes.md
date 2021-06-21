@@ -41,6 +41,7 @@ All Releases Available [Here](https://github.com/amedwards/MergeTags/releases)
 | 1.6               | May 22, 2020   | [MergeTags_v1.6 Release Notes](https://github.com/amedwards/MergeTags/releases/tag/v1.6)|
 | 1.7               | July 2, 2020   | [MergeTags_v1.7 Release Notes](https://github.com/amedwards/MergeTags/releases/tag/v1.7)|
 | 2.0               | March 31, 2021 | [MergeTags_v2.0 Release Notes](https://github.com/amedwards/MergeTags/releases/tag/v2.0)|
+| 2.1               | June 21, 2021 | [MergeTags_v2.1 Release Notes](https://github.com/amedwards/MergeTags/releases/tag/v2.1)|
 
 ## UFC
 
