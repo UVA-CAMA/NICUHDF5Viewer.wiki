@@ -1,5 +1,4 @@
-## BAP v2.1 and HDF5Viewer v4.2 - NOT RELEASED YET
-
+## BAP v2.1 and HDF5Viewer v4.2 - Pre-Release
 Algorithm Display Name                |Version|Prerequisites|Description|Result Name  | Inputs |                       
 --------------------------------------|-------|-------------|-----------|-------------|--------|
 QRS Detection: ECG I                  |2| | Physionet QRS detection algorithm: https://physionet.org/physiotools/physionet-cardiovascular-signal-toolbox/ using ECG Lead I|result_qrs(1).qrs      |ECG I|             
