@@ -16,8 +16,8 @@
 
  [Links to Old Releases of the Batch Algorithm Processor](https://github.com/UVA-CAMA/BatchAlgorithmProcessor/releases)
 
-### Merge Tags v2.0
-[Merge Tags v2.0 Installer](https://github.com/amedwards/MergeTags/releases/download/v2.0/MergeTags_v2.0Installer.exe). (Click [here](https://github.com/amedwards/MergeTags/releases/tag/v2.0) for more information about this release)
+### Merge Tags v2.1
+[Merge Tags v2.1 Installer](https://github.com/amedwards/MergeTags/releases/download/v2.1/MergeTags_v2.1Installer.exe). (Click [here](https://github.com/amedwards/MergeTags/releases/tag/v2.1) for more information about this release)
 
  [Links to Old Releases of Merge Tags](https://github.com/amedwards/MergeTags/releases)
 
