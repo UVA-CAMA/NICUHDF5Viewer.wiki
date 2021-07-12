@@ -16,5 +16,4 @@
   * Code available in separate [Merge Tags GitHub Repository](https://github.com/amedwards/MergeTags)
 
 ### Data Pipeline:
-
-[[/images/DataPipeline/19_04_30DataPipeline.png|19_04_30DataPipeline.png]]
+![](https://github.com/UVA-CAMA/NICUHDF5Viewer/blob/master/21_07_12DataPipeline.png)
