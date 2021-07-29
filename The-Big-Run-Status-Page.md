@@ -7,12 +7,12 @@ Here is the status as known to the LDCC:
 |Received Email | 3/31/21     | 3/31/21     | 4/2/21      | 4/1/21      | 4/2/21      |           |
 |Files Converted| N/A         | Complete    | Complete    | Complete    | Running     |           |
 |BAP            | Complete    | Complete    | Complete    | Complete    | Running     |           |
-|Results Merged | Complete    | 136 sent    | Complete    | Complete    | 160 sent    | 720 sent  |
+|Results Merged | Complete    | 136 sent    | Complete    | Complete    | 161 sent    | 721 sent  |
 |10 HDF5 Files  | 4/2/21      | 4/7/21      | 3/5/21 (not @30 DOA) | 4/3/21 | 4/23/21 |           |
-|Logs Checked   | 100 checked | 136 checked | 59 checked  | 265 checked | 160 checked (Invalid: 4118, 4119, 4175) |720 checked|
+|Logs Checked   | 100 checked | 136 checked | 59 checked  | 265 checked | 161 checked |720 checked|
 |Final Status   | Complete but needs filter | Complete!   | Complete!   | Complete!   |             |  |
 |Total Expected | 100         | 137         | 59          | 265         | 176         | 737 |
-|Issue reported |             | Excluded from study:2008 |             |             |An inadvertent ~8 week gap in the DWC recorded data: 4103, 4112, 4134, 4139, 4152, 4154, 4155; UFC conversion failure: 4167, 4169, 4172, (4175); Result might not sent: 4042, 4053, 4054, 4060, 4156, 4174;
+|Issue reported |             | Excluded from study:2008 |             |             |An inadvertent ~8 week gap in the DWC recorded data: 4103, 4112, 4134, 4139, 4152, 4154, 4155; UFC conversion failure: 4167, 4169, 4172, (4175 small); Exclude from study: 4042, 4053, 4054, 4060, 4156;
 | |
 ## CWRU
 * SPEED TEST: Julie ran one infant with 89 twelve hr files (~44 days of data).
