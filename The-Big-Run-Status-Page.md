@@ -1,4 +1,4 @@
-"The Big Run" is ongoing! The sites have been tasked with using BAP v2.0 and MergeTags v2.0 on all of their data. 
+"The Big Run" is **complete**! The sites have been tasked with using BAP v2.0 and MergeTags v2.0 on all of their data. 
 
 Here is the status as known to the LDCC:
 
@@ -7,7 +7,7 @@ Here is the status as known to the LDCC:
 |Received Email | 3/31/21     | 3/31/21     | 4/2/21      | 4/1/21      | 4/2/21      |           |
 |Files Converted| N/A         | Complete    | Complete    | Complete    | Running     |           |
 |BAP            | Complete    | Complete    | Complete    | Complete    | Running     |           |
-|Results Merged | Complete    | 136 sent    | Complete    | Complete    | 161 sent    | 721 sent  |
+|Results Merged | Complete    | 136 sent    | Complete    | Complete    | Complete    | 721 sent  |
 |10 HDF5 Files  | 4/2/21      | 4/7/21      | 3/5/21 (not @30 DOA) | 4/3/21 | 4/23/21 |           |
 |Logs Checked   | 100         | 136         | 59          | 265         | 161         |721 checked|
 |Final Status   | Complete but needs filter | Complete!   | Complete!   | Complete!   |             |  |
