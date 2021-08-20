@@ -1,14 +1,14 @@
 "The 2nd Big Run" is **coming**! The sites will be tasked with using BAP v2.1 and MergeTags v2.1 on all of their data. 
-* Speed test
-    * BAP 2.0 (UVA test) ~22sec per daily file and total of 9mins for 30 days of data
+* Speed test (UVA 10 infants)
+    * BAP 2.0 ~22sec per daily file and total of 9mins for 30 days of data
 
-    * BAP 2. 1 with HCTSA (UVA test, overwrite previous BAP2.0 result) ~17sec per daily file and total of 3mins of 10 days of data
+    * BAP 2. 1 with HCTSA (overwrite previous BAP2.0 result) ~17sec per daily file and total of 3mins of 10 days of data
 
-    * BAP 2. 1 without HCTSA (UVA test, overwrite previous BAP2.0 results) ~15sec per daily file and total of 3mins of 10 days of data
+    * BAP 2. 1 without HCTSA (overwrite previous BAP2.0 results) ~15sec per daily file and total of 3mins of 10 days of data
 
-    * BAP 2.1 with HCTSA (UVA test, no previous BAP2.0 result) ~29sec per daily file and total of 30mins of 100 days of 
+    * BAP 2.1 with HCTSA (no previous BAP2.0 result) ~29sec per daily file and total of 30mins of 100 days of 
 
-    * BAP 2.1 without HCTSA (UVA test, no previous BAP2.0 result) ~26sec per daily file and total of 17mins of 50 days of data
+    * BAP 2.1 without HCTSA (no previous BAP2.0 result) ~26sec per daily file and total of 17mins of 50 days of data
 
 
 
