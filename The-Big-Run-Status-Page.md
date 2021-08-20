@@ -1,5 +1,6 @@
 "The 2nd Big Run" is **coming**! The sites will be tasked with using BAP v2.1 and MergeTags v2.1 on all of their data. 
 Time estimated by running BAP 2.1 on STP files from UVA 10 infants( 606 infant days): 
+100 daily hdf5 files - 25 minutes
 
 
 "The Big Run" is **complete**! The sites have been tasked with using BAP v2.0 and MergeTags v2.0 on all of their data. 
