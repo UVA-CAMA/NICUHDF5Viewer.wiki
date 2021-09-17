@@ -49,8 +49,7 @@ HCTSA ST_LocalExtrema SPO2 Stationarity Min |2| | Highly comparative time-series
 HCTSA ST_LocalExtrema HR Stationarity Min |2| | Highly comparative time-series analysis algorithm: Stationarity HR of minimum to range    |/Results/HCTSA_ST_LocalExtrema_HR_StationMin |HR|
 HCTSA CO_tc3 HR Correlaton Mean |2| | Highly comparative time-series analysis algorithm: Correlation HR mean    |/Results/HCTSA_CO_tc3_HR_CorrMean |HR|
 HCTSA CO_tc3 SPO2 Correlaton Mean |2| | Highly comparative time-series analysis algorithm: Correlation SpO2% mean    |/Results/HCTSA_CO_tc3_SPO2_CorrMean |SPO2_pct|
-Hyperoxemia Detection >N |1| | Detect Hyperoxemia of SPO2_pct > N   |/Results/Hyperoxemia>N (N is one of [95,98] )
-|SPO2_pct|
+Hyperoxemia Detection >N |1| | Detect Hyperoxemia of SPO2_pct > N   |/Results/Hyperoxemia>N (N is one of [95,98]) |SPO2_pct|
 Flat Detection Resp >10s |1| | Find over 10 seconds flat signal in resp signal  |/Results/FlatResp>10s |resp|
 
 * The ABD algorithm has been updated to fix this issue here: https://github.com/UVA-CAMA/NICUHDF5Viewer/issues/26
