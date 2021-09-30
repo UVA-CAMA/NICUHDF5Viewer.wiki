@@ -4,11 +4,6 @@
 
  [Links to Old Releases of the HDF5 Viewer](https://github.com/UVA-CAMA/NICUHDF5Viewer/releases)
 
-### Universal File Converter v1.5.0
-
- [UFC v1.5.0](https://github.com/UVA-CAMA/UniversalFileConverter/releases/download/v1.5.0/UFC_v1.5.0.zip). (Click [here](https://github.com/UVA-CAMA/UniversalFileConverter/releases/tag/v1.5.0) for more information about this release)
-
-[Links to Old Releases of UFC](https://github.com/UVA-CAMA/UniversalFileConverter/releases)
 
 ### Batch Algorithm Processor v2.2
 
@@ -20,6 +15,14 @@
 [Merge Tags v2.2 Installer](https://github.com/amedwards/MergeTags/releases/download/v2.2/MergeTags_v2.2Installer.exe). (Click [here](https://github.com/amedwards/MergeTags/releases/tag/v2.2) for more information about this release)
 
  [Links to Old Releases of Merge Tags](https://github.com/amedwards/MergeTags/releases)
+
+### Universal File Converter v1.5.0
+
+ [UFC v1.5.0](https://github.com/UVA-CAMA/UniversalFileConverter/releases/download/v1.5.0/UFC_v1.5.0.zip). (Click [here](https://github.com/UVA-CAMA/UniversalFileConverter/releases/tag/v1.5.0) for more information about this release)
+
+[Links to Old Releases of UFC](https://github.com/UVA-CAMA/UniversalFileConverter/releases)
+
+
 
 ### Run All Tagging Algorithms cmd v2.0 (only for advanced users)
 
