@@ -24,9 +24,9 @@
 
 
 
-### Run All Tagging Algorithms cmd v2.0 (only for advanced users)
+### Run All Tagging Algorithms cmd v2.2 (only for advanced users)
 
-[Download RATA Cmd v2.0 Executable](/amedwards/NICUHDF5Viewer/wiki/BAP_Command_Line/RATAcmd_v2_0.exe "RATAcmd_v2_0"). (Click [here](https://github.com/amedwards/NICUHDF5Viewer/wiki/BAP-Command-Line#v20-release-notes) for more information about this release)
+[Download RATA Cmd v2.2 Executable](https://github.com/UVA-CAMA/BatchAlgorithmProcessor/blob/master/BAP_Command_Line/RATAcmd_v2_2.exe "RATAcmd_v2_2"). (Click [here](https://github.com/amedwards/NICUHDF5Viewer/wiki/BAP-Command-Line#v22-release-notes) for more information about this release)
 
  [Links to Old Releases of RATA Cmd](https://github.com/amedwards/NICUHDF5Viewer/wiki/BAP-Command-Line)
 
