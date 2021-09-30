@@ -11,7 +11,7 @@ I created a command line version of the Batch Algorithm Processor. It, admittedl
 
 ### v2.2 Release Notes
 
-[Download RATA Cmd v2.2 Executable](/amedwards/NICUHDF5Viewer/wiki/BAP_Command_Line/RATAcmd_v2_2.exe "RATAcmd_v2_2")
+[Download RATA Cmd v2.2 Executable](https://github.com/UVA-CAMA/BatchAlgorithmProcessor/blob/master/BAP_Command_Line/RATAcmd_v2_2.exe "RATAcmd_v2_2")
 
 This is equivalent to BAP 2.2
 
