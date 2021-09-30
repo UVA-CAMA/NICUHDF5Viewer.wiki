@@ -7,7 +7,7 @@
 
 ### Batch Algorithm Processor v2.2
 
- [Batch Algorithm Processor v2.2 Installer](https://github.com/UVA-CAMA/BatchAlgorithmProcessor/releases/download/v2.2/BAP_v2.2Installer.exe). (Click [here](https://github.com/UVA-CAMA/BatchAlgorithmProcessor/releases/tag/v2.2) for more information about this release)
+ [Batch Algorithm Processor v2.2 Installer](https://github.com/UVA-CAMA/BatchAlgorithmProcessor/releases/download/v_2.2/BAP_v2.2Installer.exe). (Click [here](https://github.com/UVA-CAMA/BatchAlgorithmProcessor/releases/tag/v_2.2) for more information about this release)
 
  [Links to Old Releases of the Batch Algorithm Processor](https://github.com/UVA-CAMA/BatchAlgorithmProcessor/releases)
 
