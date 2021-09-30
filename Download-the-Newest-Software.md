@@ -1,6 +1,6 @@
-### HDF5 Viewer v4.2
+### HDF5 Viewer v4.3
 
- [HDF5 Viewer v4.2 Installer](https://github.com/UVA-CAMA/NICUHDF5Viewer/releases/download/v4.2/HDF5Viewer_v4.2Installer.exe). (Click [here](https://github.com/UVA-CAMA/NICUHDF5Viewer/releases/tag/v4.2) for more information about this release)
+ [HDF5 Viewer v4.3 Installer](https://github.com/UVA-CAMA/NICUHDF5Viewer/releases/download/v4.3/HDF5Viewer_v4.3Installer.exe). (Click [here](https://github.com/UVA-CAMA/NICUHDF5Viewer/releases/tag/v4.3) for more information about this release)
 
  [Links to Old Releases of the HDF5 Viewer](https://github.com/UVA-CAMA/NICUHDF5Viewer/releases)
 
@@ -10,14 +10,14 @@
 
 [Links to Old Releases of UFC](https://github.com/UVA-CAMA/UniversalFileConverter/releases)
 
-### Batch Algorithm Processor v2.1
+### Batch Algorithm Processor v2.2
 
- [Batch Algorithm Processor v2.1 Installer](https://github.com/UVA-CAMA/BatchAlgorithmProcessor/releases/download/v2.1/BAP_v2.1Installer.exe). (Click [here](https://github.com/UVA-CAMA/BatchAlgorithmProcessor/releases/tag/v2.1) for more information about this release)
+ [Batch Algorithm Processor v2.2 Installer](https://github.com/UVA-CAMA/BatchAlgorithmProcessor/releases/download/v2.2/BAP_v2.2Installer.exe). (Click [here](https://github.com/UVA-CAMA/BatchAlgorithmProcessor/releases/tag/v2.2) for more information about this release)
 
  [Links to Old Releases of the Batch Algorithm Processor](https://github.com/UVA-CAMA/BatchAlgorithmProcessor/releases)
 
-### Merge Tags v2.1
-[Merge Tags v2.1 Installer](https://github.com/amedwards/MergeTags/releases/download/v2.1/MergeTags_v2.1Installer.exe). (Click [here](https://github.com/amedwards/MergeTags/releases/tag/v2.1) for more information about this release)
+### Merge Tags v2.2
+[Merge Tags v2.2 Installer](https://github.com/amedwards/MergeTags/releases/download/v2.2/MergeTags_v2.2Installer.exe). (Click [here](https://github.com/amedwards/MergeTags/releases/tag/v2.2) for more information about this release)
 
  [Links to Old Releases of Merge Tags](https://github.com/amedwards/MergeTags/releases)
 
