@@ -32,56 +32,67 @@ These are the algorithms (and their version numbers) which are available:
     QRS Detection: ECG I v2
     QRS Detection: ECG II v2
     QRS Detection: ECG III v2
-    Brady Detection <100 v2
+    Brady Detection <100 v4
+    Brady Detection <90 v4
+    Brady Detection <80 v4
+    Brady Detection <70 v4
     Apnea Detection v3
-    Periodic Breathing v2
-    Brady Detection Pete v2
-    Desat Detection Pete v2
-    Brady Desat v2
-    Brady Desat Pete v2
-    ABD v1
-    Data Available: Pulse v3
-    Data Available: HR v3
-    Data Available: SPO2_pct v3
+    Periodic Breathing v3
+    Brady Detection Pete v4
+    Desat Detection Pete v4
+    Brady Desat v4
+    Brady Desat Pete v4
+    ABD v3
+    Data Available: Pulse v4
+    Data Available: HR v4
+    Data Available: SPO2_pct v4
     Data Available: Resp v3
     Data Available: ECG I v3
     Data Available: ECG II v3
     Data Available: ECG III v3
-    Desat Detection <75 v1
-    Desat Detection <76 v1
-    Desat Detection <77 v1
-    Desat Detection <78 v1
-    Desat Detection <79 v1
-    Desat Detection <80 v2
-    Desat Detection <81 v1
-    Desat Detection <82 v1
-    Desat Detection <83 v1
-    Desat Detection <84 v1
-    Desat Detection <85 v1
-    Desat Detection <86 v1
-    Desat Detection <87 v1
-    Desat Detection <88 v1
-    Desat Detection <89 v1
-    Desat Detection <90 v1
-    Desat Detection <91 v1
-    Desat Detection <92 v1
-    Desat Detection <93 v1
-    Desat Detection <94 v1
-    Desat Detection <95 v1
-    Hourly HR Mean v1
-    Hourly Pulse Mean v1
-    Hourly SPO2_pct Mean v1
-    Hourly HR Std v1
-    Hourly Pulse Std v1
-    Hourly SPO2_pct Std v1
-    Hourly HR Skewness v1
-    Hourly Pulse Skewness v1
-    Hourly SPO2_pct Skewness v1
-    Hourly HR Kurtosis v1
-    Hourly Pulse Kurtosis v1
-    Hourly SPO2_pct Kurtosis v1
-    Max Cross Correlation HR SPO2_pct v1
-    Max Cross Correlation Pulse SPO2_pct v1
+    Desat Detection <75 v4
+    Desat Detection <80 v4
+    Desat Detection <85 v4
+    Desat Detection <90 v4
+    Desat Detection <95 v4
+    Hyperoxemia Detection >95 v1
+    Hyperoxemia Detection >98 v1
+    Flat Detection Resp >10s v1
+    HR Mean v3
+    Pulse Mean v3
+    SPO2_pct Mean v3
+    HR Std v3
+    Pulse Std v3
+    SPO2_pct Std v3
+    HR Skewness v3
+    Pulse Skewness v3
+    SPO2_pct Skewness v3
+    HR Kurtosis v3
+    Pulse Kurtosis v3
+    SPO2_pct Kurtosis v3
+    Max Cross Correlation HR SPO2_pct v3
+    Max Cross Correlation Pulse SPO2_pct v3
+    HCTSA FC_Surprise HR How Surprised v2
+    HCTSA SB_MotifTwo HR Prob Increases v2
+    HCTSA PH_Walker SPO2 Std Rand Walk v2
+    HCTSA EX_MovingThreshold HR Avg Thresh v2
+    HCTSA EX_MovingThreshold SPO2 Avg Thresh v2
+    HCTSA DN_cv HR Std Dist v2
+    HCTSA DN_Cumulants HR Skew Dist v2
+    HCTSA DN_Quantile HR Max Dist v2
+    HCTSA SB_TransitionMatrix3 HR Sym Autocorr v2
+    HCTSA SB_MotifThree HR Sym Entropy v2
+    HCTSA MF_arfit HR Wavelet Autoregress v2
+    HCTSA SB_MotifThree HR Sym Diffs v2
+    HCTSA SY_StdNthDer HR 17thDeriv v2
+    HCTSA DN_RemovePoints SPO2 Mean Dist v2
+    HCTSA SB_BinaryStats SPO2 Sym IQR v2
+    HCTSA MF_arfit SPO2 Wavelet Autoregress v2
+    HCTSA SB_TransitionMatrix2 SPO2 Sym Eigen v2
+    HCTSA CO_AutoCorr SPO2 v2
+    HCTSA SB_MotifThree SPO2 Sym Entropy v2
+    HCTSA SB_TransitionMatrix1 SPO2 Sym Bin v2
+    HCTSA ST_LocalExtrema SPO2 Stationarity Min v2
 
 
 ### v2.0 Release Notes
