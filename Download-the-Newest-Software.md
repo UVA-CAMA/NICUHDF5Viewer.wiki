@@ -18,7 +18,7 @@
 
 ### Universal File Converter v1.5.0
 
- [UFC v1.5.0](https://github.com/UVA-CAMA/UniversalFileConverter/releases/download/v1.5.0/UFC_v1.5.0.zip). (Click [here](https://github.com/UVA-CAMA/UniversalFileConverter/releases/tag/v1.5.0) for more information about this release)
+ [UFC v1.6.0](https://github.com/UVA-CAMA/UniversalFileConverter/releases/download/v1.6.0/UFC_v1.6.0.zip). (Click [here](https://github.com/UVA-CAMA/UniversalFileConverter/releases/tag/v1.6.0) for more information about this release)
 
 [Links to Old Releases of UFC](https://github.com/UVA-CAMA/UniversalFileConverter/releases)
 
