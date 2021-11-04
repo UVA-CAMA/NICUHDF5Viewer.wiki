@@ -17,9 +17,9 @@ Here is the 2nd big run status as known to the LDCC:
 |Received Email | 9/30/21     | 9/30/21     | 9/30/21     | 9/30/21     | 9/30/21     |           |
 |UFC 1.5.0      | N/A         | Complete    | Complete    | Complete    | Complete    |           |
 |UFC 1.6.0      | N/A         | 1 /N medi   |             |             | 1 /30%  medi|           |
-|BAP 2.2        | Complete    | -medi | Complete    | Complete    | - med|           |
-|MergeTags 2.2  | 100 sent    |    | running     | running     |  |  |
-|Final Status   | Complete!   |             |             |             |             |           |
+|BAP 2.2        | Complete    | -medi       | Complete    | Complete    |      |           |
+|MergeTags 2.2  | 99 sent     |             | 59 sent     | 265 sent    | 80 sent |           |
+|Final Status   | Complete!   |             | Complete!   | Complete!   |             |           |
 |Total Expected | 100         | 137         | 59          | 265         | 176         | 737 |
 |Issue reported | | |             |             |UFC conversion failure: 4172; logmerged.mat failure: 4161, 4119; | |
 
