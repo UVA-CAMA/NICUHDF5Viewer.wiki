@@ -93,6 +93,9 @@ These are the algorithms (and their version numbers) which are available:
     HCTSA SB_MotifThree SPO2 Sym Entropy v2
     HCTSA SB_TransitionMatrix1 SPO2 Sym Bin v2
     HCTSA ST_LocalExtrema SPO2 Stationarity Min v2
+    HCTSA ST_LocalExtrema HR Stationarity Min v2
+    HCTSA CO_tc3 HR Correlation Mean v2
+    HCTSA CO_tc3 SPO2 Correlation Mean v2
 
 
 ### v2.0 Release Notes
