@@ -4,17 +4,17 @@
 
 ### This wiki gives an overview of the following tools:
 
-* Universal File Converter (UFC)
+* Universal File Converter
   * Ryan Bobko's Code that does the heavy lifting is here: [fmtcnv](https://github.com/Ostrich-Emulators/PreVent)
   * Amanda's Java shell for his code is here: [UFC GitHub Repository](https://github.com/amedwards/UniversalFileConverter)
-* Batch Algorithm Processor (BAP)
+* Batch Algorithm Processor
   * Code available in separate [BAP GitHub Repository](https://github.com/amedwards/BatchAlgorithmProcessor)
   * Note that BAP calls most of its code from the HDF5 Viewer Library - this is just the shell that runs BAP
-* HDF5 Viewer (Viewer)
+* HDF5 Viewer
   * Code available in this [HDF5Viewer GitHub Repository](https://github.com/amedwards/NICUHDF5Viewer)
-* Merge Tags (MergeTags)
+* Merge Tags
   * Code available in separate [Merge Tags GitHub Repository](https://github.com/amedwards/MergeTags)
-* Tags To Table (TTT)
+* Tags To Table
 
 
 ### Data Pipeline:
