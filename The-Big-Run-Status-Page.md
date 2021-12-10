@@ -21,7 +21,7 @@ Here is the 2nd big run status as known to the LDCC:
 |MergeTags 2.2  | 100 sent    | 136 sent    | 59 sent     | 265 sent    | 141 sent  | 701   |
 |Final Status   | Complete!   | Complete!   | Complete!   | Complete!   |             |           |
 |Total Expected | 100         | 137         | 59          | 265         | 176         | 737 |
-|Issue reported | logmerged (99 sent) | |             |             |UFC conversion failure: 4172; logmerged.mat failure: 4161, 4119; | |
+|Issue reported | logmerged (99 sent) | |             |             |Files 4103, 4112, 4134, 4139, 4152, 4154, 4155 are empty files (An inadvertent ~8 week gap in the DWC recorded data).  Exclude from study: 4042, 4053, 4054, 4060, 4156; UFC conversion failure: 4172; MergeTags failed 4010, 4016, 4047, 4059;| |
 
 
 "The Big Run" is **complete**! The sites have been tasked with using BAP v2.0 and MergeTags v2.0 on all of their data. 
