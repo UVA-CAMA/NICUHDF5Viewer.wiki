@@ -1,4 +1,4 @@
-"The 2nd Big Run" is **coming**! The sites will be tasked with using BAP v2.1 and MergeTags v2.1 on all of their data. 
+"The 2nd Big Run" is **complete**! The sites will be tasked with using BAP v2.1 and MergeTags v2.1 on all of their data. 
 * Speed test (UVA 10 infants)
     * BAP 2.0 ~22sec per daily file and total of 9mins for 30 days of data
 
@@ -10,7 +10,7 @@
 
     * BAP 2.1 without HCTSA (no previous BAP2.0 result) ~26sec per daily file and total of 17mins of 50 days of data
 
-Here is the 2nd big run status as known to the LDCC:
+Here is the 2nd big run status as known to the LDCC: (40 weeks only)
 
 | Site          |CWRU         | NU          |WUSTL        |UAB          |UM           |Total      |
 |---------------|-------------|-------------|-------------|-------------|-------------|-----------|
@@ -18,9 +18,11 @@ Here is the 2nd big run status as known to the LDCC:
 |UFC 1.5.0      | N/A         | Complete    | Complete    | Complete    | Complete    |           |
 |UFC 1.6.0      | N/A         | n% medi per infant  |             |             | 30%  medi Complete|           |
 |BAP 2.2        | Complete    | Complete    | Complete    | Complete    |      |           |
-|MergeTags 2.2  | 100 sent    | 136 sent    | 59 sent     | 265 sent    | 145 sent  | 707   |
+|MergeTags 2.2  all| 100/100   | 136/138 | 59/60     | 265/265  | 146/176  | 706/739   |
+|MergeTags 2.2  40w| 98/98   | 133/133 | 54/54     | 259/259  | 146/173  | 690/717   |
+
 |Final Status   | Complete!   | Complete!   | Complete!   | Complete!   |             |           |
-|Total Expected | 100         | 137         | 59          | 265         | 176         | 737 |
+|Total Expected | 98/100        | 133/138         | 59          | 259/265         | 173/176    | 717/739 |
 |Issue reported | logmerged (99 sent) | |             |             |(13) Files 4103, 4112, 4134, 4139, 4152, 4154, 4155 are empty files (An inadvertent ~8 week gap in the DWC recorded data).  Exclude from study: 4042, 4053, 4054, 4060, 4156; UFC conversion failure: 4172;| |
 
 
