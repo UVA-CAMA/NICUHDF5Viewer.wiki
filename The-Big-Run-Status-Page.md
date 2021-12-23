@@ -18,8 +18,8 @@ Here is the 2nd big run status as known to the LDCC: (40 weeks only)
 |UFC 1.5.0      | N/A         | Complete    | Complete    | Complete    | Complete    |           |
 |UFC 1.6.0      | N/A         | n% medi per infant  |     |             | 30%  medi Complete|     |
 |BAP 2.2        | Complete    | Complete    | Complete    | Complete    |             |           |
-|MergeTags 2.2  all| 100/100  | 136/138     | 59/60       | 265/265     | 156/176     | 716/739   |
-|MergeTags 2.2  40w| 98/98    | 133/133     | 54/54       | 259/259     | 156/173     | 700/717   |
+|MergeTags 2.2  all| 100/100  | 136/138     | 59/60       | 265/265     | 158/176     | 718/739   |
+|MergeTags 2.2  40w| 98/98    | 133/133     | 54/54       | 259/259     | 158/173     | 702/717   |
 |Final Status   | Complete!   | Complete!   | Complete!   | Complete!   |             |           |
 |Total Expected | 98/100      | 133/138     | 59          | 259/265     | 173/176    | 717/739 |
 |Issue reported | 99 logmerged |         |             |             | Files 4103, 4112, 4134, 4139, 4152, 4154, 4155, 4156, 4060  are empty files (An inadvertent ~8 week gap in the DWC recorded data).  Exclude from 40w study: 4042, 4053, 4054; UFC conversion failure: 4172;| |
