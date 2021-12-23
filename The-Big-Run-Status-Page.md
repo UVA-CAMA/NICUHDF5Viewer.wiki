@@ -16,8 +16,8 @@ Here is the 2nd big run status as known to the LDCC: (40 weeks only)
 |---------------|-------------|-------------|-------------|-------------|-------------|-----------|
 |Received Email | 9/30/21     | 9/30/21     | 9/30/21     | 9/30/21     | 9/30/21     |           |
 |UFC 1.5.0      | N/A         | Complete    | Complete    | Complete    | Complete    |           |
-|UFC 1.6.0      | N/A         | n% medi per infant  |     |             | 30%  medi Complete|     |
-|BAP 2.2        | Complete    | Complete    | Complete    | Complete    |             |           |
+|UFC 1.6.0      | N/A         | n% medi per infant  |     |             | 30%  medi   |           |
+|BAP 2.2        | Complete    | Complete    | Complete    | Complete    | Complete    |           |
 |MergeTags 2.2  all| 100/100  | 136/138     | 59/60       | 265/265     | 163/176     | 723/739   |
 |MergeTags 2.2  40w| 98/98    | 133/133     | 54/54       | 259/259     | 163/173     | 707/717   |
 |Final Status   | Complete!   | Complete!   | Complete!   | Complete!   |             |           |
