@@ -10,7 +10,7 @@
 
     * BAP 2.1 without HCTSA (no previous BAP2.0 result) ~26sec per daily file and total of 17mins of 50 days of data
 
-Here is the 2nd big run status as known to the LDCC: (40 weeks only)
+Here is the 2nd big run status as known to the LDCC:
 
 | Site          |CWRU         | NU          |WUSTL        |UAB          |UM           |Total      |
 |---------------|-------------|-------------|-------------|-------------|-------------|-----------|
@@ -20,7 +20,7 @@ Here is the 2nd big run status as known to the LDCC: (40 weeks only)
 |BAP 2.2        | Complete    | Complete    | Complete    | Complete    | Complete    |           |
 |MergeTags 2.2  all| 100/100  | 136/138     | 59/60       | 265/265     | 163/176     | 723/739   |
 |MergeTags 2.2  40w| 98/98    | 133/133     | 54/54       | 259/259     | 163/173     | 707/717   |
-|Final Status   | Complete!   | Complete!   | Complete!   | Complete!   |             |           |
+|Final Status   | Complete!   | Complete!   | Complete!   | Complete!   | Complete!   |           |
 |Total Expected | 98/100      | 133/138     | 59          | 259/265     | 173/176    | 717/739 |
 |Issue reported | 99 logmerged |         |             |             | Files 4103, 4112, 4134, 4139, 4152, 4154, 4155, 4156, 4060  are empty files (An inadvertent ~8 week gap in the DWC recorded data);UFC conversion failure: 4172.| |
 
