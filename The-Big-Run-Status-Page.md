@@ -1,5 +1,6 @@
 "The 2nd Big Run" is **complete**! The sites will be tasked with using BAP v2.1 and MergeTags v2.1 on all of their data. 
-Issue : There is 1 hour off in Miami UFC collected data. it might be 25 hours or 23 hours for some infant days.
+
+* Issue recorded: There is 1 hour off in Miami UFC collected data. it might be 25 hours or 23 hours for some infant days.
 
 * Speed test (UVA 10 infants)
     * BAP 2.0 ~22sec per daily file and total of 9mins for 30 days of data
