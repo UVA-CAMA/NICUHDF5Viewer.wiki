@@ -57,6 +57,9 @@ Flat Detection Resp >10s |1| | Find over 10 seconds flat signal in resp signal  
 * The area calculation method has also been changed in data available to make more sense (before I set a threshold of 0.5 and used >= when given a binary data available array, which results in a weird area calculation). I changed it to a threshold of >0, which makes a lot more sense.
 * The dat file filtering has been added here https://github.com/UVA-CAMA/NICUHDF5Viewer/commit/2605d1c1abec8a574133f71fb113431c8f3fe382 and the algorithm version numbers were updated here: https://github.com/UVA-CAMA/NICUHDF5Viewer/commit/02c05ccf27b99ac5892c9195249e821bcdfbcdb0. Technically, these algorithms only would need to be re-run for .dat files, not for all file types, since dat files are the only ones that would be affected here. The only algorithms that would be in this group of only needing to be re-run for dat files would be the Hourly metrics and the cross-correlation metrics. However, I may recommend that everyone re-run anyway because it will make post-processing cleaner to ensure that all data has been processed using the latest algorithm version. 
 
+* Important: duration=stop-start+T. For vital sign tags , T=1000ms at CWRU and UAB and T=1024ms at the other sites. For any apnea tags, T=250ms. For periodic breathing tags, T=20s=20000ms. For resp waveforms, T=5ms at CWRU, T=8ms at UAB and T=16ms at other sites. For ECG waveforms, T=5ms at CWRU, T=8ms at UAB and T=4ms at other sites.
+
+
 ## All the Algorithms in BAP v2.0 and HDF5 Viewer v4.0
 
 WARNING: an offset has been found in the "area" calculation for all algorithms using threshtags2.m. For an explanation of the error and a workaround, please see this issue here https://github.com/amedwards/NICUHDF5Viewer/issues/21  
